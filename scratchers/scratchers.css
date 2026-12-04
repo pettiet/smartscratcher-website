@@ -1407,6 +1407,8 @@ nav.top .menu .nav-more-list a.showdown-link { margin-bottom: 4px; text-align: c
 .lw-g-text .lw-tag { display: table; }
 .lw-tag.past { background: #dbe8ff; color: #1d3f7a; }
 .lw-tag.new { background: #d6f5e0; color: #14532d; }
+.lw-tag.stopped { background: #ece6d6; color: #5a5245; }
+.lw-stopped td { background: rgba(0, 0, 0, 0.025); }
 
 .lw-story p { font-size: 16.5px; line-height: 1.65; max-width: 760px; margin-bottom: 14px; }
 .lw-story p.data-note { font-size: 12px; line-height: 1.6; }
