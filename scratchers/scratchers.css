@@ -1461,3 +1461,25 @@ nav.top .menu .nav-more-list a.showdown-link { margin-bottom: 4px; text-align: c
 }
 .today-line .tl-text { flex: 1 1 260px; font-weight: 600; }
 .today-line .tl-go { font-weight: 700; white-space: nowrap; text-decoration: underline; }
+
+/* Monthly recap charts (since Dec 5, 2026): tiles and horizontal bar lists. */
+.rc-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 0 16px; }
+.rc-tile { background: var(--yellow); border: 2px solid var(--ink); border-radius: 14px; padding: 14px 16px; }
+.rc-tile b { display: block; font-size: 28px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; }
+.rc-tile span { display: block; margin-top: 4px; font-size: 13.5px; }
+.rc-bars { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 10px; }
+.rc-bar { display: grid; grid-template-columns: 1fr auto; gap: 3px 12px; align-items: baseline; font-size: 14.5px; }
+.rc-bar-name { font-weight: 600; min-width: 0; }
+.rc-bar-name a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 3px; text-underline-offset: 2px; }
+.rc-bar-sub { font-family: var(--mono); font-size: 11.5px; font-weight: 400; color: var(--muted); }
+.rc-bar-val { font-family: var(--mono); font-size: 12.5px; font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+.rc-bar-track { grid-column: 1 / -1; display: block; height: 14px; background: #f4eed6; border-radius: 3px; overflow: hidden; }
+.rc-bar-track span { display: block; height: 100%; min-width: 2px; background: var(--ink); border-radius: 0 3px 3px 0; }
+.rc-bar.first .rc-bar-track span { background: var(--yellow); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.rc-bar.first .rc-bar-name, .rc-bar.first .rc-bar-val { font-weight: 800; }
+@media (max-width: 640px) {
+  .rc-tiles { grid-template-columns: 1fr; gap: 8px; }
+  .rc-tile { display: flex; align-items: baseline; gap: 10px; padding: 10px 14px; }
+  .rc-tile b { font-size: 22px; }
+  .rc-tile span { margin: 0; }
+}
