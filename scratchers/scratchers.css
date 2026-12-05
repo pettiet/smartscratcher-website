@@ -350,6 +350,24 @@ header.page.tight + .wrap.answer-row { margin-top: 6px; } /* .wrap resets margin
   background: var(--viz-blue); box-shadow: 0 0 0 2px #fff;
   transform: translate(-50%, -50%); pointer-events: none;
 }
+/* A moment marked on the line: a top prize claimed (game pages). */
+.viz-mark {
+  position: absolute; width: 13px; height: 13px; border-radius: 50%;
+  background: var(--yellow); border: 2px solid var(--ink); box-sizing: border-box;
+  transform: translate(-50%, -50%); pointer-events: none;
+}
+.viz-mark.key { position: static; display: inline-block; transform: none; vertical-align: -2px; margin-right: 4px; }
+.life { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--viz-grid); max-width: 720px; }
+.life-h { font-size: 16px; margin: 0 0 6px; }
+.life-key { font-size: 13px; color: var(--ink-soft); margin: 0 0 10px; }
+.life-p { font-size: 14.5px; margin: 0 0 10px; }
+.life-list { list-style: none; margin: 0 0 12px; padding: 0 0 0 14px; border-left: 2px solid var(--ink); }
+.life-list li { display: flex; gap: 12px; padding: 6px 0; font-size: 14.5px; }
+.life-date { flex: 0 0 104px; font-family: var(--mono); font-size: 12.5px; font-weight: 700; padding-top: 2px; }
+@media (max-width: 640px) {
+  .life-list li { display: block; }
+  .life-date { display: block; }
+}
 .viz-endlabel {
   position: absolute; right: 0; transform: translateY(-170%);
   font-family: var(--mono); font-size: 12.5px; font-weight: 700; color: var(--ink);
