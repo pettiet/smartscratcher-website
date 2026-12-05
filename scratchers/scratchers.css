@@ -1005,18 +1005,21 @@ nav.top .menu .nav-more-list a.holiday-link { margin-bottom: 4px; text-align: ce
    button at 1110px (980px with seven items; 720px, phones only, before that). The holiday link stays in the
    bar down to 600px, then lives at the top of the menu list. */
 nav.top .menu a { white-space: nowrap; }
-@media (max-width: 1190px) { nav.top .menu { gap: 18px; } }
-@media (max-width: 1110px) {
+@media (max-width: 1305px) { nav.top .menu { gap: 18px; } }
+@media (max-width: 1215px) {
   nav.top .menu > a:not(.cta-btn) { display: none; }
   nav.top .menu > a.holiday-link { display: inline-block; }
   .nav-more { display: block; }
   nav.top .menu { gap: 10px; flex-shrink: 0; }
 }
+/* Nine links since Dec 5, 2026 (Busiest Days, 87px plus the gap): measured that day, the row needs about
+   1200px at the tight gap and 1280px at the wide one, and 1390px / 1480px with the holiday link, so every
+   fold width below moved up by 105 to 115px. The hand-written pages carry the same numbers. */
 /* Eight links since Nov 18, 2026 (State Showdown). While the seasonal holiday
    link is in the bar too, the row needs about 1260px, so it tightens and
    folds earlier; the rest of the year the rules below are enough. */
-@media (min-width: 1191px) and (max-width: 1390px) { nav.top .menu:has(> .holiday-link) { gap: 18px; } }
-@media (min-width: 1111px) and (max-width: 1300px) {
+@media (min-width: 1306px) and (max-width: 1505px) { nav.top .menu:has(> .holiday-link) { gap: 18px; } }
+@media (min-width: 1216px) and (max-width: 1405px) {
   nav.top .menu:has(> .holiday-link) > a:not(.cta-btn):not(.holiday-link) { display: none; }
   nav.top .menu:has(> .holiday-link) .nav-more { display: block; }
   nav.top .menu:has(> .holiday-link) { gap: 10px; flex-shrink: 0; }
