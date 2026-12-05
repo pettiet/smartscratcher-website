@@ -1,0 +1,329 @@
+{
+ "holidays": [
+  {
+   "date": "2026-05-10",
+   "name": "Mother's Day",
+   "ratio": 0.984,
+   "states": 6
+  },
+  {
+   "date": "2026-05-25",
+   "name": "Memorial Day",
+   "ratio": 0.909,
+   "states": 6
+  },
+  {
+   "date": "2026-06-21",
+   "name": "Father's Day",
+   "ratio": 0.984,
+   "states": 6
+  },
+  {
+   "date": "2026-07-04",
+   "name": "Fourth of July",
+   "ratio": 0.94,
+   "states": 4
+  },
+  {
+   "date": "2026-09-07",
+   "name": "Labor Day",
+   "ratio": 0.959,
+   "states": 14
+  },
+  {
+   "date": "2026-10-31",
+   "name": "Halloween",
+   "ratio": 1.052,
+   "states": 19
+  },
+  {
+   "date": "2026-11-25",
+   "name": "The day before Thanksgiving",
+   "ratio": 1.101,
+   "states": 19
+  },
+  {
+   "date": "2026-11-26",
+   "name": "Thanksgiving",
+   "ratio": 0.699,
+   "states": 19
+  },
+  {
+   "date": "2026-11-27",
+   "name": "The day after Thanksgiving",
+   "ratio": 0.967,
+   "states": 19
+  }
+ ],
+ "lag_days": 1,
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "national": [
+  0.967,
+  0.966,
+  0.984,
+  1.024,
+  1.132,
+  1.051,
+  0.876
+ ],
+ "note": "Estimated scratch-off sales by day of the week, 1.0 = an average day, from prizes claimed each day (SmartScratcher estimate: prizes claimed times overall odds). A day is the day before the lottery posted the count. Holidays are compared with the same weekday in the weeks around them.",
+ "states": {
+  "ar": {
+   "name": "Arkansas",
+   "profile": [
+    0.985,
+    0.992,
+    1.024,
+    1.054,
+    1.206,
+    0.988,
+    0.751
+   ],
+   "weeks": 7
+  },
+  "ca": {
+   "name": "California",
+   "profile": [
+    0.955,
+    0.953,
+    0.971,
+    0.985,
+    1.102,
+    1.083,
+    0.95
+   ],
+   "weeks": 30
+  },
+  "fl": {
+   "name": "Florida",
+   "profile": [
+    0.976,
+    0.96,
+    0.988,
+    1.005,
+    1.123,
+    1.058,
+    0.89
+   ],
+   "weeks": 30
+  },
+  "ga": {
+   "name": "Georgia",
+   "profile": [
+    0.947,
+    0.971,
+    0.989,
+    1.065,
+    1.172,
+    1.001,
+    0.855
+   ],
+   "weeks": 13
+  },
+  "il": {
+   "name": "Illinois",
+   "profile": [
+    0.974,
+    0.982,
+    0.995,
+    1.038,
+    1.109,
+    1.059,
+    0.844
+   ],
+   "weeks": 8
+  },
+  "ks": {
+   "name": "Kansas",
+   "profile": [
+    0.894,
+    1.05,
+    0.872,
+    1.084,
+    0.945,
+    1.2,
+    0.955
+   ],
+   "weeks": 8
+  },
+  "ma": {
+   "name": "Massachusetts",
+   "profile": [
+    0.961,
+    0.96,
+    0.991,
+    1.034,
+    1.116,
+    1.048,
+    0.89
+   ],
+   "weeks": 15
+  },
+  "md": {
+   "name": "Maryland",
+   "profile": [
+    0.965,
+    0.937,
+    0.968,
+    1.002,
+    1.179,
+    1.096,
+    0.854
+   ],
+   "weeks": 14
+  },
+  "mi": {
+   "name": "Michigan",
+   "profile": [
+    0.956,
+    0.986,
+    0.993,
+    1.027,
+    1.152,
+    1.036,
+    0.848
+   ],
+   "weeks": 14
+  },
+  "mo": {
+   "name": "Missouri",
+   "profile": [
+    0.975,
+    0.985,
+    1.001,
+    1.024,
+    1.154,
+    1.027,
+    0.834
+   ],
+   "weeks": 14
+  },
+  "nc": {
+   "name": "North Carolina",
+   "profile": [
+    0.942,
+    0.965,
+    0.991,
+    1.043,
+    1.169,
+    1.047,
+    0.843
+   ],
+   "weeks": 29
+  },
+  "nj": {
+   "name": "New Jersey",
+   "profile": [
+    0.975,
+    0.965,
+    0.96,
+    1.006,
+    1.124,
+    1.068,
+    0.902
+   ],
+   "weeks": 15
+  },
+  "ny": {
+   "name": "New York",
+   "profile": [
+    0.98,
+    0.987,
+    0.982,
+    1.09,
+    1.094,
+    1.002,
+    0.865
+   ],
+   "weeks": 29
+  },
+  "oh": {
+   "name": "Ohio",
+   "profile": [
+    0.961,
+    0.981,
+    0.984,
+    1.022,
+    1.145,
+    1.042,
+    0.864
+   ],
+   "weeks": 7
+  },
+  "ok": {
+   "name": "Oklahoma",
+   "profile": [
+    0.99,
+    0.966,
+    0.995,
+    1.0,
+    1.135,
+    1.045,
+    0.867
+   ],
+   "weeks": 22
+  },
+  "sc": {
+   "name": "South Carolina",
+   "profile": [
+    0.958,
+    0.961,
+    1.004,
+    1.052,
+    1.181,
+    1.045,
+    0.798
+   ],
+   "weeks": 14
+  },
+  "tx": {
+   "name": "Texas",
+   "profile": [
+    0.986,
+    0.954,
+    0.98,
+    1.008,
+    1.143,
+    1.073,
+    0.856
+   ],
+   "weeks": 30
+  },
+  "va": {
+   "name": "Virginia",
+   "profile": [
+    0.946,
+    0.982,
+    0.99,
+    1.037,
+    1.166,
+    1.036,
+    0.844
+   ],
+   "weeks": 14
+  },
+  "wa": {
+   "name": "Washington",
+   "profile": [
+    0.977,
+    0.982,
+    0.989,
+    0.998,
+    1.117,
+    1.037,
+    0.9
+   ],
+   "weeks": 14
+  }
+ },
+ "updated": "2026-12-05",
+ "weekdays": [
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+  "Sunday"
+ ]
+}
