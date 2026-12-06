@@ -1,7 +1,7 @@
 {
  "as_of": "2026-12-05",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "note": "One row per state lottery, scratch-off games in stores only. Prize counts, ticket prices and overall odds are the lottery's own figures. est_weekly_sales_usd is a SmartScratcher estimate (prizes claimed times printed odds times the ticket price, every game on sale, average of the last four complete weeks) and is null until a state has three weeks of history. est_sales_by_week is the same estimate for each of the last 12 complete weeks (7 days ending on week_ending), null until a state has all 12. avg_overall_odds is 1 in N, the average chance across the games on sale. Free-tier data, CC BY 4.0.",
+ "note": "One row per state lottery, scratch-off games in stores only. Prize counts, ticket prices and overall odds are the lottery's own figures. est_weekly_sales_usd is a SmartScratcher estimate (prizes claimed times printed odds times the ticket price, every game on sale, average of the last four complete weeks) and is null until a state has three weeks of history. est_sales_by_week is the same estimate for each of the last 12 complete weeks (7 days of play ending on week_ending, read from the counts through the next morning), null until a state has all 12. avg_overall_odds is 1 in N, the average chance across the games on sale. Free-tier data, CC BY 4.0.",
  "source": "https://www.smartscratcherapp.com/scratchers/compare-states/",
  "states": [
   {
@@ -54,51 +54,51 @@
    "est_sales_by_week": [
     {
      "usd": 125391513,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 131081084,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 136384420,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 134225247,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 129950822,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 132883511,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 134389590,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 139924699,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 133906502,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 133254898,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 137238457,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 135818020,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 3.42,
@@ -145,51 +145,51 @@
    "est_sales_by_week": [
     {
      "usd": 118987338,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 122930547,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 126227259,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 123350836,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 118731625,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 120014172,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 127413349,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 130038674,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 126092060,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 122133266,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 121327829,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 129498645,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 5.79,
@@ -215,51 +215,51 @@
    "est_sales_by_week": [
     {
      "usd": 50287614,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 48325359,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 52712379,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 52023639,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 48680769,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 50692485,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 53979720,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 56734194,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 52477358,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 53894111,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 56117161,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 58526900,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 5.16,
@@ -348,51 +348,51 @@
    "est_sales_by_week": [
     {
      "usd": 17961691,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 18449967,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 18628292,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 18337115,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 17705707,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 19125356,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 19156904,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 19931925,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 18575186,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 18399596,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 17797277,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 19376238,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 3.0,
@@ -418,51 +418,51 @@
    "est_sales_by_week": [
     {
      "usd": 65287246,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 65815318,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 64216746,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 68708782,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 65830275,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 65238744,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 67022134,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 68702625,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 66306769,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 65317809,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 64998481,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 69160682,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 9.45,
@@ -488,51 +488,51 @@
    "est_sales_by_week": [
     {
      "usd": 39874706,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 39154713,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 42907771,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 44058078,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 42159160,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 41001595,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 42493387,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 43450729,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 41598733,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 40896680,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 40339384,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 44772692,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 4.16,
@@ -579,51 +579,51 @@
    "est_sales_by_week": [
     {
      "usd": 21071537,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 20651379,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 21809101,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 21727455,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 20728544,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 20564902,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 20860718,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 21763112,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 20846661,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 20655524,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 19364831,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 21680112,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 3.35,
@@ -649,51 +649,51 @@
    "est_sales_by_week": [
     {
      "usd": 40044217,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 39615072,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 40325907,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 42075941,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 40622665,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 39863788,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 40574449,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 42764300,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 39890548,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 40148743,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 39534329,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 42520538,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 4.36,
@@ -740,51 +740,51 @@
    "est_sales_by_week": [
     {
      "usd": 77361067,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 76080626,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 77288883,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 80411902,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 76600200,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 75724657,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 76686053,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 81361036,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 76976066,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 76819448,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 73881853,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 82359924,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 3.84,
@@ -810,51 +810,51 @@
    "est_sales_by_week": [
     {
      "usd": 45830708,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 44687245,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 46557780,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 50017761,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 47995637,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 46410608,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 48175848,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 51703511,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 49318452,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 47962196,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 47295245,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 51245363,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 4.69,
@@ -901,51 +901,51 @@
    "est_sales_by_week": [
     {
      "usd": 3212782,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 3470587,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 4089520,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 3643388,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 3305705,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 3370849,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 3411949,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 3641448,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 3607344,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 3519683,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 3505294,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 3850720,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 0.91,
@@ -971,51 +971,51 @@
    "est_sales_by_week": [
     {
      "usd": 28953424,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 28204943,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 29144746,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 30388276,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 29127452,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 28443048,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 28674571,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 32997178,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 31394528,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 30084795,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 29013380,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 32015377,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 5.98,
@@ -1041,51 +1041,51 @@
    "est_sales_by_week": [
     {
      "usd": 104602539,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 105221179,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 109462518,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 111216990,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 107259540,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 108631424,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 111066045,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 114311129,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 111775461,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 110813079,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 110513734,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 118306106,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 3.87,
@@ -1111,51 +1111,51 @@
    "est_sales_by_week": [
     {
      "usd": 19653416,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 19568362,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 19999732,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 21474168,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 20737899,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 20143497,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 20571609,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 21482767,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 20445720,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 19699759,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 19450000,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 21762312,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 2.36,
@@ -1181,51 +1181,51 @@
    "est_sales_by_week": [
     {
      "usd": 12194980,
-     "week_ending": "2026-09-19"
+     "week_ending": "2026-09-18"
     },
     {
      "usd": 11782430,
-     "week_ending": "2026-09-26"
+     "week_ending": "2026-09-25"
     },
     {
      "usd": 12134751,
-     "week_ending": "2026-10-03"
+     "week_ending": "2026-10-02"
     },
     {
      "usd": 12417456,
-     "week_ending": "2026-10-10"
+     "week_ending": "2026-10-09"
     },
     {
      "usd": 11806713,
-     "week_ending": "2026-10-17"
+     "week_ending": "2026-10-16"
     },
     {
      "usd": 11725612,
-     "week_ending": "2026-10-24"
+     "week_ending": "2026-10-23"
     },
     {
      "usd": 11835808,
-     "week_ending": "2026-10-31"
+     "week_ending": "2026-10-30"
     },
     {
      "usd": 12802163,
-     "week_ending": "2026-11-07"
+     "week_ending": "2026-11-06"
     },
     {
      "usd": 12324431,
-     "week_ending": "2026-11-14"
+     "week_ending": "2026-11-13"
     },
     {
      "usd": 11886971,
-     "week_ending": "2026-11-21"
+     "week_ending": "2026-11-20"
     },
     {
      "usd": 11969806,
-     "week_ending": "2026-11-28"
+     "week_ending": "2026-11-27"
     },
     {
      "usd": 12622451,
-     "week_ending": "2026-12-05"
+     "week_ending": "2026-12-04"
     }
    ],
    "est_weekly_sales_per_resident_usd": 1.58,
