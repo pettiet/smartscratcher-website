@@ -1517,3 +1517,55 @@ nav.top .menu .nav-more-list a.showdown-link { margin-bottom: 4px; text-align: c
   .wk-holidays .rc-bar-sub { display: block; }
   .wk-holidays .rc-bar-val { white-space: normal; max-width: 150px; }
 }
+
+/* ---------- STATE HOLIDAY PAGES (/scratchers/<state>/holiday/, Dec 5, 2026) ----------
+   The holiday hub's hero (.hol-hero, .hol-lights, .hol-snow, .hol-stats) and the last-winter
+   page's snow over the whole page (.lw-snowfall). Their own part: the state's tickets hung
+   on a string under a mantle (.hm-*). Still under Reduce Motion. */
+.hm-hero { padding-bottom: 30px; }
+.hm-mantle { position: relative; max-width: 1040px; margin: 6px auto 0; padding: 0 3%; }
+.hm-shelf {
+  position: relative; z-index: 2; height: 22px; border: 2px solid var(--ink); border-radius: 5px;
+  background: linear-gradient(#a8652f 0 5px, #7a4420 5px 100%); box-shadow: 0 6px 0 rgba(0, 0, 0, 0.35);
+  display: flex; justify-content: space-around; align-items: flex-end;
+}
+.hm-shelf span { font-size: 26px; line-height: 1; transform: translateY(-20px); filter: drop-shadow(0 2px 0 rgba(0, 0, 0, 0.35)); }
+.hm-shelf span:nth-child(3) { font-size: 34px; }
+.hm-scroll { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; padding: 0 0 14px; }
+.hm-scroll::-webkit-scrollbar { display: none; }
+.hm-string {
+  position: relative; display: flex; justify-content: space-around; align-items: flex-start;
+  min-width: calc(var(--n) * 104px); padding-top: 8px; min-height: 204px;
+}
+.hm-twine { position: absolute; left: 0; top: 8px; width: 100%; height: 44px; overflow: visible; pointer-events: none; }
+.hm-twine path { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.hm-twine-a { stroke: #fff9e6; stroke-width: 4; }
+.hm-twine-b { stroke: var(--red); stroke-width: 4; stroke-dasharray: 9 9; }
+.hm-hang {
+  position: relative; flex: 0 0 auto; display: block; margin-top: calc(var(--drop) + 10px);
+  background: #fff; padding: 5px; border-radius: 8px; border: 2px solid var(--ink);
+  box-shadow: 4px 5px 0 rgba(0, 0, 0, 0.45); transform-origin: 50% -6px;
+  transform: rotate(var(--tilt)); animation: hm-sway 3.6s ease-in-out var(--delay) infinite alternate;
+}
+@keyframes hm-sway {
+  from { transform: rotate(calc(var(--tilt) - 2.5deg)); }
+  to { transform: rotate(calc(var(--tilt) + 2.5deg)); }
+}
+.hm-hang:hover { animation: none; transform: rotate(0) scale(1.07); z-index: 3; }
+.hm-hang img { display: block; width: 92px; height: 124px; object-fit: cover; border-radius: 4px; }
+.hm-pin {
+  position: absolute; left: 50%; top: -16px; width: 11px; height: 26px; margin-left: -5.5px;
+  background: linear-gradient(90deg, #e9c58a 0 45%, #c99a55 45% 55%, #e9c58a 55%);
+  border: 2px solid var(--ink); border-radius: 3px;
+}
+.hm-stats { grid-template-columns: repeat(3, 1fr); max-width: 720px; margin: 18px auto 0; }
+@media (max-width: 720px) {
+  .hm-mantle { padding: 0; }
+  .hm-shelf { border-left: 0; border-right: 0; border-radius: 0; }
+  .hm-shelf span { font-size: 22px; transform: translateY(-17px); }
+  .hm-string { min-width: calc(var(--n) * 88px); min-height: 186px; padding-left: 6px; padding-right: 6px; }
+  .hm-hang img { width: 74px; height: 100px; }
+  .hm-stats { grid-template-columns: 1fr 1fr; }
+  .hm-stats .hol-stat:nth-child(3) { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) { .hm-hang { animation: none; } }
