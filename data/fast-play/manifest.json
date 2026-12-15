@@ -403,6 +403,16 @@
       "jackpot": 297655,
       "left_pct": 59.8,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 297979,
+      "left_pct": 59.8,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 298458,
+      "left_pct": 59.8,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp169.jpg",
@@ -411,9 +421,19 @@
      "left": 7,
      "start": null,
      "total": 12,
-     "value": 297655
+     "value": 298458
     },
     "jackpot_log": [
+     {
+      "left": 7,
+      "t": "2026-12-15 09:58",
+      "v": 298458
+     },
+     {
+      "left": 7,
+      "t": "2026-12-14 16:25",
+      "v": 297979
+     },
      {
       "left": 7,
       "t": "2026-12-14 09:58",
@@ -736,14 +756,14 @@
     "odds": 2.93,
     "prizes": [
      {
-      "amt": 297655,
+      "amt": 298458,
       "jackpot": true,
       "left": 7,
       "total": 12
      },
      {
       "amt": 1000,
-      "left": 587,
+      "left": 586,
       "total": 980
      },
      {
@@ -763,40 +783,40 @@
      },
      {
       "amt": 100,
-      "left": 5686,
+      "left": 5682,
       "total": 9520
      },
      {
       "amt": 50,
-      "left": 35152,
+      "left": 35139,
       "total": 58800
      },
      {
       "amt": 40,
-      "left": 75332,
+      "left": 75295,
       "total": 126000
      },
      {
       "amt": 25,
-      "left": 80347,
+      "left": 80310,
       "total": 134400
      },
      {
       "amt": 20,
-      "left": 140632,
+      "left": 140559,
       "total": 235200
      }
     ],
     "since": {
-     "biggest_claimed": 250,
-     "claimed": 176,
+     "biggest_claimed": 1000,
+     "claimed": 165,
      "hours": 17.6,
-     "jackpot_change": 381,
+     "jackpot_change": 479,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "169-multiplier-mania-progressive",
    "status": "active"
   },
@@ -1119,6 +1139,16 @@
       "jackpot": 12531,
       "left_pct": 20.6,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 12572,
+      "left_pct": 20.6,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 12631,
+      "left_pct": 20.6,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp171.jpg",
@@ -1127,9 +1157,19 @@
      "left": 3,
      "start": null,
      "total": 9,
-     "value": 12531
+     "value": 12631
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:58",
+      "v": 12631
+     },
+     {
+      "left": 3,
+      "t": "2026-12-14 16:25",
+      "v": 12572
+     },
      {
       "left": 3,
       "t": "2026-12-14 09:58",
@@ -1452,7 +1492,7 @@
     "odds": 3.92,
     "prizes": [
      {
-      "amt": 12531,
+      "amt": 12631,
       "jackpot": true,
       "left": 3,
       "total": 9
@@ -1464,40 +1504,40 @@
      },
      {
       "amt": 50,
-      "left": 107,
+      "left": 106,
       "total": 532
      },
      {
       "amt": 20,
-      "left": 1783,
+      "left": 1774,
       "total": 8640
      },
      {
       "amt": 10,
-      "left": 6133,
+      "left": 6115,
       "total": 29760
      },
      {
       "amt": 4,
-      "left": 12680,
+      "left": 12631,
       "total": 61440
      },
      {
       "amt": 2,
-      "left": 29707,
+      "left": 29621,
       "total": 144000
      }
     ],
     "since": {
-     "biggest_claimed": 20,
-     "claimed": 125,
+     "biggest_claimed": 50,
+     "claimed": 163,
      "hours": 17.6,
-     "jackpot_change": 41,
+     "jackpot_change": 59,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "171-lucky-gems-progressive",
    "status": "active"
   },
@@ -1820,6 +1860,16 @@
       "jackpot": 10000,
       "left_pct": 33.6,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 10000,
+      "left_pct": 33.6,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 10000,
+      "left_pct": 33.5,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp175.jpg",
@@ -1842,7 +1892,7 @@
      },
      {
       "amt": 200,
-      "left": 130,
+      "left": 129,
       "total": 368
      },
      {
@@ -1852,40 +1902,40 @@
      },
      {
       "amt": 50,
-      "left": 3324,
+      "left": 3320,
       "total": 9920
      },
      {
       "amt": 25,
-      "left": 5158,
+      "left": 5145,
       "total": 15360
      },
      {
       "amt": 20,
-      "left": 9665,
+      "left": 9651,
       "total": 28800
      },
      {
       "amt": 10,
-      "left": 17725,
+      "left": 17690,
       "total": 52800
      },
      {
       "amt": 5,
-      "left": 58008,
+      "left": 57894,
       "total": 172800
      }
     ],
     "since": {
-     "biggest_claimed": 100,
-     "claimed": 196,
+     "biggest_claimed": 200,
+     "claimed": 181,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "175-monopoly",
    "status": "active"
   },
@@ -2208,6 +2258,16 @@
       "jackpot": 500,
       "left_pct": 34.9,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 500,
+      "left_pct": 34.9,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 500,
+      "left_pct": 34.8,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp178.jpg",
@@ -2235,45 +2295,45 @@
      },
      {
       "amt": 50,
-      "left": 316,
+      "left": 315,
       "total": 900
      },
      {
       "amt": 20,
-      "left": 1132,
+      "left": 1130,
       "total": 3240
      },
      {
       "amt": 10,
-      "left": 3763,
+      "left": 3751,
       "total": 10800
      },
      {
       "amt": 5,
-      "left": 7535,
+      "left": 7519,
       "total": 21600
      },
      {
       "amt": 2,
-      "left": 24479,
+      "left": 24421,
       "total": 70200
      },
      {
       "amt": 1,
-      "left": 53470,
+      "left": 53360,
       "total": 153360
      }
     ],
     "since": {
-     "biggest_claimed": 20,
-     "claimed": 172,
+     "biggest_claimed": 50,
+     "claimed": 199,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "178-cash-connect",
    "status": "active"
   },
@@ -2596,6 +2656,16 @@
       "jackpot": 536552,
       "left_pct": 72.7,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 536972,
+      "left_pct": 72.7,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 537662,
+      "left_pct": 72.7,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp179.jpg",
@@ -2604,9 +2674,19 @@
      "left": 6,
      "start": 500453,
      "total": 10,
-     "value": 536552
+     "value": 537662
     },
     "jackpot_log": [
+     {
+      "left": 6,
+      "t": "2026-12-15 09:58",
+      "v": 537662
+     },
+     {
+      "left": 6,
+      "t": "2026-12-14 16:25",
+      "v": 536972
+     },
      {
       "left": 6,
       "t": "2026-12-14 09:58",
@@ -2929,7 +3009,7 @@
     "odds": 2.59,
     "prizes": [
      {
-      "amt": 536552,
+      "amt": 537662,
       "jackpot": true,
       "left": 6,
       "total": 10
@@ -2946,45 +3026,45 @@
      },
      {
       "amt": 500,
-      "left": 2211,
+      "left": 2209,
       "total": 3040
      },
      {
       "amt": 200,
-      "left": 5117,
+      "left": 5116,
       "total": 7040
      },
      {
       "amt": 100,
-      "left": 27911,
+      "left": 27901,
       "total": 38400
      },
      {
       "amt": 50,
-      "left": 69773,
+      "left": 69760,
       "total": 96000
      },
      {
       "amt": 40,
-      "left": 146537,
+      "left": 146499,
       "total": 201600
      },
      {
       "amt": 30,
-      "left": 286082,
+      "left": 286006,
       "total": 393600
      }
     ],
     "since": {
-     "biggest_claimed": 200,
-     "claimed": 145,
+     "biggest_claimed": 500,
+     "claimed": 140,
      "hours": 17.6,
-     "jackpot_change": 618,
+     "jackpot_change": 690,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "179-arizona-gold-rush-progressive",
    "status": "active"
   },
@@ -3307,6 +3387,16 @@
       "jackpot": 100000,
       "left_pct": 50.4,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 50.4,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 50.4,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp180.jpg",
@@ -3334,45 +3424,45 @@
      },
      {
       "amt": 100,
-      "left": 3633,
+      "left": 3630,
       "total": 7200
      },
      {
       "amt": 50,
-      "left": 4843,
+      "left": 4837,
       "total": 9600
      },
      {
       "amt": 40,
-      "left": 9690,
+      "left": 9676,
       "total": 19200
      },
      {
       "amt": 25,
-      "left": 19365,
+      "left": 19344,
       "total": 38400
      },
      {
       "amt": 20,
-      "left": 43574,
+      "left": 43538,
       "total": 86400
      },
      {
       "amt": 10,
-      "left": 67791,
+      "left": 67717,
       "total": 134400
      }
     ],
     "since": {
-     "biggest_claimed": 500,
-     "claimed": 158,
+     "biggest_claimed": 100,
+     "claimed": 154,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "180-big-bankroll",
    "status": "active"
   },
@@ -3695,6 +3785,16 @@
       "jackpot": 5000,
       "left_pct": 40.4,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 5000,
+      "left_pct": 40.4,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 5000,
+      "left_pct": 40.4,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp181.jpg",
@@ -3722,50 +3822,50 @@
      },
      {
       "amt": 100,
-      "left": 325,
+      "left": 323,
       "total": 800
      },
      {
       "amt": 50,
-      "left": 808,
+      "left": 807,
       "total": 2000
      },
      {
       "amt": 20,
-      "left": 3884,
+      "left": 3876,
       "total": 9600
      },
      {
       "amt": 10,
-      "left": 7765,
+      "left": 7750,
       "total": 19200
      },
      {
       "amt": 5,
-      "left": 13586,
+      "left": 13568,
       "total": 33600
      },
      {
       "amt": 4,
-      "left": 17470,
+      "left": 17439,
       "total": 43200
      },
      {
       "amt": 2,
-      "left": 54334,
+      "left": 54242,
       "total": 134400
      }
     ],
     "since": {
-     "biggest_claimed": 50,
-     "claimed": 177,
+     "biggest_claimed": 100,
+     "claimed": 167,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "181-double-win",
    "status": "active"
   },
@@ -4088,6 +4188,16 @@
       "jackpot": 6693,
       "left_pct": 43.7,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 6722,
+      "left_pct": 43.7,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 6754,
+      "left_pct": 43.7,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp182.jpg",
@@ -4096,9 +4206,19 @@
      "left": 4,
      "start": 5026,
      "total": 10,
-     "value": 6693
+     "value": 6754
     },
     "jackpot_log": [
+     {
+      "left": 4,
+      "t": "2026-12-15 09:58",
+      "v": 6754
+     },
+     {
+      "left": 4,
+      "t": "2026-12-14 16:25",
+      "v": 6722
+     },
      {
       "left": 4,
       "t": "2026-12-14 09:58",
@@ -4421,7 +4541,7 @@
     "odds": 3.89,
     "prizes": [
      {
-      "amt": 6693,
+      "amt": 6754,
       "jackpot": true,
       "left": 4,
       "total": 10
@@ -4443,35 +4563,35 @@
      },
      {
       "amt": 20,
-      "left": 4618,
+      "left": 4613,
       "total": 10560
      },
      {
       "amt": 10,
-      "left": 13015,
+      "left": 12998,
       "total": 29760
      },
      {
       "amt": 4,
-      "left": 26868,
+      "left": 26825,
       "total": 61440
      },
      {
       "amt": 2,
-      "left": 62955,
+      "left": 62869,
       "total": 144000
      }
     ],
     "since": {
-     "biggest_claimed": 50,
-     "claimed": 179,
+     "biggest_claimed": 20,
+     "claimed": 151,
      "hours": 17.6,
-     "jackpot_change": 33,
+     "jackpot_change": 32,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "182-money-vault-progressive",
    "status": "active"
   },
@@ -4794,6 +4914,16 @@
       "jackpot": 37613,
       "left_pct": 38.1,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 37748,
+      "left_pct": 38.1,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 37895,
+      "left_pct": 38.0,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp183.jpg",
@@ -4802,9 +4932,19 @@
      "left": 2,
      "start": null,
      "total": 6,
-     "value": 37613
+     "value": 37895
     },
     "jackpot_log": [
+     {
+      "left": 2,
+      "t": "2026-12-15 09:58",
+      "v": 37895
+     },
+     {
+      "left": 2,
+      "t": "2026-12-14 16:25",
+      "v": 37748
+     },
      {
       "left": 2,
       "t": "2026-12-14 09:58",
@@ -5127,7 +5267,7 @@
     "odds": 3.38,
     "prizes": [
      {
-      "amt": 37613,
+      "amt": 37895,
       "jackpot": true,
       "left": 2,
       "total": 6
@@ -5144,7 +5284,7 @@
      },
      {
       "amt": 200,
-      "left": 150,
+      "left": 149,
       "total": 400
      },
      {
@@ -5154,40 +5294,40 @@
      },
      {
       "amt": 50,
-      "left": 993,
+      "left": 990,
       "total": 2600
      },
      {
       "amt": 25,
-      "left": 7309,
+      "left": 7292,
       "total": 19200
      },
      {
       "amt": 20,
-      "left": 10956,
+      "left": 10930,
       "total": 28800
      },
      {
       "amt": 10,
-      "left": 22652,
+      "left": 22596,
       "total": 59520
      },
      {
       "amt": 5,
-      "left": 65745,
+      "left": 65588,
       "total": 172800
      }
     ],
     "since": {
-     "biggest_claimed": 50,
-     "claimed": 237,
+     "biggest_claimed": 200,
+     "claimed": 260,
      "hours": 17.6,
-     "jackpot_change": 139,
+     "jackpot_change": 147,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "183-double-money-vault-progressive",
    "status": "active"
   },
@@ -5510,6 +5650,16 @@
       "jackpot": 50202,
       "left_pct": 53.3,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 50423,
+      "left_pct": 53.3,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 50611,
+      "left_pct": 53.3,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp184.jpg",
@@ -5518,9 +5668,19 @@
      "left": 2,
      "start": 50202,
      "total": 5,
-     "value": 50202
+     "value": 50611
     },
     "jackpot_log": [
+     {
+      "left": 2,
+      "t": "2026-12-15 09:58",
+      "v": 50611
+     },
+     {
+      "left": 2,
+      "t": "2026-12-14 16:25",
+      "v": 50423
+     },
      {
       "left": 2,
       "t": "2026-12-14 09:58",
@@ -5843,7 +6003,7 @@
     "odds": 3.27,
     "prizes": [
      {
-      "amt": 50202,
+      "amt": 50611,
       "jackpot": true,
       "left": 2,
       "total": 5
@@ -5855,45 +6015,45 @@
      },
      {
       "amt": 300,
-      "left": 1388,
+      "left": 1387,
       "total": 2600
      },
      {
       "amt": 100,
-      "left": 2136,
+      "left": 2134,
       "total": 4000
      },
      {
       "amt": 60,
-      "left": 6397,
+      "left": 6391,
       "total": 12000
      },
      {
       "amt": 30,
-      "left": 25589,
+      "left": 25566,
       "total": 48000
      },
      {
       "amt": 20,
-      "left": 57579,
+      "left": 57531,
       "total": 108000
      },
      {
       "amt": 10,
-      "left": 102369,
+      "left": 102285,
       "total": 192000
      }
     ],
     "since": {
      "biggest_claimed": 300,
-     "claimed": 290,
+     "claimed": 164,
      "hours": 17.6,
-     "jackpot_change": -102138,
-     "jackpots_hit_here": 1,
-     "t": "2026-12-13 16:25"
+     "jackpot_change": 188,
+     "jackpots_hit_here": 0,
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "184-triple-money-vault-progressive",
    "status": "active"
   },
@@ -6216,6 +6376,16 @@
       "jackpot": 1000,
       "left_pct": 43.8,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 1000,
+      "left_pct": 43.8,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 1000,
+      "left_pct": 43.7,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp185.jpg",
@@ -6238,45 +6408,45 @@
      },
      {
       "amt": 50,
-      "left": 433,
+      "left": 432,
       "total": 990
      },
      {
       "amt": 20,
-      "left": 474,
+      "left": 472,
       "total": 1080
      },
      {
       "amt": 10,
-      "left": 3785,
+      "left": 3777,
       "total": 8640
      },
      {
       "amt": 5,
-      "left": 18925,
+      "left": 18890,
       "total": 43200
      },
      {
       "amt": 2,
-      "left": 23663,
+      "left": 23619,
       "total": 54000
      },
      {
       "amt": 1,
-      "left": 61525,
+      "left": 61421,
       "total": 140400
      }
     ],
     "since": {
      "biggest_claimed": 50,
-     "claimed": 178,
+     "claimed": 194,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "185-sunny-money",
    "status": "active"
   },
@@ -6599,6 +6769,16 @@
       "jackpot": 7000,
       "left_pct": 61.4,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 7000,
+      "left_pct": 61.4,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 7000,
+      "left_pct": 61.4,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp187.jpg",
@@ -6626,60 +6806,60 @@
      },
      {
       "amt": 100,
-      "left": 491,
+      "left": 490,
       "total": 800
      },
      {
       "amt": 50,
-      "left": 984,
+      "left": 983,
       "total": 1600
      },
      {
       "amt": 30,
-      "left": 1179,
+      "left": 1178,
       "total": 1920
      },
      {
       "amt": 20,
-      "left": 6493,
+      "left": 6489,
       "total": 10560
      },
      {
       "amt": 10,
-      "left": 8846,
+      "left": 8837,
       "total": 14400
      },
      {
       "amt": 5,
-      "left": 11796,
+      "left": 11788,
       "total": 19200
      },
      {
       "amt": 4,
-      "left": 14743,
+      "left": 14739,
       "total": 24000
      },
      {
       "amt": 3,
-      "left": 26538,
+      "left": 26524,
       "total": 43200
      },
      {
       "amt": 2,
-      "left": 79609,
+      "left": 79559,
       "total": 129600
      }
     ],
     "since": {
      "biggest_claimed": 100,
-     "claimed": 110,
+     "claimed": 92,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "187-match-for-cash",
    "status": "active"
   },
@@ -7002,6 +7182,16 @@
       "jackpot": 5000,
       "left_pct": 47.8,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 5000,
+      "left_pct": 47.8,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 5000,
+      "left_pct": 47.8,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp189.jpg",
@@ -7064,10 +7254,10 @@
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "189-fast-cash-bingo",
    "status": "active"
   },
@@ -7390,6 +7580,16 @@
       "jackpot": 61879,
       "left_pct": 41.7,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 62353,
+      "left_pct": 41.7,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 62757,
+      "left_pct": 41.6,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp192.jpg",
@@ -7398,9 +7598,19 @@
      "left": 2,
      "start": null,
      "total": 5,
-     "value": 61879
+     "value": 62757
     },
     "jackpot_log": [
+     {
+      "left": 2,
+      "t": "2026-12-15 09:58",
+      "v": 62757
+     },
+     {
+      "left": 2,
+      "t": "2026-12-14 16:25",
+      "v": 62353
+     },
      {
       "left": 2,
       "t": "2026-12-14 09:58",
@@ -7723,7 +7933,7 @@
     "odds": 3.1,
     "prizes": [
      {
-      "amt": 61879,
+      "amt": 62757,
       "jackpot": true,
       "left": 2,
       "total": 5
@@ -7735,50 +7945,50 @@
      },
      {
       "amt": 300,
-      "left": 360,
+      "left": 359,
       "total": 875
      },
      {
       "amt": 150,
-      "left": 419,
+      "left": 417,
       "total": 1000
      },
      {
       "amt": 100,
-      "left": 624,
+      "left": 623,
       "total": 1500
      },
      {
       "amt": 50,
-      "left": 12496,
+      "left": 12464,
       "total": 30000
      },
      {
       "amt": 30,
-      "left": 22509,
+      "left": 22444,
       "total": 54000
      },
      {
       "amt": 20,
-      "left": 39992,
+      "left": 39878,
       "total": 96000
      },
      {
       "amt": 10,
-      "left": 85027,
+      "left": 84784,
       "total": 204000
      }
     ],
     "since": {
-     "biggest_claimed": 1000,
-     "claimed": 391,
+     "biggest_claimed": 300,
+     "claimed": 458,
      "hours": 17.6,
-     "jackpot_change": 378,
+     "jackpot_change": 404,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "192-triple-red-7s-progressive",
    "status": "active"
   },
@@ -8101,6 +8311,16 @@
       "jackpot": 500,
       "left_pct": 23.9,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 500,
+      "left_pct": 23.9,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 500,
+      "left_pct": 23.7,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp193.jpg",
@@ -8113,30 +8333,30 @@
     "prizes": [
      {
       "amt": 500,
-      "left": 859,
+      "left": 852,
       "total": 3600
      },
      {
       "amt": 200,
-      "left": 1433,
+      "left": 1423,
       "total": 6000
      },
      {
       "amt": 100,
-      "left": 35810,
+      "left": 35544,
       "total": 150000
      }
     ],
     "since": {
      "biggest_claimed": 500,
-     "claimed": 247,
+     "claimed": 283,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "193-100-200-500-blowout",
    "status": "active"
   },
@@ -8459,6 +8679,16 @@
       "jackpot": 10000,
       "left_pct": 79.7,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 10000,
+      "left_pct": 79.7,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 10000,
+      "left_pct": 79.7,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp196.jpg",
@@ -8496,50 +8726,50 @@
      },
      {
       "amt": 75,
-      "left": 862,
+      "left": 861,
       "total": 1080
      },
      {
       "amt": 50,
-      "left": 4307,
+      "left": 4302,
       "total": 5400
      },
      {
       "amt": 25,
-      "left": 7750,
+      "left": 7748,
       "total": 9720
      },
      {
       "amt": 20,
-      "left": 25835,
+      "left": 25821,
       "total": 32400
      },
      {
       "amt": 15,
-      "left": 34446,
+      "left": 34425,
       "total": 43200
      },
      {
       "amt": 10,
-      "left": 51681,
+      "left": 51653,
       "total": 64800
      },
      {
       "amt": 5,
-      "left": 129175,
+      "left": 129100,
       "total": 162000
      }
     ],
     "since": {
-     "biggest_claimed": 100,
-     "claimed": 128,
+     "biggest_claimed": 75,
+     "claimed": 146,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "196-slingo",
    "status": "active"
   },
@@ -8862,6 +9092,16 @@
       "jackpot": 285810,
       "left_pct": 77.0,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 286434,
+      "left_pct": 77.0,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 287100,
+      "left_pct": 76.9,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp198.jpg",
@@ -8870,9 +9110,19 @@
      "left": 9,
      "start": null,
      "total": 10,
-     "value": 285810
+     "value": 287100
     },
     "jackpot_log": [
+     {
+      "left": 9,
+      "t": "2026-12-15 09:58",
+      "v": 287100
+     },
+     {
+      "left": 9,
+      "t": "2026-12-14 16:25",
+      "v": 286434
+     },
      {
       "left": 9,
       "t": "2026-12-14 09:58",
@@ -9195,7 +9445,7 @@
     "odds": 2.93,
     "prizes": [
      {
-      "amt": 285810,
+      "amt": 287100,
       "jackpot": true,
       "left": 9,
       "total": 10
@@ -9207,7 +9457,7 @@
      },
      {
       "amt": 500,
-      "left": 1074,
+      "left": 1073,
       "total": 1400
      },
      {
@@ -9217,45 +9467,45 @@
      },
      {
       "amt": 200,
-      "left": 3232,
+      "left": 3231,
       "total": 4200
      },
      {
       "amt": 100,
-      "left": 7327,
+      "left": 7323,
       "total": 9520
      },
      {
       "amt": 50,
-      "left": 45248,
+      "left": 45229,
       "total": 58800
      },
      {
       "amt": 40,
-      "left": 96974,
+      "left": 96922,
       "total": 126000
      },
      {
       "amt": 25,
-      "left": 103427,
+      "left": 103380,
       "total": 134400
      },
      {
       "amt": 20,
-      "left": 181017,
+      "left": 180915,
       "total": 235200
      }
     ],
     "since": {
      "biggest_claimed": 500,
-     "claimed": 186,
+     "claimed": 226,
      "hours": 17.6,
-     "jackpot_change": 690,
+     "jackpot_change": 666,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "198-jumbo-bucks-progressive",
    "status": "active"
   },
@@ -9578,6 +9828,16 @@
       "jackpot": 1776,
       "left_pct": 33.3,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 1776,
+      "left_pct": 33.3,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 1776,
+      "left_pct": 33.2,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp199.jpg",
@@ -9600,40 +9860,40 @@
      },
      {
       "amt": 50,
-      "left": 121,
+      "left": 120,
       "total": 360
      },
      {
       "amt": 20,
-      "left": 960,
+      "left": 956,
       "total": 2880
      },
      {
       "amt": 5,
-      "left": 2402,
+      "left": 2391,
       "total": 7200
      },
      {
       "amt": 2,
-      "left": 7810,
+      "left": 7772,
       "total": 23400
      },
      {
       "amt": 1,
-      "left": 17029,
+      "left": 16939,
       "total": 51120
      }
     ],
     "since": {
-     "biggest_claimed": 20,
-     "claimed": 132,
+     "biggest_claimed": 50,
+     "claimed": 144,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "199-stars-and-stripes",
    "status": "active"
   },
@@ -9956,6 +10216,16 @@
       "jackpot": 111386,
       "left_pct": 92.7,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 111610,
+      "left_pct": 92.7,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 111867,
+      "left_pct": 92.7,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp200.jpg",
@@ -9964,9 +10234,19 @@
      "left": 5,
      "start": null,
      "total": 5,
-     "value": 111386
+     "value": 111867
     },
     "jackpot_log": [
+     {
+      "left": 5,
+      "t": "2026-12-15 09:58",
+      "v": 111867
+     },
+     {
+      "left": 5,
+      "t": "2026-12-14 16:25",
+      "v": 111610
+     },
      {
       "left": 5,
       "t": "2026-12-14 09:58",
@@ -10289,57 +10569,57 @@
     "odds": 3.21,
     "prizes": [
      {
-      "amt": 111386,
+      "amt": 111867,
       "jackpot": true,
       "left": 5,
       "total": 5
      },
      {
       "amt": 1000,
-      "left": 277,
+      "left": 276,
       "total": 300
      },
      {
       "amt": 250,
-      "left": 2412,
+      "left": 2411,
       "total": 2600
      },
      {
       "amt": 100,
-      "left": 4642,
+      "left": 4640,
       "total": 5000
      },
      {
       "amt": 50,
-      "left": 16691,
+      "left": 16680,
       "total": 18000
      },
      {
       "amt": 30,
-      "left": 33391,
+      "left": 33369,
       "total": 36000
      },
      {
       "amt": 20,
-      "left": 111295,
+      "left": 111235,
       "total": 120000
      },
      {
       "amt": 10,
-      "left": 178077,
+      "left": 177969,
       "total": 192000
      }
     ],
     "since": {
-     "biggest_claimed": 250,
-     "claimed": 186,
+     "biggest_claimed": 1000,
+     "claimed": 205,
      "hours": 17.6,
-     "jackpot_change": 229,
+     "jackpot_change": 257,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "200-crossword-jackpot-progressive",
    "status": "active"
   },
@@ -10905,6 +11185,16 @@
       "jackpot": 13536,
       "left_pct": 78.7,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 13788,
+      "left_pct": 78.7,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 14027,
+      "left_pct": 78.6,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp202.jpg",
@@ -10913,9 +11203,19 @@
      "left": 8,
      "start": 7194,
      "total": 10,
-     "value": 13536
+     "value": 14027
     },
     "jackpot_log": [
+     {
+      "left": 8,
+      "t": "2026-12-15 09:58",
+      "v": 14027
+     },
+     {
+      "left": 8,
+      "t": "2026-12-14 16:25",
+      "v": 13788
+     },
      {
       "left": 8,
       "t": "2026-12-14 09:58",
@@ -11238,7 +11538,7 @@
     "odds": 3.49,
     "prizes": [
      {
-      "amt": 13536,
+      "amt": 14027,
       "jackpot": true,
       "left": 8,
       "total": 10
@@ -11265,55 +11565,55 @@
      },
      {
       "amt": 200,
-      "left": 376,
+      "left": 375,
       "total": 480
      },
      {
       "amt": 140,
-      "left": 566,
+      "left": 565,
       "total": 720
      },
      {
       "amt": 100,
-      "left": 990,
+      "left": 988,
       "total": 1260
      },
      {
       "amt": 70,
-      "left": 3402,
+      "left": 3396,
       "total": 4320
      },
      {
       "amt": 35,
-      "left": 28334,
+      "left": 28286,
       "total": 36000
      },
      {
       "amt": 20,
-      "left": 2267,
+      "left": 2264,
       "total": 2880
      },
      {
       "amt": 10,
-      "left": 77099,
+      "left": 76981,
       "total": 97920
      },
      {
       "amt": 5,
-      "left": 212024,
+      "left": 211723,
       "total": 269280
      }
     ],
     "since": {
      "biggest_claimed": 200,
-     "claimed": 446,
+     "claimed": 480,
      "hours": 17.6,
-     "jackpot_change": 236,
+     "jackpot_change": 239,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "202-xtreme-multiplier-progressive",
    "status": "active"
   },
@@ -11636,12 +11936,22 @@
       "jackpot": 2000,
       "left_pct": 77.5,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 2000,
+      "left_pct": 77.5,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 2000,
+      "left_pct": 77.4,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp204.jpg",
     "jackpot": null,
     "jackpot_log": [],
-    "left_pct": 78,
+    "left_pct": 77,
     "n": "204",
     "name": "$20 On The Spot",
     "odds": 4.52,
@@ -11663,30 +11973,30 @@
      },
      {
       "amt": 20,
-      "left": 14881,
+      "left": 14857,
       "total": 19200
      },
      {
       "amt": 2,
-      "left": 55806,
+      "left": 55720,
       "total": 72000
      },
      {
       "amt": 1,
-      "left": 134876,
+      "left": 134668,
       "total": 174000
      }
     ],
     "since": {
      "biggest_claimed": 20,
-     "claimed": 367,
+     "claimed": 318,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "204-20-on-the-spot",
    "status": "active"
   },
@@ -12009,6 +12319,16 @@
       "jackpot": 5000,
       "left_pct": 74.9,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 5000,
+      "left_pct": 74.9,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 5000,
+      "left_pct": 74.5,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp205.jpg",
@@ -12041,40 +12361,40 @@
      },
      {
       "amt": 50,
-      "left": 449,
+      "left": 446,
       "total": 600
      },
      {
       "amt": 20,
-      "left": 3595,
+      "left": 3579,
       "total": 4800
      },
      {
       "amt": 10,
-      "left": 7189,
+      "left": 7157,
       "total": 9600
      },
      {
       "amt": 5,
-      "left": 30562,
+      "left": 30403,
       "total": 40800
      },
      {
       "amt": 2,
-      "left": 50338,
+      "left": 50087,
       "total": 67200
      }
     ],
     "since": {
      "biggest_claimed": 50,
-     "claimed": 457,
+     "claimed": 461,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "205-winter-fast-cash-bingo",
    "status": "active"
   },
@@ -12397,6 +12717,16 @@
       "jackpot": 1000,
       "left_pct": 78.1,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 1000,
+      "left_pct": 78.1,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 1000,
+      "left_pct": 77.9,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp206.jpg",
@@ -12409,55 +12739,55 @@
     "prizes": [
      {
       "amt": 1000,
-      "left": 291,
+      "left": 290,
       "total": 372
      },
      {
       "amt": 200,
-      "left": 467,
+      "left": 466,
       "total": 600
      },
      {
       "amt": 100,
-      "left": 940,
+      "left": 935,
       "total": 1200
      },
      {
       "amt": 50,
-      "left": 2814,
+      "left": 2804,
       "total": 3600
      },
      {
       "amt": 40,
-      "left": 5625,
+      "left": 5603,
       "total": 7200
      },
      {
       "amt": 25,
-      "left": 11258,
+      "left": 11220,
       "total": 14400
      },
      {
       "amt": 20,
-      "left": 25318,
+      "left": 25225,
       "total": 32400
      },
      {
       "amt": 10,
-      "left": 39384,
+      "left": 39247,
       "total": 50400
      }
     ],
     "since": {
      "biggest_claimed": 1000,
-     "claimed": 310,
+     "claimed": 307,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "206-holiday-blowout",
    "status": "active"
   },
@@ -12780,6 +13110,16 @@
       "jackpot": 30000,
       "left_pct": 94.1,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 30000,
+      "left_pct": 94.1,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 30000,
+      "left_pct": 94.0,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp207.jpg",
@@ -12812,50 +13152,50 @@
      },
      {
       "amt": 100,
-      "left": 889,
+      "left": 887,
       "total": 944
      },
      {
       "amt": 50,
-      "left": 4520,
+      "left": 4513,
       "total": 4800
      },
      {
       "amt": 25,
-      "left": 8131,
+      "left": 8120,
       "total": 8640
      },
      {
       "amt": 20,
-      "left": 27107,
+      "left": 27071,
       "total": 28800
      },
      {
       "amt": 15,
-      "left": 36142,
+      "left": 36111,
       "total": 38400
      },
      {
       "amt": 10,
-      "left": 54206,
+      "left": 54151,
       "total": 57600
      },
      {
       "amt": 5,
-      "left": 135543,
+      "left": 135390,
       "total": 144000
      }
     ],
     "since": {
-     "biggest_claimed": 50,
-     "claimed": 293,
+     "biggest_claimed": 100,
+     "claimed": 295,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "207-prize-pyramid",
    "status": "active"
   },
@@ -12998,6 +13338,16 @@
       "jackpot": 888,
       "left_pct": 94.0,
       "t": "2026-12-14 09:58"
+     },
+     {
+      "jackpot": 888,
+      "left_pct": 94.0,
+      "t": "2026-12-14 16:25"
+     },
+     {
+      "jackpot": 888,
+      "left_pct": 93.6,
+      "t": "2026-12-15 09:58"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/az/fp208.jpg",
@@ -13020,50 +13370,50 @@
      },
      {
       "amt": 88,
-      "left": 182,
+      "left": 180,
       "total": 195
      },
      {
       "amt": 25,
-      "left": 283,
+      "left": 281,
       "total": 300
      },
      {
       "amt": 18,
-      "left": 1353,
+      "left": 1348,
       "total": 1440
      },
      {
       "amt": 8,
-      "left": 3385,
+      "left": 3370,
       "total": 3600
      },
      {
       "amt": 5,
-      "left": 6762,
+      "left": 6741,
       "total": 7200
      },
      {
       "amt": 2,
-      "left": 22005,
+      "left": 21902,
       "total": 23400
      },
      {
       "amt": 1,
-      "left": 48067,
+      "left": 47846,
       "total": 51120
      }
     ],
     "since": {
      "biggest_claimed": 88,
-     "claimed": 376,
+     "claimed": 369,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:25"
+     "t": "2026-12-14 16:25"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "208-year-of-the-goat",
    "status": "active"
   }
@@ -13745,16 +14095,6 @@
      {
       "jackpot": 2500,
       "left_pct": 71.2,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 2500,
-      "left_pct": 71.2,
-      "t": "2026-10-16 09:55"
-     },
-     {
-      "jackpot": 2500,
-      "left_pct": 71.2,
       "t": "2026-10-16 16:20"
      },
      {
@@ -14341,6 +14681,16 @@
       "jackpot": 2500,
       "left_pct": 70.5,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 2500,
+      "left_pct": 70.5,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 2500,
+      "left_pct": 70.5,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp851.jpg",
@@ -14383,7 +14733,7 @@
      },
      {
       "amt": 20,
-      "left": 1354,
+      "left": 1353,
       "total": 1920
      },
      {
@@ -14393,35 +14743,35 @@
      },
      {
       "amt": 10,
-      "left": 13537,
+      "left": 13535,
       "total": 19200
      },
      {
       "amt": 5,
-      "left": 33835,
+      "left": 33829,
       "total": 48000
      },
      {
       "amt": 4,
-      "left": 60914,
+      "left": 60904,
       "total": 86400
      },
      {
       "amt": 2,
-      "left": 74520,
+      "left": 74506,
       "total": 105600
      }
     ],
     "since": {
-     "biggest_claimed": 30,
-     "claimed": 26,
+     "biggest_claimed": 20,
+     "claimed": 33,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "851-buckets-of-cash",
    "status": "active"
   },
@@ -14430,16 +14780,6 @@
    "game": {
     "cost": 2.0,
     "history": [
-     {
-      "jackpot": 2500,
-      "left_pct": 77.8,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 2500,
-      "left_pct": 77.8,
-      "t": "2026-10-16 09:55"
-     },
      {
       "jackpot": 2500,
       "left_pct": 77.8,
@@ -15029,6 +15369,16 @@
       "jackpot": 2500,
       "left_pct": 77.2,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 2500,
+      "left_pct": 77.2,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 2500,
+      "left_pct": 77.2,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp852.jpg",
@@ -15081,35 +15431,35 @@
      },
      {
       "amt": 10,
-      "left": 14826,
+      "left": 14824,
       "total": 19200
      },
      {
       "amt": 5,
-      "left": 44477,
+      "left": 44474,
       "total": 57600
      },
      {
       "amt": 3,
-      "left": 59302,
+      "left": 59298,
       "total": 76800
      },
      {
       "amt": 2,
-      "left": 81545,
+      "left": 81534,
       "total": 105600
      }
     ],
     "since": {
-     "biggest_claimed": 5,
-     "claimed": 26,
+     "biggest_claimed": 10,
+     "claimed": 20,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "852-lucky-gems",
    "status": "active"
   },
@@ -15118,16 +15468,6 @@
    "game": {
     "cost": 5.0,
     "history": [
-     {
-      "jackpot": 25000,
-      "left_pct": 67.8,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 25000,
-      "left_pct": 67.8,
-      "t": "2026-10-16 09:55"
-     },
      {
       "jackpot": 25000,
       "left_pct": 67.8,
@@ -15717,6 +16057,16 @@
       "jackpot": 25000,
       "left_pct": 66.7,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 25000,
+      "left_pct": 66.7,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 25000,
+      "left_pct": 66.7,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp853.jpg",
@@ -15764,40 +16114,40 @@
      },
      {
       "amt": 100,
-      "left": 1067,
+      "left": 1065,
       "total": 1350
      },
      {
       "amt": 50,
-      "left": 6404,
+      "left": 6401,
       "total": 10500
      },
      {
       "amt": 20,
-      "left": 7215,
+      "left": 7213,
       "total": 10800
      },
      {
       "amt": 10,
-      "left": 25213,
+      "left": 25206,
       "total": 37200
      },
      {
       "amt": 5,
-      "left": 72061,
+      "left": 72040,
       "total": 108000
      }
     ],
     "since": {
-     "biggest_claimed": 125,
-     "claimed": 21,
+     "biggest_claimed": 100,
+     "claimed": 35,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "853-loaded-doubler",
    "status": "active"
   },
@@ -15806,16 +16156,6 @@
    "game": {
     "cost": 5.0,
     "history": [
-     {
-      "jackpot": 25000,
-      "left_pct": 62.7,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 25000,
-      "left_pct": 62.7,
-      "t": "2026-10-16 09:55"
-     },
      {
       "jackpot": 25000,
       "left_pct": 62.7,
@@ -16405,6 +16745,16 @@
       "jackpot": 25000,
       "left_pct": 61.6,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 25000,
+      "left_pct": 61.6,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 25000,
+      "left_pct": 61.6,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp854.jpg",
@@ -16447,40 +16797,40 @@
      },
      {
       "amt": 30,
-      "left": 8482,
+      "left": 8480,
       "total": 12000
      },
      {
       "amt": 20,
-      "left": 6637,
+      "left": 6632,
       "total": 10800
      },
      {
       "amt": 15,
-      "left": 3689,
+      "left": 3687,
       "total": 6000
      },
      {
       "amt": 10,
-      "left": 18424,
+      "left": 18419,
       "total": 30000
      },
      {
       "amt": 5,
-      "left": 62718,
+      "left": 62699,
       "total": 102000
      }
     ],
     "since": {
-     "biggest_claimed": 50,
-     "claimed": 20,
+     "biggest_claimed": 30,
+     "claimed": 33,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "854-crazy-wild-cash",
    "status": "active"
   },
@@ -16489,16 +16839,6 @@
    "game": {
     "cost": 5.0,
     "history": [
-     {
-      "jackpot": 25000,
-      "left_pct": 54.5,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 25000,
-      "left_pct": 54.5,
-      "t": "2026-10-16 09:55"
-     },
      {
       "jackpot": 25000,
       "left_pct": 54.5,
@@ -17088,6 +17428,16 @@
       "jackpot": 25000,
       "left_pct": 52.8,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 25000,
+      "left_pct": 52.8,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 25000,
+      "left_pct": 52.8,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp855.jpg",
@@ -17120,40 +17470,40 @@
      },
      {
       "amt": 50,
-      "left": 3621,
+      "left": 3617,
       "total": 7125
      },
      {
       "amt": 25,
-      "left": 10462,
+      "left": 10458,
       "total": 19500
      },
      {
       "amt": 15,
-      "left": 1903,
+      "left": 1902,
       "total": 3600
      },
      {
       "amt": 10,
-      "left": 19024,
+      "left": 19011,
       "total": 36000
      },
      {
       "amt": 5,
-      "left": 53897,
+      "left": 53871,
       "total": 102000
      }
     ],
     "since": {
      "biggest_claimed": 50,
-     "claimed": 41,
+     "claimed": 48,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "855-money-bag-bonus",
    "status": "active"
   },
@@ -17832,16 +18182,6 @@
     "history": [
      {
       "jackpot": 75000,
-      "left_pct": 62.3,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 75000,
-      "left_pct": 62.2,
-      "t": "2026-10-16 09:55"
-     },
-     {
-      "jackpot": 75000,
       "left_pct": 62.2,
       "t": "2026-10-16 16:20"
      },
@@ -18429,6 +18769,16 @@
       "jackpot": 75000,
       "left_pct": 61.0,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 75000,
+      "left_pct": 61.0,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 75000,
+      "left_pct": 61.0,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp857.jpg",
@@ -18451,7 +18801,7 @@
      },
      {
       "amt": 500,
-      "left": 185,
+      "left": 184,
       "total": 300
      },
      {
@@ -18471,40 +18821,40 @@
      },
      {
       "amt": 40,
-      "left": 6102,
+      "left": 6099,
       "total": 10000
      },
      {
       "amt": 25,
-      "left": 9751,
+      "left": 9749,
       "total": 16000
      },
      {
       "amt": 20,
-      "left": 8781,
+      "left": 8779,
       "total": 14400
      },
      {
       "amt": 15,
-      "left": 17567,
+      "left": 17559,
       "total": 28800
      },
      {
       "amt": 10,
-      "left": 40967,
+      "left": 40949,
       "total": 67200
      }
     ],
     "since": {
-     "biggest_claimed": 40,
-     "claimed": 21,
+     "biggest_claimed": 500,
+     "claimed": 34,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "857-fat-wallet",
    "status": "active"
   },
@@ -18513,16 +18863,6 @@
    "game": {
     "cost": 20.0,
     "history": [
-     {
-      "jackpot": 100000,
-      "left_pct": 63.8,
-      "t": "2026-10-10 09:55"
-     },
-     {
-      "jackpot": 100000,
-      "left_pct": 63.8,
-      "t": "2026-10-10 16:20"
-     },
      {
       "jackpot": 100000,
       "left_pct": 63.8,
@@ -19112,6 +19452,16 @@
       "jackpot": 100000,
       "left_pct": 61.9,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 61.9,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 61.9,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp858.jpg",
@@ -19139,17 +19489,17 @@
      },
      {
       "amt": 200,
-      "left": 2825,
+      "left": 2823,
       "total": 4050
      },
      {
       "amt": 100,
-      "left": 5079,
+      "left": 5076,
       "total": 8100
      },
      {
       "amt": 50,
-      "left": 2479,
+      "left": 2476,
       "total": 4200
      },
      {
@@ -19159,25 +19509,25 @@
      },
      {
       "amt": 30,
-      "left": 1857,
+      "left": 1856,
       "total": 2700
      },
      {
       "amt": 20,
-      "left": 66908,
+      "left": 66866,
       "total": 108000
      }
     ],
     "since": {
      "biggest_claimed": 200,
-     "claimed": 34,
+     "claimed": 51,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "858-diamond-mine",
    "status": "active"
   },
@@ -19186,16 +19536,6 @@
    "game": {
     "cost": 20.0,
     "history": [
-     {
-      "jackpot": 100000,
-      "left_pct": 58.6,
-      "t": "2026-10-07 09:55"
-     },
-     {
-      "jackpot": 100000,
-      "left_pct": 58.6,
-      "t": "2026-10-07 16:20"
-     },
      {
       "jackpot": 100000,
       "left_pct": 58.6,
@@ -19785,6 +20125,16 @@
       "jackpot": 100000,
       "left_pct": 55.9,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 55.9,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 55.8,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp859.jpg",
@@ -19812,12 +20162,12 @@
      },
      {
       "amt": 300,
-      "left": 1005,
+      "left": 1003,
       "total": 1350
      },
      {
       "amt": 200,
-      "left": 1288,
+      "left": 1286,
       "total": 2586
      },
      {
@@ -19827,30 +20177,30 @@
      },
      {
       "amt": 60,
-      "left": 2124,
+      "left": 2119,
       "total": 4200
      },
      {
       "amt": 40,
-      "left": 4242,
+      "left": 4238,
       "total": 6300
      },
      {
       "amt": 20,
-      "left": 65321,
+      "left": 65261,
       "total": 117000
      }
     ],
     "since": {
-     "biggest_claimed": 200,
-     "claimed": 44,
+     "biggest_claimed": 300,
+     "claimed": 73,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "859-cherry-twist",
    "status": "active"
   },
@@ -19859,16 +20209,6 @@
    "game": {
     "cost": 10.0,
     "history": [
-     {
-      "jackpot": 14603,
-      "left_pct": 86.4,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 14675,
-      "left_pct": 86.4,
-      "t": "2026-10-16 09:55"
-     },
      {
       "jackpot": 14751,
       "left_pct": 86.4,
@@ -20458,6 +20798,16 @@
       "jackpot": 22237,
       "left_pct": 85.6,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 22287,
+      "left_pct": 85.6,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 22344,
+      "left_pct": 85.6,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp864.jpg",
@@ -20466,9 +20816,19 @@
      "left": 13,
      "start": 10000,
      "total": 16,
-     "value": 22237
+     "value": 22344
     },
     "jackpot_log": [
+     {
+      "left": 13,
+      "t": "2026-12-15 09:55",
+      "v": 22344
+     },
+     {
+      "left": 13,
+      "t": "2026-12-14 16:20",
+      "v": 22287
+     },
      {
       "left": 13,
       "t": "2026-12-14 09:55",
@@ -21058,16 +21418,6 @@
       "left": 13,
       "t": "2026-10-16 16:20",
       "v": 14751
-     },
-     {
-      "left": 13,
-      "t": "2026-10-16 09:55",
-      "v": 14675
-     },
-     {
-      "left": 13,
-      "t": "2026-10-15 16:20",
-      "v": 14603
      }
     ],
     "left_pct": 86,
@@ -21076,7 +21426,7 @@
     "odds": 3.36,
     "prizes": [
      {
-      "amt": 22237,
+      "amt": 22344,
       "jackpot": true,
       "left": 13,
       "total": 16
@@ -21088,50 +21438,50 @@
      },
      {
       "amt": 100,
-      "left": 1780,
+      "left": 1779,
       "total": 2080
      },
      {
       "amt": 50,
-      "left": 14801,
+      "left": 14797,
       "total": 17280
      },
      {
       "amt": 40,
-      "left": 16443,
+      "left": 16441,
       "total": 19200
      },
      {
       "amt": 30,
-      "left": 24665,
+      "left": 24663,
       "total": 28800
      },
      {
       "amt": 20,
-      "left": 42748,
+      "left": 42745,
       "total": 49920
      },
      {
       "amt": 15,
-      "left": 37001,
+      "left": 36996,
       "total": 43200
      },
      {
       "amt": 10,
-      "left": 106878,
+      "left": 106863,
       "total": 124800
      }
     ],
     "since": {
-     "biggest_claimed": 50,
-     "claimed": 28,
+     "biggest_claimed": 100,
+     "claimed": 32,
      "hours": 17.6,
-     "jackpot_change": 41,
+     "jackpot_change": 57,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "864-lightning-fast-cash",
    "status": "active"
   },
@@ -21140,16 +21490,6 @@
    "game": {
     "cost": 20.0,
     "history": [
-     {
-      "jackpot": 43302,
-      "left_pct": 89.8,
-      "t": "2026-10-07 09:55"
-     },
-     {
-      "jackpot": 43412,
-      "left_pct": 89.8,
-      "t": "2026-10-07 16:20"
-     },
      {
       "jackpot": 43554,
       "left_pct": 89.7,
@@ -21739,6 +22079,16 @@
       "jackpot": 56520,
       "left_pct": 89.1,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 56588,
+      "left_pct": 89.1,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 56692,
+      "left_pct": 89.1,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp865.jpg",
@@ -21747,9 +22097,19 @@
      "left": 15,
      "start": 20000,
      "total": 16,
-     "value": 56520
+     "value": 56692
     },
     "jackpot_log": [
+     {
+      "left": 15,
+      "t": "2026-12-15 09:55",
+      "v": 56692
+     },
+     {
+      "left": 15,
+      "t": "2026-12-14 16:20",
+      "v": 56588
+     },
      {
       "left": 15,
       "t": "2026-12-14 09:55",
@@ -22339,16 +22699,6 @@
       "left": 15,
       "t": "2026-10-08 09:55",
       "v": 43554
-     },
-     {
-      "left": 15,
-      "t": "2026-10-07 16:20",
-      "v": 43412
-     },
-     {
-      "left": 15,
-      "t": "2026-10-07 09:55",
-      "v": 43302
      }
     ],
     "left_pct": 89,
@@ -22357,7 +22707,7 @@
     "odds": 2.93,
     "prizes": [
      {
-      "amt": 56520,
+      "amt": 56692,
       "jackpot": true,
       "left": 15,
       "total": 16
@@ -22389,35 +22739,35 @@
      },
      {
       "amt": 50,
-      "left": 29926,
+      "left": 29924,
       "total": 33600
      },
      {
       "amt": 40,
-      "left": 64128,
+      "left": 64122,
       "total": 72000
      },
      {
       "amt": 25,
-      "left": 68405,
+      "left": 68397,
       "total": 76800
      },
      {
       "amt": 20,
-      "left": 119709,
+      "left": 119695,
       "total": 134400
      }
     ],
     "since": {
      "biggest_claimed": 50,
-     "claimed": 27,
+     "claimed": 30,
      "hours": 17.6,
-     "jackpot_change": 106,
+     "jackpot_change": 104,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "865-multiplier-mania",
    "status": "active"
   },
@@ -22426,16 +22776,6 @@
    "game": {
     "cost": 1.0,
     "history": [
-     {
-      "jackpot": 1500,
-      "left_pct": 86.4,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 1500,
-      "left_pct": 86.3,
-      "t": "2026-10-16 09:55"
-     },
      {
       "jackpot": 1500,
       "left_pct": 86.3,
@@ -23025,6 +23365,16 @@
       "jackpot": 1500,
       "left_pct": 84.5,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 1500,
+      "left_pct": 84.5,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 1500,
+      "left_pct": 84.5,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp866.jpg",
@@ -23057,45 +23407,45 @@
      },
      {
       "amt": 20,
-      "left": 3246,
+      "left": 3244,
       "total": 3840
      },
      {
       "amt": 10,
-      "left": 3248,
+      "left": 3246,
       "total": 3840
      },
      {
       "amt": 5,
-      "left": 4870,
+      "left": 4868,
       "total": 5760
      },
      {
       "amt": 4,
-      "left": 32461,
+      "left": 32452,
       "total": 38400
      },
      {
       "amt": 2,
-      "left": 73043,
+      "left": 73016,
       "total": 86400
      },
      {
       "amt": 1,
-      "left": 121732,
+      "left": 121702,
       "total": 144000
      }
     ],
     "since": {
      "biggest_claimed": 20,
-     "claimed": 80,
+     "claimed": 72,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "866-win-pigs-fly",
    "status": "active"
   },
@@ -23108,6 +23458,16 @@
       "jackpot": 1500,
       "left_pct": 100.0,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 1500,
+      "left_pct": 100.0,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 1500,
+      "left_pct": 99.9,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp867.jpg",
@@ -23135,33 +23495,40 @@
      },
      {
       "amt": 20,
-      "left": 8640,
+      "left": 8632,
       "total": 8640
      },
      {
       "amt": 10,
-      "left": 2880,
+      "left": 2877,
       "total": 2880
      },
      {
       "amt": 5,
-      "left": 14400,
+      "left": 14390,
       "total": 14400
      },
      {
       "amt": 2,
-      "left": 74880,
+      "left": 74829,
       "total": 74880
      },
      {
       "amt": 1,
-      "left": 136320,
+      "left": 136207,
       "total": 136320
      }
     ],
-    "since": null
+    "since": {
+     "biggest_claimed": 20,
+     "claimed": 185,
+     "hours": 17.6,
+     "jackpot_change": null,
+     "jackpots_hit_here": 0,
+     "t": "2026-12-14 16:20"
+    }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "867-20-on-the-spot",
    "status": "active"
   },
@@ -23170,16 +23537,6 @@
    "game": {
     "cost": 2.0,
     "history": [
-     {
-      "jackpot": 2500,
-      "left_pct": 98.6,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 2500,
-      "left_pct": 98.6,
-      "t": "2026-10-16 09:55"
-     },
      {
       "jackpot": 2500,
       "left_pct": 98.6,
@@ -23769,6 +24126,16 @@
       "jackpot": 2500,
       "left_pct": 98.1,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 2500,
+      "left_pct": 98.1,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 2500,
+      "left_pct": 98.1,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp868.jpg",
@@ -23821,30 +24188,30 @@
      },
      {
       "amt": 5,
-      "left": 37679,
+      "left": 37677,
       "total": 38400
      },
      {
       "amt": 4,
-      "left": 94178,
+      "left": 94173,
       "total": 96000
      },
      {
       "amt": 2,
-      "left": 113029,
+      "left": 113023,
       "total": 115200
      }
     ],
     "since": {
-     "biggest_claimed": 20,
-     "claimed": 15,
+     "biggest_claimed": 5,
+     "claimed": 13,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "868-sunny-money",
    "status": "active"
   },
@@ -23853,16 +24220,6 @@
    "game": {
     "cost": 2.0,
     "history": [
-     {
-      "jackpot": 2500,
-      "left_pct": 98.1,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 2500,
-      "left_pct": 98.1,
-      "t": "2026-10-16 09:55"
-     },
      {
       "jackpot": 2500,
       "left_pct": 98.1,
@@ -24452,6 +24809,16 @@
       "jackpot": 2500,
       "left_pct": 97.6,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 2500,
+      "left_pct": 97.6,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 2500,
+      "left_pct": 97.6,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp869.jpg",
@@ -24489,35 +24856,35 @@
      },
      {
       "amt": 10,
-      "left": 18750,
+      "left": 18748,
       "total": 19200
      },
      {
       "amt": 5,
-      "left": 46863,
+      "left": 46861,
       "total": 48000
      },
      {
       "amt": 4,
-      "left": 84355,
+      "left": 84349,
       "total": 86400
      },
      {
       "amt": 2,
-      "left": 104972,
+      "left": 104962,
       "total": 107520
      }
     ],
     "since": {
-     "biggest_claimed": 5,
-     "claimed": 19,
+     "biggest_claimed": 10,
+     "claimed": 20,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "869-bloomin-bucks",
    "status": "active"
   },
@@ -24526,16 +24893,6 @@
    "game": {
     "cost": 5.0,
     "history": [
-     {
-      "jackpot": 7701,
-      "left_pct": 90.9,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 7770,
-      "left_pct": 90.9,
-      "t": "2026-10-16 09:55"
-     },
      {
       "jackpot": 7815,
       "left_pct": 90.9,
@@ -25125,6 +25482,16 @@
       "jackpot": 11986,
       "left_pct": 89.5,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 12017,
+      "left_pct": 89.5,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 12056,
+      "left_pct": 89.5,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp870.jpg",
@@ -25133,9 +25500,19 @@
      "left": 5,
      "start": 5000,
      "total": 6,
-     "value": 11986
+     "value": 12056
     },
     "jackpot_log": [
+     {
+      "left": 5,
+      "t": "2026-12-15 09:55",
+      "v": 12056
+     },
+     {
+      "left": 5,
+      "t": "2026-12-14 16:20",
+      "v": 12017
+     },
      {
       "left": 5,
       "t": "2026-12-14 09:55",
@@ -25725,16 +26102,6 @@
       "left": 5,
       "t": "2026-10-16 16:20",
       "v": 7815
-     },
-     {
-      "left": 5,
-      "t": "2026-10-16 09:55",
-      "v": 7770
-     },
-     {
-      "left": 5,
-      "t": "2026-10-15 16:20",
-      "v": 7701
      }
     ],
     "left_pct": 89,
@@ -25743,7 +26110,7 @@
     "odds": 3.38,
     "prizes": [
      {
-      "amt": 11986,
+      "amt": 12056,
       "jackpot": true,
       "left": 5,
       "total": 6
@@ -25770,35 +26137,35 @@
      },
      {
       "amt": 50,
-      "left": 2147,
+      "left": 2146,
       "total": 2400
      },
      {
       "amt": 20,
-      "left": 25770,
+      "left": 25763,
       "total": 28800
      },
      {
       "amt": 10,
-      "left": 49929,
+      "left": 49919,
       "total": 55800
      },
      {
       "amt": 5,
-      "left": 80540,
+      "left": 80523,
       "total": 90000
      }
     ],
     "since": {
      "biggest_claimed": 50,
-     "claimed": 31,
+     "claimed": 35,
      "hours": 17.6,
-     "jackpot_change": 30,
+     "jackpot_change": 39,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "870-home-run-riches-walk-off-winnings",
    "status": "active"
   },
@@ -25807,16 +26174,6 @@
    "game": {
     "cost": 5.0,
     "history": [
-     {
-      "jackpot": 25000,
-      "left_pct": 97.4,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 25000,
-      "left_pct": 97.4,
-      "t": "2026-10-16 09:55"
-     },
      {
       "jackpot": 25000,
       "left_pct": 97.4,
@@ -26406,6 +26763,16 @@
       "jackpot": 25000,
       "left_pct": 96.0,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 25000,
+      "left_pct": 96.0,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 25000,
+      "left_pct": 96.0,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp871.jpg",
@@ -26453,17 +26820,17 @@
      },
      {
       "amt": 20,
-      "left": 27655,
+      "left": 27650,
       "total": 28800
      },
      {
       "amt": 10,
-      "left": 53574,
+      "left": 53562,
       "total": 55800
      },
      {
       "amt": 5,
-      "left": 86418,
+      "left": 86406,
       "total": 90000
      }
     ],
@@ -26473,10 +26840,10 @@
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "871-rake-it-in",
    "status": "active"
   },
@@ -26489,6 +26856,16 @@
       "jackpot": 75000,
       "left_pct": 100.0,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 75000,
+      "left_pct": 100.0,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 75000,
+      "left_pct": 99.9,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp872.jpg",
@@ -26516,48 +26893,55 @@
      },
      {
       "amt": 250,
-      "left": 672,
+      "left": 671,
       "total": 672
      },
      {
       "amt": 100,
-      "left": 2300,
+      "left": 2299,
       "total": 2300
      },
      {
       "amt": 50,
-      "left": 4840,
+      "left": 4835,
       "total": 4840
      },
      {
       "amt": 40,
-      "left": 9280,
+      "left": 9277,
       "total": 9280
      },
      {
       "amt": 25,
-      "left": 15600,
+      "left": 15592,
       "total": 15600
      },
      {
       "amt": 20,
-      "left": 21120,
+      "left": 21107,
       "total": 21120
      },
      {
       "amt": 15,
-      "left": 33120,
+      "left": 33104,
       "total": 33120
      },
      {
       "amt": 10,
-      "left": 64800,
+      "left": 64756,
       "total": 64800
      }
     ],
-    "since": null
+    "since": {
+     "biggest_claimed": 250,
+     "claimed": 91,
+     "hours": 17.6,
+     "jackpot_change": null,
+     "jackpots_hit_here": 0,
+     "t": "2026-12-14 16:20"
+    }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "872-triple-play",
    "status": "active"
   },
@@ -26566,16 +26950,6 @@
    "game": {
     "cost": 20.0,
     "history": [
-     {
-      "jackpot": 100000,
-      "left_pct": 97.0,
-      "t": "2026-10-05 09:55"
-     },
-     {
-      "jackpot": 100000,
-      "left_pct": 97.0,
-      "t": "2026-10-05 16:20"
-     },
      {
       "jackpot": 100000,
       "left_pct": 96.9,
@@ -27165,6 +27539,16 @@
       "jackpot": 100000,
       "left_pct": 95.7,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 95.7,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 95.6,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp873.jpg",
@@ -27192,17 +27576,17 @@
      },
      {
       "amt": 200,
-      "left": 4364,
+      "left": 4362,
       "total": 4560
      },
      {
       "amt": 100,
-      "left": 7847,
+      "left": 7845,
       "total": 8200
      },
      {
       "amt": 50,
-      "left": 3828,
+      "left": 3826,
       "total": 4000
      },
      {
@@ -27217,20 +27601,20 @@
      },
      {
       "amt": 20,
-      "left": 103303,
+      "left": 103287,
       "total": 108000
      }
     ],
     "since": {
      "biggest_claimed": 200,
-     "claimed": 9,
+     "claimed": 22,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "873-high-stakes-lake",
    "status": "active"
   },
@@ -27239,16 +27623,6 @@
    "game": {
     "cost": 10.0,
     "history": [
-     {
-      "jackpot": 75000,
-      "left_pct": 98.6,
-      "t": "2026-10-15 16:20"
-     },
-     {
-      "jackpot": 75000,
-      "left_pct": 98.5,
-      "t": "2026-10-16 09:55"
-     },
      {
       "jackpot": 75000,
       "left_pct": 98.5,
@@ -27838,6 +28212,16 @@
       "jackpot": 75000,
       "left_pct": 97.0,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 75000,
+      "left_pct": 97.0,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 75000,
+      "left_pct": 97.0,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp874.jpg",
@@ -27910,7 +28294,7 @@
      },
      {
       "amt": 31,
-      "left": 6983,
+      "left": 6982,
       "total": 7200
      },
      {
@@ -27920,30 +28304,30 @@
      },
      {
       "amt": 20,
-      "left": 13967,
+      "left": 13966,
       "total": 14400
      },
      {
       "amt": 15,
-      "left": 27930,
+      "left": 27926,
       "total": 28800
      },
      {
       "amt": 10,
-      "left": 65195,
+      "left": 65181,
       "total": 67200
      }
     ],
     "since": {
-     "biggest_claimed": 500,
-     "claimed": 18,
+     "biggest_claimed": 31,
+     "claimed": 20,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "874-screamin-7s",
    "status": "active"
   },
@@ -28516,6 +28900,16 @@
       "jackpot": 1500,
       "left_pct": 97.1,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 1500,
+      "left_pct": 97.1,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 1500,
+      "left_pct": 97.0,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp875.jpg",
@@ -28548,7 +28942,7 @@
      },
      {
       "amt": 50,
-      "left": 292,
+      "left": 291,
       "total": 300
      },
      {
@@ -28558,40 +28952,40 @@
      },
      {
       "amt": 10,
-      "left": 4658,
+      "left": 4655,
       "total": 4800
      },
      {
       "amt": 5,
-      "left": 11180,
+      "left": 11177,
       "total": 11520
      },
      {
       "amt": 4,
-      "left": 33543,
+      "left": 33528,
       "total": 34560
      },
      {
       "amt": 2,
-      "left": 57774,
+      "left": 57744,
       "total": 59520
      },
      {
       "amt": 1,
-      "left": 132318,
+      "left": 132255,
       "total": 136320
      }
     ],
     "since": {
      "biggest_claimed": 50,
-     "claimed": 135,
+     "claimed": 115,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "875-candy-cane-lane",
    "status": "active"
   },
@@ -29164,6 +29558,16 @@
       "jackpot": 2500,
       "left_pct": 98.4,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 2500,
+      "left_pct": 98.4,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 2500,
+      "left_pct": 98.4,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp876.jpg",
@@ -29206,40 +29610,40 @@
      },
      {
       "amt": 20,
-      "left": 5669,
+      "left": 5668,
       "total": 5760
      },
      {
       "amt": 10,
-      "left": 17007,
+      "left": 17001,
       "total": 17280
      },
      {
       "amt": 5,
-      "left": 38728,
+      "left": 38718,
       "total": 39360
      },
      {
       "amt": 4,
-      "left": 75605,
+      "left": 75580,
       "total": 76800
      },
      {
       "amt": 2,
-      "left": 126610,
+      "left": 126565,
       "total": 128640
      }
     ],
     "since": {
-     "biggest_claimed": 30,
-     "claimed": 69,
+     "biggest_claimed": 20,
+     "claimed": 87,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "876-gnome-for-the-holidays",
    "status": "active"
   },
@@ -29812,6 +30216,16 @@
       "jackpot": 25000,
       "left_pct": 96.4,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 25000,
+      "left_pct": 96.4,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 25000,
+      "left_pct": 96.3,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp877.jpg",
@@ -29849,50 +30263,50 @@
      },
      {
       "amt": 100,
-      "left": 1256,
+      "left": 1255,
       "total": 1302
      },
      {
       "amt": 50,
-      "left": 3085,
+      "left": 3083,
       "total": 3200
      },
      {
       "amt": 40,
-      "left": 5397,
+      "left": 5393,
       "total": 5600
      },
      {
       "amt": 20,
-      "left": 12144,
+      "left": 12139,
       "total": 12600
      },
      {
       "amt": 15,
-      "left": 20247,
+      "left": 20234,
       "total": 21000
      },
      {
       "amt": 10,
-      "left": 32384,
+      "left": 32364,
       "total": 33600
      },
      {
       "amt": 5,
-      "left": 90236,
+      "left": 90178,
       "total": 93600
      }
     ],
     "since": {
-     "biggest_claimed": 50,
-     "claimed": 71,
+     "biggest_claimed": 100,
+     "claimed": 103,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "877-national-lampoons-christmas-vacation",
    "status": "active"
   },
@@ -30465,6 +30879,16 @@
       "jackpot": 75000,
       "left_pct": 97.7,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 75000,
+      "left_pct": 97.7,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 75000,
+      "left_pct": 97.7,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp878.jpg",
@@ -30492,7 +30916,7 @@
      },
      {
       "amt": 250,
-      "left": 624,
+      "left": 623,
       "total": 640
      },
      {
@@ -30502,45 +30926,45 @@
      },
      {
       "amt": 50,
-      "left": 5867,
+      "left": 5864,
       "total": 6000
      },
      {
       "amt": 40,
-      "left": 8203,
+      "left": 8201,
       "total": 8400
      },
      {
       "amt": 25,
-      "left": 14070,
+      "left": 14065,
       "total": 14400
      },
      {
       "amt": 20,
-      "left": 21105,
+      "left": 21094,
       "total": 21600
      },
      {
       "amt": 15,
-      "left": 31423,
+      "left": 31412,
       "total": 32160
      },
      {
       "amt": 10,
-      "left": 63784,
+      "left": 63757,
       "total": 65280
      }
     ],
     "since": {
      "biggest_claimed": 250,
-     "claimed": 36,
+     "claimed": 60,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "878-holiday-money-drop",
    "status": "active"
   },
@@ -31023,6 +31447,16 @@
       "jackpot": 100000,
       "left_pct": 97.1,
       "t": "2026-12-14 09:55"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 97.1,
+      "t": "2026-12-14 16:20"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 97.1,
+      "t": "2026-12-15 09:55"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ks/fp879.jpg",
@@ -31055,45 +31489,45 @@
      },
      {
       "amt": 100,
-      "left": 7966,
+      "left": 7963,
       "total": 8200
      },
      {
       "amt": 50,
-      "left": 3884,
+      "left": 3883,
       "total": 4000
      },
      {
       "amt": 40,
-      "left": 5438,
+      "left": 5434,
       "total": 5600
      },
      {
       "amt": 30,
-      "left": 2915,
+      "left": 2914,
       "total": 3000
      },
      {
       "amt": 25,
-      "left": 41945,
+      "left": 41929,
       "total": 43200
      },
      {
       "amt": 20,
-      "left": 52438,
+      "left": 52412,
       "total": 54000
      }
     ],
     "since": {
-     "biggest_claimed": 200,
-     "claimed": 37,
+     "biggest_claimed": 100,
+     "claimed": 51,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:20"
+     "t": "2026-12-14 16:20"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "879-treemendous-winnings",
    "status": "active"
   }
@@ -31104,16 +31538,6 @@
    "game": {
     "cost": 1.0,
     "history": [
-     {
-      "jackpot": 500,
-      "left_pct": 15.1,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 500,
-      "left_pct": 15.0,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 500,
       "left_pct": 15.0,
@@ -31703,12 +32127,22 @@
       "jackpot": 500,
       "left_pct": 8.6,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 500,
+      "left_pct": 8.6,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 500,
+      "left_pct": 8.5,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp103.jpg",
     "jackpot": null,
     "jackpot_log": [],
-    "left_pct": 9,
+    "left_pct": 8,
     "n": "103",
     "name": "Maryland Lottery Pick 3 FAST PLAY Edition",
     "odds": 4.29,
@@ -31725,50 +32159,50 @@
      },
      {
       "amt": 40,
-      "left": 280,
+      "left": 277,
       "total": 3280
      },
      {
       "amt": 20,
-      "left": 823,
+      "left": 816,
       "total": 9600
      },
      {
       "amt": 10,
-      "left": 2471,
+      "left": 2450,
       "total": 28800
      },
      {
       "amt": 5,
-      "left": 6995,
+      "left": 6930,
       "total": 81600
      },
      {
       "amt": 4,
-      "left": 11118,
+      "left": 11010,
       "total": 129600
      },
      {
       "amt": 2,
-      "left": 26758,
+      "left": 26499,
       "total": 312000
      },
      {
       "amt": 1,
-      "left": 47371,
+      "left": 46910,
       "total": 552000
      }
     ],
     "since": {
      "biggest_claimed": 40,
-     "claimed": 917,
+     "claimed": 924,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "103-maryland-lottery-pick-3-fast-play-edition",
    "status": "active"
   },
@@ -31777,16 +32211,6 @@
    "game": {
     "cost": 3.0,
     "history": [
-     {
-      "jackpot": 30000,
-      "left_pct": 85.0,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 30000,
-      "left_pct": 85.0,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 30000,
       "left_pct": 85.0,
@@ -32376,6 +32800,16 @@
       "jackpot": 30000,
       "left_pct": 83.6,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 30000,
+      "left_pct": 83.6,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 30000,
+      "left_pct": 83.5,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp104.jpg",
@@ -32398,45 +32832,45 @@
      },
      {
       "amt": 100,
-      "left": 4263,
+      "left": 4262,
       "total": 5100
      },
      {
       "amt": 50,
-      "left": 16714,
+      "left": 16709,
       "total": 20000
      },
      {
       "amt": 20,
-      "left": 64173,
+      "left": 64156,
       "total": 76800
      },
      {
       "amt": 10,
-      "left": 152424,
+      "left": 152385,
       "total": 182400
      },
      {
       "amt": 5,
-      "left": 324901,
+      "left": 324818,
       "total": 388800
      },
      {
       "amt": 2,
-      "left": 681882,
+      "left": 681705,
       "total": 816000
      }
     ],
     "since": {
      "biggest_claimed": 100,
-     "claimed": 303,
+     "claimed": 322,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "104-keno-fast-play-edition",
    "status": "active"
   },
@@ -32445,16 +32879,6 @@
    "game": {
     "cost": 30.0,
     "history": [
-     {
-      "jackpot": 670397,
-      "left_pct": 91.3,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 671549,
-      "left_pct": 91.3,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 672552,
       "left_pct": 91.3,
@@ -33044,6 +33468,16 @@
       "jackpot": 797085,
       "left_pct": 90.7,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 798012,
+      "left_pct": 90.7,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 799425,
+      "left_pct": 90.7,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp106.jpg",
@@ -33052,9 +33486,19 @@
      "left": 8,
      "start": null,
      "total": 9,
-     "value": 797085
+     "value": 799425
     },
     "jackpot_log": [
+     {
+      "left": 8,
+      "t": "2026-12-15 09:40",
+      "v": 799425
+     },
+     {
+      "left": 8,
+      "t": "2026-12-14 16:05",
+      "v": 798012
+     },
      {
       "left": 8,
       "t": "2026-12-14 09:40",
@@ -33644,16 +34088,6 @@
       "left": 8,
       "t": "2026-10-16 16:05",
       "v": 672552
-     },
-     {
-      "left": 8,
-      "t": "2026-10-16 09:40",
-      "v": 671549
-     },
-     {
-      "left": 8,
-      "t": "2026-10-15 16:05",
-      "v": 670397
      }
     ],
     "left_pct": 91,
@@ -33662,7 +34096,7 @@
     "odds": 2.77,
     "prizes": [
      {
-      "amt": 797085,
+      "amt": 799425,
       "jackpot": true,
       "left": 8,
       "total": 9
@@ -33674,7 +34108,7 @@
      },
      {
       "amt": 1000,
-      "left": 684,
+      "left": 683,
       "total": 750
      },
      {
@@ -33684,40 +34118,40 @@
      },
      {
       "amt": 200,
-      "left": 44910,
+      "left": 44902,
       "total": 49500
      },
      {
       "amt": 100,
-      "left": 111063,
+      "left": 111049,
       "total": 122400
      },
      {
       "amt": 50,
-      "left": 287444,
+      "left": 287410,
       "total": 316800
      },
      {
       "amt": 40,
-      "left": 400673,
+      "left": 400615,
       "total": 441600
      },
      {
       "amt": 30,
-      "left": 718601,
+      "left": 718530,
       "total": 792000
      }
     ],
     "since": {
-     "biggest_claimed": 200,
-     "claimed": 127,
+     "biggest_claimed": 1000,
+     "claimed": 186,
      "hours": 17.6,
-     "jackpot_change": 814,
+     "jackpot_change": 1413,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "106-ultimate-payday-progressive",
    "status": "active"
   },
@@ -34079,16 +34513,6 @@
    "game": {
     "cost": 5.0,
     "history": [
-     {
-      "jackpot": 80738,
-      "left_pct": 81.8,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 81158,
-      "left_pct": 81.8,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 81749,
       "left_pct": 81.8,
@@ -34678,6 +35102,16 @@
       "jackpot": 123055,
       "left_pct": 79.6,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 123412,
+      "left_pct": 79.6,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 123822,
+      "left_pct": 79.6,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp108.jpg",
@@ -34686,9 +35120,19 @@
      "left": 11,
      "start": null,
      "total": 15,
-     "value": 123055
+     "value": 123822
     },
     "jackpot_log": [
+     {
+      "left": 11,
+      "t": "2026-12-15 09:40",
+      "v": 123822
+     },
+     {
+      "left": 11,
+      "t": "2026-12-14 16:05",
+      "v": 123412
+     },
      {
       "left": 11,
       "t": "2026-12-14 09:40",
@@ -35278,16 +35722,6 @@
       "left": 11,
       "t": "2026-10-16 16:05",
       "v": 81749
-     },
-     {
-      "left": 11,
-      "t": "2026-10-16 09:40",
-      "v": 81158
-     },
-     {
-      "left": 11,
-      "t": "2026-10-15 16:05",
-      "v": 80738
      }
     ],
     "left_pct": 80,
@@ -35296,7 +35730,7 @@
     "odds": 4.23,
     "prizes": [
      {
-      "amt": 123055,
+      "amt": 123822,
       "jackpot": true,
       "left": 11,
       "total": 15
@@ -35323,50 +35757,50 @@
      },
      {
       "amt": 100,
-      "left": 26744,
+      "left": 26733,
       "total": 33600
      },
      {
       "amt": 50,
-      "left": 7642,
+      "left": 7638,
       "total": 9600
      },
      {
       "amt": 40,
-      "left": 15283,
+      "left": 15275,
       "total": 19200
      },
      {
       "amt": 20,
-      "left": 53492,
+      "left": 53466,
       "total": 67200
      },
      {
       "amt": 15,
-      "left": 95521,
+      "left": 95474,
       "total": 120000
      },
      {
       "amt": 10,
-      "left": 282743,
+      "left": 282599,
       "total": 355200
      },
      {
       "amt": 5,
-      "left": 420288,
+      "left": 420082,
       "total": 528000
      }
     ],
     "since": {
      "biggest_claimed": 100,
-     "claimed": 405,
+     "claimed": 446,
      "hours": 17.6,
-     "jackpot_change": 395,
+     "jackpot_change": 410,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "108-cash-combination",
    "status": "active"
   },
@@ -35375,16 +35809,6 @@
    "game": {
     "cost": 20.0,
     "history": [
-     {
-      "jackpot": 302177,
-      "left_pct": 90.4,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 303367,
-      "left_pct": 90.3,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 304620,
       "left_pct": 90.3,
@@ -35974,6 +36398,16 @@
       "jackpot": 394115,
       "left_pct": 89.5,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 394682,
+      "left_pct": 89.5,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 395475,
+      "left_pct": 89.5,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp109.jpg",
@@ -35982,9 +36416,19 @@
      "left": 18,
      "start": 300935,
      "total": 20,
-     "value": 394115
+     "value": 395475
     },
     "jackpot_log": [
+     {
+      "left": 18,
+      "t": "2026-12-15 09:40",
+      "v": 395475
+     },
+     {
+      "left": 18,
+      "t": "2026-12-14 16:05",
+      "v": 394682
+     },
      {
       "left": 18,
       "t": "2026-12-14 09:40",
@@ -36574,16 +37018,6 @@
       "left": 18,
       "t": "2026-10-16 16:05",
       "v": 304620
-     },
-     {
-      "left": 18,
-      "t": "2026-10-16 09:40",
-      "v": 303367
-     },
-     {
-      "left": 19,
-      "t": "2026-10-15 16:05",
-      "v": 302177
      }
     ],
     "left_pct": 90,
@@ -36592,7 +37026,7 @@
     "odds": 4.79,
     "prizes": [
      {
-      "amt": 394115,
+      "amt": 395475,
       "jackpot": true,
       "left": 18,
       "total": 20
@@ -36614,40 +37048,40 @@
      },
      {
       "amt": 400,
-      "left": 5712,
+      "left": 5711,
       "total": 6380
      },
      {
       "amt": 200,
-      "left": 17186,
+      "left": 17185,
       "total": 19200
      },
      {
       "amt": 100,
-      "left": 77345,
+      "left": 77335,
       "total": 86400
      },
      {
       "amt": 50,
-      "left": 236305,
+      "left": 236273,
       "total": 264000
      },
      {
       "amt": 40,
-      "left": 558566,
+      "left": 558497,
       "total": 624000
      }
     ],
     "since": {
-     "biggest_claimed": 200,
-     "claimed": 98,
+     "biggest_claimed": 400,
+     "claimed": 113,
      "hours": 17.6,
-     "jackpot_change": 618,
+     "jackpot_change": 793,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "109-20x-cash",
    "status": "active"
   },
@@ -36656,16 +37090,6 @@
    "game": {
     "cost": 3.0,
     "history": [
-     {
-      "jackpot": 30000,
-      "left_pct": 91.5,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 30000,
-      "left_pct": 91.5,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 30000,
       "left_pct": 91.5,
@@ -37255,6 +37679,16 @@
       "jackpot": 30000,
       "left_pct": 90.0,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 30000,
+      "left_pct": 90.0,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 30000,
+      "left_pct": 90.0,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp110.jpg",
@@ -37277,40 +37711,40 @@
      },
      {
       "amt": 111,
-      "left": 7740,
+      "left": 7739,
       "total": 8600
      },
      {
       "amt": 77,
-      "left": 17281,
+      "left": 17278,
       "total": 19200
      },
      {
       "amt": 11,
-      "left": 146893,
+      "left": 146852,
       "total": 163200
      },
      {
       "amt": 7,
-      "left": 306745,
+      "left": 306669,
       "total": 340800
      },
      {
       "amt": 3,
-      "left": 777684,
+      "left": 777479,
       "total": 864000
      }
     ],
     "since": {
      "biggest_claimed": 111,
-     "claimed": 305,
+     "claimed": 326,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "110-craps",
    "status": "active"
   },
@@ -37319,16 +37753,6 @@
    "game": {
     "cost": 2.0,
     "history": [
-     {
-      "jackpot": 16653,
-      "left_pct": 89.0,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 16700,
-      "left_pct": 89.0,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 16752,
       "left_pct": 89.0,
@@ -37918,6 +38342,16 @@
       "jackpot": 4976,
       "left_pct": 87.4,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 5008,
+      "left_pct": 87.4,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 5044,
+      "left_pct": 87.4,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp111.jpg",
@@ -37926,9 +38360,19 @@
      "left": 22,
      "start": 2014,
      "total": 26,
-     "value": 4976
+     "value": 5044
     },
     "jackpot_log": [
+     {
+      "left": 22,
+      "t": "2026-12-15 09:40",
+      "v": 5044
+     },
+     {
+      "left": 22,
+      "t": "2026-12-14 16:05",
+      "v": 5008
+     },
      {
       "left": 22,
       "t": "2026-12-14 09:40",
@@ -38518,16 +38962,6 @@
       "left": 23,
       "t": "2026-10-16 16:05",
       "v": 16752
-     },
-     {
-      "left": 23,
-      "t": "2026-10-16 09:40",
-      "v": 16700
-     },
-     {
-      "left": 23,
-      "t": "2026-10-15 16:05",
-      "v": 16653
      }
     ],
     "left_pct": 87,
@@ -38536,7 +38970,7 @@
     "odds": 3.69,
     "prizes": [
      {
-      "amt": 4976,
+      "amt": 5044,
       "jackpot": true,
       "left": 22,
       "total": 26
@@ -38558,45 +38992,45 @@
      },
      {
       "amt": 40,
-      "left": 12589,
+      "left": 12586,
       "total": 14400
      },
      {
       "amt": 20,
-      "left": 46163,
+      "left": 46149,
       "total": 52800
      },
      {
       "amt": 10,
-      "left": 62950,
+      "left": 62938,
       "total": 72000
      },
      {
       "amt": 5,
-      "left": 172058,
+      "left": 172005,
       "total": 196800
      },
      {
       "amt": 3,
-      "left": 335716,
+      "left": 335625,
       "total": 384000
      },
      {
       "amt": 2,
-      "left": 507771,
+      "left": 507636,
       "total": 580800
      }
     ],
     "since": {
      "biggest_claimed": 40,
-     "claimed": 271,
+     "claimed": 308,
      "hours": 17.6,
-     "jackpot_change": 37,
+     "jackpot_change": 36,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "111-baccarat",
    "status": "active"
   },
@@ -38605,16 +39039,6 @@
    "game": {
     "cost": 1.0,
     "history": [
-     {
-      "jackpot": 1263,
-      "left_pct": 71.7,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 1363,
-      "left_pct": 71.6,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 1469,
       "left_pct": 71.6,
@@ -39204,6 +39628,16 @@
       "jackpot": 1432,
       "left_pct": 65.3,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 1494,
+      "left_pct": 65.3,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 1563,
+      "left_pct": 65.2,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp112.jpg",
@@ -39212,9 +39646,19 @@
      "left": 31,
      "start": 502,
      "total": 48,
-     "value": 1432
+     "value": 1563
     },
     "jackpot_log": [
+     {
+      "left": 31,
+      "t": "2026-12-15 09:40",
+      "v": 1563
+     },
+     {
+      "left": 31,
+      "t": "2026-12-14 16:05",
+      "v": 1494
+     },
      {
       "left": 31,
       "t": "2026-12-14 09:40",
@@ -39804,16 +40248,6 @@
       "left": 34,
       "t": "2026-10-16 16:05",
       "v": 1469
-     },
-     {
-      "left": 34,
-      "t": "2026-10-16 09:40",
-      "v": 1363
-     },
-     {
-      "left": 34,
-      "t": "2026-10-15 16:05",
-      "v": 1263
      }
     ],
     "left_pct": 65,
@@ -39822,7 +40256,7 @@
     "odds": 4.05,
     "prizes": [
      {
-      "amt": 1432,
+      "amt": 1563,
       "jackpot": true,
       "left": 31,
       "total": 48
@@ -39839,45 +40273,45 @@
      },
      {
       "amt": 20,
-      "left": 6266,
+      "left": 6257,
       "total": 9600
      },
      {
       "amt": 10,
-      "left": 18798,
+      "left": 18772,
       "total": 28800
      },
      {
       "amt": 5,
-      "left": 46996,
+      "left": 46929,
       "total": 72000
      },
      {
       "amt": 4,
-      "left": 93990,
+      "left": 93857,
       "total": 144000
      },
      {
       "amt": 2,
-      "left": 178577,
+      "left": 178330,
       "total": 273600
      },
      {
       "amt": 1,
-      "left": 429218,
+      "left": 428621,
       "total": 657600
      }
     ],
     "since": {
-     "biggest_claimed": 40,
-     "claimed": 1028,
+     "biggest_claimed": 20,
+     "claimed": 1079,
      "hours": 17.6,
-     "jackpot_change": 68,
+     "jackpot_change": 69,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "112-three-card-poker",
    "status": "active"
   },
@@ -39886,16 +40320,6 @@
    "game": {
     "cost": 20.0,
     "history": [
-     {
-      "jackpot": 578796,
-      "left_pct": 97.0,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 579819,
-      "left_pct": 97.0,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 580626,
       "left_pct": 97.0,
@@ -40485,6 +40909,16 @@
       "jackpot": 672261,
       "left_pct": 96.4,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 672831,
+      "left_pct": 96.4,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 673653,
+      "left_pct": 96.4,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp113.jpg",
@@ -40493,9 +40927,19 @@
      "left": 14,
      "start": null,
      "total": 14,
-     "value": 672261
+     "value": 673653
     },
     "jackpot_log": [
+     {
+      "left": 14,
+      "t": "2026-12-15 09:40",
+      "v": 673653
+     },
+     {
+      "left": 14,
+      "t": "2026-12-14 16:05",
+      "v": 672831
+     },
      {
       "left": 14,
       "t": "2026-12-14 09:40",
@@ -41085,16 +41529,6 @@
       "left": 14,
       "t": "2026-10-16 16:05",
       "v": 580626
-     },
-     {
-      "left": 14,
-      "t": "2026-10-16 09:40",
-      "v": 579819
-     },
-     {
-      "left": 14,
-      "t": "2026-10-15 16:05",
-      "v": 578796
      }
     ],
     "left_pct": 96,
@@ -41103,7 +41537,7 @@
     "odds": 2.87,
     "prizes": [
      {
-      "amt": 672261,
+      "amt": 673653,
       "jackpot": true,
       "left": 14,
       "total": 14
@@ -41125,45 +41559,45 @@
      },
      {
       "amt": 200,
-      "left": 13298,
+      "left": 13297,
       "total": 13800
      },
      {
       "amt": 100,
-      "left": 46260,
+      "left": 46255,
       "total": 48000
      },
      {
       "amt": 50,
-      "left": 166530,
+      "left": 166516,
       "total": 172800
      },
      {
       "amt": 40,
-      "left": 249806,
+      "left": 249779,
       "total": 259200
      },
      {
       "amt": 30,
-      "left": 365472,
+      "left": 365437,
       "total": 379200
      },
      {
       "amt": 20,
-      "left": 763274,
+      "left": 763195,
       "total": 792000
      }
     ],
     "since": {
-     "biggest_claimed": 500,
-     "claimed": 134,
+     "biggest_claimed": 200,
+     "claimed": 161,
      "hours": 17.6,
-     "jackpot_change": 564,
+     "jackpot_change": 822,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "113-casino-cash",
    "status": "active"
   },
@@ -41172,16 +41606,6 @@
    "game": {
     "cost": 10.0,
     "history": [
-     {
-      "jackpot": 103230,
-      "left_pct": 93.9,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 103790,
-      "left_pct": 93.8,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 104340,
       "left_pct": 93.8,
@@ -41771,6 +42195,16 @@
       "jackpot": 150546,
       "left_pct": 92.8,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 150837,
+      "left_pct": 92.8,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 151233,
+      "left_pct": 92.7,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp117.jpg",
@@ -41779,9 +42213,19 @@
      "left": 10,
      "start": null,
      "total": 12,
-     "value": 150546
+     "value": 151233
     },
     "jackpot_log": [
+     {
+      "left": 10,
+      "t": "2026-12-15 09:40",
+      "v": 151233
+     },
+     {
+      "left": 10,
+      "t": "2026-12-14 16:05",
+      "v": 150837
+     },
      {
       "left": 10,
       "t": "2026-12-14 09:40",
@@ -42371,16 +42815,6 @@
       "left": 10,
       "t": "2026-10-16 16:05",
       "v": 104340
-     },
-     {
-      "left": 10,
-      "t": "2026-10-16 09:40",
-      "v": 103790
-     },
-     {
-      "left": 10,
-      "t": "2026-10-15 16:05",
-      "v": 103230
      }
     ],
     "left_pct": 93,
@@ -42389,7 +42823,7 @@
     "odds": 3.62,
     "prizes": [
      {
-      "amt": 150546,
+      "amt": 151233,
       "jackpot": true,
       "left": 10,
       "total": 12
@@ -42416,50 +42850,50 @@
      },
      {
       "amt": 200,
-      "left": 11755,
+      "left": 11752,
       "total": 12680
      },
      {
       "amt": 100,
-      "left": 26455,
+      "left": 26450,
       "total": 28520
      },
      {
       "amt": 50,
-      "left": 53431,
+      "left": 53420,
       "total": 57600
      },
      {
       "amt": 30,
-      "left": 151372,
+      "left": 151342,
       "total": 163200
      },
      {
       "amt": 20,
-      "left": 200361,
+      "left": 200327,
       "total": 216000
      },
      {
       "amt": 15,
-      "left": 235968,
+      "left": 235928,
       "total": 254400
      },
      {
       "amt": 10,
-      "left": 547637,
+      "left": 547543,
       "total": 590400
      }
     ],
     "since": {
-     "biggest_claimed": 1000,
-     "claimed": 201,
+     "biggest_claimed": 200,
+     "claimed": 217,
      "hours": 17.6,
-     "jackpot_change": 355,
+     "jackpot_change": 396,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "117-platinum-payout",
    "status": "active"
   },
@@ -42468,16 +42902,6 @@
    "game": {
     "cost": 2.0,
     "history": [
-     {
-      "jackpot": 250,
-      "left_pct": 87.1,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 250,
-      "left_pct": 87.1,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 250,
       "left_pct": 87.1,
@@ -43067,6 +43491,16 @@
       "jackpot": 250,
       "left_pct": 84.9,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 250,
+      "left_pct": 84.9,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 250,
+      "left_pct": 84.9,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp118.jpg",
@@ -43079,50 +43513,50 @@
     "prizes": [
      {
       "amt": 250,
-      "left": 5437,
+      "left": 5435,
       "total": 6400
      },
      {
       "amt": 100,
-      "left": 1902,
+      "left": 1900,
       "total": 2240
      },
      {
       "amt": 40,
-      "left": 8154,
+      "left": 8150,
       "total": 9600
      },
      {
       "amt": 20,
-      "left": 24458,
+      "left": 24452,
       "total": 28800
      },
      {
       "amt": 10,
-      "left": 48919,
+      "left": 48901,
       "total": 57600
      },
      {
       "amt": 4,
-      "left": 207908,
+      "left": 207840,
       "total": 244800
      },
      {
       "amt": 2,
-      "left": 737856,
+      "left": 737612,
       "total": 868800
      }
     ],
     "since": {
      "biggest_claimed": 250,
-     "claimed": 345,
+     "claimed": 344,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "118-maryland-250",
    "status": "active"
   },
@@ -43131,16 +43565,6 @@
    "game": {
     "cost": 2.0,
     "history": [
-     {
-      "jackpot": 10000,
-      "left_pct": 90.6,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 10000,
-      "left_pct": 90.5,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 10000,
       "left_pct": 90.5,
@@ -43730,6 +44154,16 @@
       "jackpot": 10000,
       "left_pct": 87.7,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 10000,
+      "left_pct": 87.7,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 10000,
+      "left_pct": 87.6,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp119.jpg",
@@ -43762,50 +44196,50 @@
      },
      {
       "amt": 100,
-      "left": 1821,
+      "left": 1820,
       "total": 2080
      },
      {
       "amt": 40,
-      "left": 14736,
+      "left": 14729,
       "total": 16800
      },
      {
       "amt": 20,
-      "left": 42080,
+      "left": 42060,
       "total": 48000
      },
      {
       "amt": 10,
-      "left": 71578,
+      "left": 71539,
       "total": 81600
      },
      {
       "amt": 5,
-      "left": 134664,
+      "left": 134597,
       "total": 153600
      },
      {
       "amt": 3,
-      "left": 357757,
+      "left": 357589,
       "total": 408000
      },
      {
       "amt": 2,
-      "left": 505067,
+      "left": 504829,
       "total": 576000
      }
     ],
     "since": {
-     "biggest_claimed": 40,
-     "claimed": 512,
+     "biggest_claimed": 100,
+     "claimed": 540,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "119-racetrax-fast-play-edition",
    "status": "active"
   },
@@ -43814,16 +44248,6 @@
    "game": {
     "cost": 5.0,
     "history": [
-     {
-      "jackpot": 50000,
-      "left_pct": 94.9,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 50000,
-      "left_pct": 94.9,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 50000,
       "left_pct": 94.9,
@@ -44413,6 +44837,16 @@
       "jackpot": 50000,
       "left_pct": 93.1,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 50000,
+      "left_pct": 93.1,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 50000,
+      "left_pct": 93.1,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp120.jpg",
@@ -44445,50 +44879,50 @@
      },
      {
       "amt": 100,
-      "left": 1639,
+      "left": 1638,
       "total": 1760
      },
      {
       "amt": 50,
-      "left": 17884,
+      "left": 17880,
       "total": 19200
      },
      {
       "amt": 40,
-      "left": 35769,
+      "left": 35760,
       "total": 38400
      },
      {
       "amt": 20,
-      "left": 143068,
+      "left": 143032,
       "total": 153600
      },
      {
       "amt": 15,
-      "left": 156507,
+      "left": 156464,
       "total": 168000
      },
      {
       "amt": 10,
-      "left": 514172,
+      "left": 514047,
       "total": 552000
      },
      {
       "amt": 5,
-      "left": 317448,
+      "left": 317371,
       "total": 340800
      }
     ],
     "since": {
-     "biggest_claimed": 500,
-     "claimed": 306,
+     "biggest_claimed": 100,
+     "claimed": 295,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "120-cha-ching",
    "status": "active"
   },
@@ -44497,16 +44931,6 @@
    "game": {
     "cost": 10.0,
     "history": [
-     {
-      "jackpot": 100000,
-      "left_pct": 96.5,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 100000,
-      "left_pct": 96.5,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 100000,
       "left_pct": 96.5,
@@ -45096,6 +45520,16 @@
       "jackpot": 100000,
       "left_pct": 95.4,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 95.4,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 95.4,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp121.jpg",
@@ -45128,55 +45562,55 @@
      },
      {
       "amt": 500,
-      "left": 3054,
+      "left": 3053,
       "total": 3200
      },
      {
       "amt": 200,
-      "left": 12808,
+      "left": 12807,
       "total": 13420
      },
      {
       "amt": 100,
-      "left": 35885,
+      "left": 35880,
       "total": 37600
      },
      {
       "amt": 50,
-      "left": 82459,
+      "left": 82446,
       "total": 86400
      },
      {
       "amt": 30,
-      "left": 137434,
+      "left": 137417,
       "total": 144000
      },
      {
       "amt": 20,
-      "left": 229061,
+      "left": 229027,
       "total": 240000
      },
      {
       "amt": 15,
-      "left": 366495,
+      "left": 366443,
       "total": 384000
      },
      {
       "amt": 10,
-      "left": 526814,
+      "left": 526746,
       "total": 552000
      }
     ],
     "since": {
-     "biggest_claimed": 200,
-     "claimed": 174,
+     "biggest_claimed": 500,
+     "claimed": 191,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "121-cash-tree",
    "status": "active"
   },
@@ -45185,16 +45619,6 @@
    "game": {
     "cost": 20.0,
     "history": [
-     {
-      "jackpot": 1000000,
-      "left_pct": 98.5,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 1000000,
-      "left_pct": 98.5,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 1000000,
       "left_pct": 98.5,
@@ -45784,6 +46208,16 @@
       "jackpot": 1000000,
       "left_pct": 97.8,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 1000000,
+      "left_pct": 97.8,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 1000000,
+      "left_pct": 97.8,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp122.jpg",
@@ -45816,45 +46250,45 @@
      },
      {
       "amt": 200,
-      "left": 19165,
+      "left": 19163,
       "total": 19600
      },
      {
       "amt": 100,
-      "left": 79762,
+      "left": 79755,
       "total": 81600
      },
      {
       "amt": 50,
-      "left": 197114,
+      "left": 197095,
       "total": 201600
      },
      {
       "amt": 40,
-      "left": 394187,
+      "left": 394151,
       "total": 403200
      },
      {
       "amt": 30,
-      "left": 300332,
+      "left": 300300,
       "total": 307200
      },
      {
       "amt": 20,
-      "left": 680422,
+      "left": 680347,
       "total": 696000
      }
     ],
     "since": {
-     "biggest_claimed": 500,
-     "claimed": 183,
+     "biggest_claimed": 200,
+     "claimed": 171,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "122-diamond-spectacular",
    "status": "active"
   },
@@ -45863,16 +46297,6 @@
    "game": {
     "cost": 30.0,
     "history": [
-     {
-      "jackpot": 600,
-      "left_pct": 98.0,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 600,
-      "left_pct": 97.9,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 600,
       "left_pct": 97.9,
@@ -46462,6 +46886,16 @@
       "jackpot": 600,
       "left_pct": 94.6,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 600,
+      "left_pct": 94.6,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 600,
+      "left_pct": 94.6,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp123.jpg",
@@ -46474,30 +46908,30 @@
     "prizes": [
      {
       "amt": 600,
-      "left": 18164,
+      "left": 18156,
       "total": 19200
      },
      {
       "amt": 300,
-      "left": 199825,
+      "left": 199714,
       "total": 211200
      },
      {
       "amt": 100,
-      "left": 358775,
+      "left": 358566,
       "total": 379200
      }
     ],
     "since": {
      "biggest_claimed": 600,
-     "claimed": 278,
+     "claimed": 328,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "123-win-100-300-or-600",
    "status": "active"
   },
@@ -46506,16 +46940,6 @@
    "game": {
     "cost": 5.0,
     "history": [
-     {
-      "jackpot": 50000,
-      "left_pct": 97.4,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 50000,
-      "left_pct": 97.4,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 50000,
       "left_pct": 97.4,
@@ -47105,6 +47529,16 @@
       "jackpot": 50000,
       "left_pct": 95.3,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 50000,
+      "left_pct": 95.3,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 50000,
+      "left_pct": 95.3,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp124.jpg",
@@ -47142,55 +47576,55 @@
      },
      {
       "amt": 200,
-      "left": 3812,
+      "left": 3811,
       "total": 4000
      },
      {
       "amt": 100,
-      "left": 7619,
+      "left": 7618,
       "total": 8000
      },
      {
       "amt": 50,
-      "left": 18294,
+      "left": 18290,
       "total": 19200
      },
      {
       "amt": 40,
-      "left": 22873,
+      "left": 22865,
       "total": 24000
      },
      {
       "amt": 20,
-      "left": 91461,
+      "left": 91440,
       "total": 96000
      },
      {
       "amt": 15,
-      "left": 182940,
+      "left": 182893,
       "total": 192000
      },
      {
       "amt": 10,
-      "left": 365876,
+      "left": 365797,
       "total": 384000
      },
      {
       "amt": 5,
-      "left": 484805,
+      "left": 484677,
       "total": 508800
      }
     ],
     "since": {
-     "biggest_claimed": 500,
-     "claimed": 267,
+     "biggest_claimed": 200,
+     "claimed": 289,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "124-cash-cleanup",
    "status": "active"
   },
@@ -47199,16 +47633,6 @@
    "game": {
     "cost": 3.0,
     "history": [
-     {
-      "jackpot": 21736,
-      "left_pct": 98.4,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 21887,
-      "left_pct": 98.4,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 22020,
       "left_pct": 98.4,
@@ -47798,6 +48222,16 @@
       "jackpot": 16882,
       "left_pct": 96.7,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 16953,
+      "left_pct": 96.7,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 17044,
+      "left_pct": 96.7,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp125.jpg",
@@ -47806,9 +48240,19 @@
      "left": 28,
      "start": 10038,
      "total": 30,
-     "value": 16882
+     "value": 17044
     },
     "jackpot_log": [
+     {
+      "left": 28,
+      "t": "2026-12-15 09:40",
+      "v": 17044
+     },
+     {
+      "left": 28,
+      "t": "2026-12-14 16:05",
+      "v": 16953
+     },
      {
       "left": 28,
       "t": "2026-12-14 09:40",
@@ -48398,16 +48842,6 @@
       "left": 30,
       "t": "2026-10-16 16:05",
       "v": 22020
-     },
-     {
-      "left": 30,
-      "t": "2026-10-16 09:40",
-      "v": 21887
-     },
-     {
-      "left": 30,
-      "t": "2026-10-15 16:05",
-      "v": 21736
      }
     ],
     "left_pct": 97,
@@ -48416,7 +48850,7 @@
     "odds": 4.2,
     "prizes": [
      {
-      "amt": 16882,
+      "amt": 17044,
       "jackpot": true,
       "left": 28,
       "total": 30
@@ -48438,45 +48872,45 @@
      },
      {
       "amt": 100,
-      "left": 7730,
+      "left": 7729,
       "total": 8000
      },
      {
       "amt": 50,
-      "left": 15481,
+      "left": 15476,
       "total": 16000
      },
      {
       "amt": 20,
-      "left": 78915,
+      "left": 78900,
       "total": 81600
      },
      {
       "amt": 10,
-      "left": 176400,
+      "left": 176359,
       "total": 182400
      },
      {
       "amt": 5,
-      "left": 315671,
+      "left": 315595,
       "total": 326400
      },
      {
       "amt": 3,
-      "left": 510634,
+      "left": 510523,
       "total": 528000
      }
     ],
     "since": {
      "biggest_claimed": 100,
-     "claimed": 248,
+     "claimed": 249,
      "hours": 17.6,
-     "jackpot_change": 69,
+     "jackpot_change": 91,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "125-loteria",
    "status": "active"
   },
@@ -48909,6 +49343,16 @@
       "jackpot": 925,
       "left_pct": 80.7,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 987,
+      "left_pct": 80.7,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 1065,
+      "left_pct": 80.6,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp126.jpg",
@@ -48917,9 +49361,19 @@
      "left": 195,
      "start": 200,
      "total": 240,
-     "value": 925
+     "value": 1065
     },
     "jackpot_log": [
+     {
+      "left": 195,
+      "t": "2026-12-15 09:40",
+      "v": 1065
+     },
+     {
+      "left": 195,
+      "t": "2026-12-14 16:05",
+      "v": 987
+     },
      {
       "left": 195,
       "t": "2026-12-14 09:40",
@@ -49352,62 +49806,62 @@
     "odds": 4.32,
     "prizes": [
      {
-      "amt": 925,
+      "amt": 1065,
       "jackpot": true,
       "left": 195,
       "total": 240
      },
      {
       "amt": 100,
-      "left": 161,
+      "left": 160,
       "total": 200
      },
      {
       "amt": 40,
-      "left": 970,
+      "left": 967,
       "total": 1200
      },
      {
       "amt": 20,
-      "left": 11622,
+      "left": 11601,
       "total": 14400
      },
      {
       "amt": 10,
-      "left": 30990,
+      "left": 30936,
       "total": 38400
      },
      {
       "amt": 5,
-      "left": 69729,
+      "left": 69606,
       "total": 86400
      },
      {
       "amt": 4,
-      "left": 77474,
+      "left": 77341,
       "total": 96000
      },
      {
       "amt": 2,
-      "left": 201445,
+      "left": 201097,
       "total": 249600
      },
      {
       "amt": 1,
-      "left": 503592,
+      "left": 502715,
       "total": 624000
      }
     ],
     "since": {
-     "biggest_claimed": 40,
-     "claimed": 1499,
+     "biggest_claimed": 100,
+     "claimed": 1560,
      "hours": 17.6,
-     "jackpot_change": 68,
+     "jackpot_change": 78,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "126-jingle-jangle",
    "status": "active"
   },
@@ -49840,6 +50294,16 @@
       "jackpot": 50000,
       "left_pct": 95.2,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 50000,
+      "left_pct": 95.2,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 50000,
+      "left_pct": 95.1,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp127.jpg",
@@ -49867,60 +50331,60 @@
      },
      {
       "amt": 400,
-      "left": 571,
+      "left": 570,
       "total": 600
      },
      {
       "amt": 100,
-      "left": 2879,
+      "left": 2874,
       "total": 3020
      },
      {
       "amt": 75,
-      "left": 13713,
+      "left": 13694,
       "total": 14400
      },
      {
       "amt": 50,
-      "left": 27426,
+      "left": 27386,
       "total": 28800
      },
      {
       "amt": 40,
-      "left": 36568,
+      "left": 36518,
       "total": 38400
      },
      {
       "amt": 20,
-      "left": 109707,
+      "left": 109549,
       "total": 115200
      },
      {
       "amt": 15,
-      "left": 155421,
+      "left": 155196,
       "total": 163200
      },
      {
       "amt": 10,
-      "left": 365690,
+      "left": 365161,
       "total": 384000
      },
      {
       "amt": 5,
-      "left": 434254,
+      "left": 433628,
       "total": 456000
      }
     ],
     "since": {
      "biggest_claimed": 400,
-     "claimed": 1570,
+     "claimed": 1653,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "127-merry-money-multiplier",
    "status": "active"
   },
@@ -50353,6 +50817,16 @@
       "jackpot": 100000,
       "left_pct": 98.4,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 98.4,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 98.3,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp128.jpg",
@@ -50390,75 +50864,75 @@
      },
      {
       "amt": 500,
-      "left": 1967,
+      "left": 1966,
       "total": 2000
      },
      {
       "amt": 250,
-      "left": 4426,
+      "left": 4425,
       "total": 4500
      },
      {
       "amt": 200,
-      "left": 7376,
+      "left": 7374,
       "total": 7500
      },
      {
       "amt": 100,
-      "left": 15740,
+      "left": 15734,
       "total": 16000
      },
      {
       "amt": 75,
-      "left": 20143,
+      "left": 20136,
       "total": 20480
      },
      {
       "amt": 50,
-      "left": 37770,
+      "left": 37760,
       "total": 38400
      },
      {
       "amt": 40,
-      "left": 61377,
+      "left": 61360,
       "total": 62400
      },
      {
       "amt": 30,
-      "left": 141644,
+      "left": 141601,
       "total": 144000
      },
      {
       "amt": 25,
-      "left": 94432,
+      "left": 94395,
       "total": 96000
      },
      {
       "amt": 20,
-      "left": 141644,
+      "left": 141600,
       "total": 144000
      },
      {
       "amt": 15,
-      "left": 245526,
+      "left": 245440,
       "total": 249600
      },
      {
       "amt": 10,
-      "left": 585472,
+      "left": 585275,
       "total": 595200
      }
     ],
     "since": {
-     "biggest_claimed": 250,
-     "claimed": 397,
+     "biggest_claimed": 500,
+     "claimed": 451,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "128-holiday-countdown",
    "status": "active"
   },
@@ -51304,16 +51778,6 @@
     "cost": 5.0,
     "history": [
      {
-      "jackpot": 167744,
-      "left_pct": 34.1,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 168206,
-      "left_pct": 34.0,
-      "t": "2026-10-16 09:40"
-     },
-     {
       "jackpot": 168784,
       "left_pct": 34.0,
       "t": "2026-10-16 16:05"
@@ -51902,6 +52366,16 @@
       "jackpot": 51100,
       "left_pct": 31.9,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 51238,
+      "left_pct": 31.9,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 51368,
+      "left_pct": 31.9,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp31.jpg",
@@ -51910,9 +52384,19 @@
      "left": 5,
      "start": 40075,
      "total": 15,
-     "value": 51100
+     "value": 51368
     },
     "jackpot_log": [
+     {
+      "left": 5,
+      "t": "2026-12-15 09:40",
+      "v": 51368
+     },
+     {
+      "left": 5,
+      "t": "2026-12-14 16:05",
+      "v": 51238
+     },
      {
       "left": 5,
       "t": "2026-12-14 09:40",
@@ -52502,16 +52986,6 @@
       "left": 6,
       "t": "2026-10-16 16:05",
       "v": 168784
-     },
-     {
-      "left": 6,
-      "t": "2026-10-16 09:40",
-      "v": 168206
-     },
-     {
-      "left": 6,
-      "t": "2026-10-15 16:05",
-      "v": 167744
      }
     ],
     "left_pct": 32,
@@ -52520,7 +52994,7 @@
     "odds": 3.48,
     "prizes": [
      {
-      "amt": 51100,
+      "amt": 51368,
       "jackpot": true,
       "left": 5,
       "total": 15
@@ -52552,45 +53026,45 @@
      },
      {
       "amt": 50,
-      "left": 1533,
+      "left": 1532,
       "total": 4800
      },
      {
       "amt": 40,
-      "left": 4599,
+      "left": 4596,
       "total": 14400
      },
      {
       "amt": 20,
-      "left": 53653,
+      "left": 53615,
       "total": 168000
      },
      {
       "amt": 15,
-      "left": 56721,
+      "left": 56679,
       "total": 177600
      },
      {
       "amt": 10,
-      "left": 190088,
+      "left": 189955,
       "total": 595200
      },
      {
       "amt": 5,
-      "left": 133370,
+      "left": 133278,
       "total": 417600
      }
     ],
     "since": {
      "biggest_claimed": 50,
-     "claimed": 249,
+     "claimed": 309,
      "hours": 17.6,
-     "jackpot_change": 108,
+     "jackpot_change": 130,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "31-world-championship-poker",
    "status": "active"
   },
@@ -52599,16 +53073,6 @@
    "game": {
     "cost": 10.0,
     "history": [
-     {
-      "jackpot": 166404,
-      "left_pct": 80.2,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 166670,
-      "left_pct": 80.2,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 166924,
       "left_pct": 80.2,
@@ -53198,6 +53662,16 @@
       "jackpot": 197295,
       "left_pct": 78.9,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 197532,
+      "left_pct": 78.9,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 197820,
+      "left_pct": 78.9,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp42.jpg",
@@ -53206,9 +53680,19 @@
      "left": 24,
      "start": null,
      "total": 30,
-     "value": 197295
+     "value": 197820
     },
     "jackpot_log": [
+     {
+      "left": 24,
+      "t": "2026-12-15 09:40",
+      "v": 197820
+     },
+     {
+      "left": 24,
+      "t": "2026-12-14 16:05",
+      "v": 197532
+     },
      {
       "left": 24,
       "t": "2026-12-14 09:40",
@@ -53798,16 +54282,6 @@
       "left": 24,
       "t": "2026-10-16 16:05",
       "v": 166924
-     },
-     {
-      "left": 24,
-      "t": "2026-10-16 09:40",
-      "v": 166670
-     },
-     {
-      "left": 24,
-      "t": "2026-10-15 16:05",
-      "v": 166404
      }
     ],
     "left_pct": 79,
@@ -53816,7 +54290,7 @@
     "odds": 4.44,
     "prizes": [
      {
-      "amt": 197295,
+      "amt": 197820,
       "jackpot": true,
       "left": 24,
       "total": 30
@@ -53833,7 +54307,7 @@
      },
      {
       "amt": 1000,
-      "left": 712,
+      "left": 711,
       "total": 900
      },
      {
@@ -53843,50 +54317,50 @@
      },
      {
       "amt": 200,
-      "left": 8084,
+      "left": 8081,
       "total": 10240
      },
      {
       "amt": 100,
-      "left": 32038,
+      "left": 32028,
       "total": 40600
      },
      {
       "amt": 50,
-      "left": 64396,
+      "left": 64380,
       "total": 81600
      },
      {
       "amt": 30,
-      "left": 159102,
+      "left": 159057,
       "total": 201600
      },
      {
       "amt": 20,
-      "left": 151525,
+      "left": 151481,
       "total": 192000
      },
      {
       "amt": 15,
-      "left": 170466,
+      "left": 170417,
       "total": 216000
      },
      {
       "amt": 10,
-      "left": 265168,
+      "left": 265093,
       "total": 336000
      }
     ],
     "since": {
-     "biggest_claimed": 200,
-     "claimed": 185,
+     "biggest_claimed": 1000,
+     "claimed": 243,
      "hours": 17.6,
-     "jackpot_change": 273,
+     "jackpot_change": 288,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "42-high-roller-blackjack",
    "status": "active"
   },
@@ -53895,16 +54369,6 @@
    "game": {
     "cost": 5.0,
     "history": [
-     {
-      "jackpot": 50000,
-      "left_pct": 57.4,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 50000,
-      "left_pct": 57.3,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 50000,
       "left_pct": 57.3,
@@ -54494,6 +54958,16 @@
       "jackpot": 50000,
       "left_pct": 55.5,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 50000,
+      "left_pct": 55.5,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 50000,
+      "left_pct": 55.5,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp70.jpg",
@@ -54521,40 +54995,40 @@
      },
      {
       "amt": 100,
-      "left": 2664,
+      "left": 2662,
       "total": 4800
      },
      {
       "amt": 50,
-      "left": 23973,
+      "left": 23964,
       "total": 43200
      },
      {
       "amt": 30,
-      "left": 42617,
+      "left": 42595,
       "total": 76800
      },
      {
       "amt": 20,
-      "left": 69244,
+      "left": 69211,
       "total": 124800
      },
      {
       "amt": 10,
-      "left": 442138,
+      "left": 441930,
       "total": 796800
      }
     ],
     "since": {
      "biggest_claimed": 100,
-     "claimed": 288,
+     "claimed": 274,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "70-lightning-cash",
    "status": "active"
   },
@@ -54563,16 +55037,6 @@
    "game": {
     "cost": 10.0,
     "history": [
-     {
-      "jackpot": 100000,
-      "left_pct": 78.6,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 100000,
-      "left_pct": 78.6,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 100000,
       "left_pct": 78.6,
@@ -55162,6 +55626,16 @@
       "jackpot": 100000,
       "left_pct": 77.4,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 77.4,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 100000,
+      "left_pct": 77.4,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp71.jpg",
@@ -55204,45 +55678,45 @@
      },
      {
       "amt": 100,
-      "left": 27071,
+      "left": 27064,
       "total": 34960
      },
      {
       "amt": 75,
-      "left": 32516,
+      "left": 32510,
       "total": 42000
      },
      {
       "amt": 50,
-      "left": 33446,
+      "left": 33440,
       "total": 43200
      },
      {
       "amt": 40,
-      "left": 44602,
+      "left": 44583,
       "total": 57600
      },
      {
       "amt": 30,
-      "left": 111489,
+      "left": 111466,
       "total": 144000
      },
      {
       "amt": 20,
-      "left": 561180,
+      "left": 561053,
       "total": 724800
      }
     ],
     "since": {
-     "biggest_claimed": 500,
-     "claimed": 154,
+     "biggest_claimed": 100,
+     "claimed": 188,
      "hours": 17.6,
      "jackpot_change": null,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "71-big-win",
    "status": "active"
   },
@@ -55251,16 +55725,6 @@
    "game": {
     "cost": 2.0,
     "history": [
-     {
-      "jackpot": 37074,
-      "left_pct": 36.6,
-      "t": "2026-10-15 16:05"
-     },
-     {
-      "jackpot": 37228,
-      "left_pct": 36.6,
-      "t": "2026-10-16 09:40"
-     },
      {
       "jackpot": 37387,
       "left_pct": 36.6,
@@ -55850,6 +56314,16 @@
       "jackpot": 54888,
       "left_pct": 32.5,
       "t": "2026-12-14 09:40"
+     },
+     {
+      "jackpot": 55049,
+      "left_pct": 32.5,
+      "t": "2026-12-14 16:05"
+     },
+     {
+      "jackpot": 55228,
+      "left_pct": 32.4,
+      "t": "2026-12-15 09:40"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/md/fp74.jpg",
@@ -55858,9 +56332,19 @@
      "left": 4,
      "start": null,
      "total": 12,
-     "value": 54888
+     "value": 55228
     },
     "jackpot_log": [
+     {
+      "left": 4,
+      "t": "2026-12-15 09:40",
+      "v": 55228
+     },
+     {
+      "left": 4,
+      "t": "2026-12-14 16:05",
+      "v": 55049
+     },
      {
       "left": 4,
       "t": "2026-12-14 09:40",
@@ -56450,25 +56934,15 @@
       "left": 4,
       "t": "2026-10-16 16:05",
       "v": 37387
-     },
-     {
-      "left": 4,
-      "t": "2026-10-16 09:40",
-      "v": 37228
-     },
-     {
-      "left": 4,
-      "t": "2026-10-15 16:05",
-      "v": 37074
      }
     ],
-    "left_pct": 33,
+    "left_pct": 32,
     "n": "74",
     "name": "7-11-21®",
     "odds": 4.02,
     "prizes": [
      {
-      "amt": 54888,
+      "amt": 55228,
       "jackpot": true,
       "left": 4,
       "total": 12
@@ -56490,50 +56964,50 @@
      },
      {
       "amt": 100,
-      "left": 104,
+      "left": 103,
       "total": 320
      },
      {
       "amt": 40,
-      "left": 1404,
+      "left": 1402,
       "total": 4320
      },
      {
       "amt": 21,
-      "left": 9360,
+      "left": 9338,
       "total": 28800
      },
      {
       "amt": 11,
-      "left": 32761,
+      "left": 32680,
       "total": 100800
      },
      {
       "amt": 7,
-      "left": 82681,
+      "left": 82478,
       "total": 254400
      },
      {
       "amt": 4,
-      "left": 53040,
+      "left": 52909,
       "total": 163200
      },
      {
       "amt": 2,
-      "left": 209041,
+      "left": 208533,
       "total": 643200
      }
     ],
     "since": {
-     "biggest_claimed": 40,
-     "claimed": 873,
+     "biggest_claimed": 100,
+     "claimed": 948,
      "hours": 17.6,
-     "jackpot_change": 170,
+     "jackpot_change": 179,
      "jackpots_hit_here": 0,
-     "t": "2026-12-13 16:05"
+     "t": "2026-12-14 16:05"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "74-7-11-21",
    "status": "active"
   },
@@ -57944,11 +58418,6 @@
     "cost": 1.0,
     "history": [
      {
-      "jackpot": 29314,
-      "left_pct": 71.8,
-      "t": "2026-10-16 09:35"
-     },
-     {
       "jackpot": 29354,
       "left_pct": 71.8,
       "t": "2026-10-16 16:00"
@@ -58542,6 +59011,11 @@
       "jackpot": 35435,
       "left_pct": 66.3,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 35510,
+      "left_pct": 66.2,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp242.jpg",
@@ -58550,9 +59024,14 @@
      "left": 3,
      "start": 4000,
      "total": 3,
-     "value": 35435
+     "value": 35510
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 35510
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -59147,11 +59626,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 29354
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 29314
      }
     ],
     "left_pct": 66,
@@ -59160,7 +59634,7 @@
     "odds": 3.89,
     "prizes": [
      {
-      "amt": 35435,
+      "amt": 35510,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -59192,7 +59666,7 @@
      },
      {
       "amt": 10,
-      "left": 291,
+      "left": 290,
       "total": 450
      },
      {
@@ -59202,35 +59676,35 @@
      },
      {
       "amt": 5,
-      "left": 1354,
+      "left": 1349,
       "total": 2100
      },
      {
       "amt": 3,
-      "left": 584,
+      "left": 583,
       "total": 900
      },
      {
       "amt": 2,
-      "left": 4142,
+      "left": 4136,
       "total": 6300
      },
      {
       "amt": 1,
-      "left": 43916,
+      "left": 43857,
       "total": 66000
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 49,
+     "biggest_claimed": 10,
+     "claimed": 72,
+     "hours": 17.6,
+     "jackpot_change": 75,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "242-blazin-bucks-progressive",
    "status": "active"
   },
@@ -59239,11 +59713,6 @@
    "game": {
     "cost": 2.0,
     "history": [
-     {
-      "jackpot": 32753,
-      "left_pct": 90.5,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 32791,
       "left_pct": 90.5,
@@ -59838,6 +60307,11 @@
       "jackpot": 39080,
       "left_pct": 89.3,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 39157,
+      "left_pct": 89.3,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp243.jpg",
@@ -59846,9 +60320,14 @@
      "left": 3,
      "start": 8000,
      "total": 3,
-     "value": 39080
+     "value": 39157
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 39157
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -60443,11 +60922,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 32791
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 32753
      }
     ],
     "left_pct": 89,
@@ -60456,7 +60930,7 @@
     "odds": 3.63,
     "prizes": [
      {
-      "amt": 39080,
+      "amt": 39157,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -60483,12 +60957,12 @@
      },
      {
       "amt": 40,
-      "left": 533,
+      "left": 532,
       "total": 600
      },
      {
       "amt": 30,
-      "left": 1020,
+      "left": 1019,
       "total": 1150
      },
      {
@@ -60513,25 +60987,25 @@
      },
      {
       "amt": 4,
-      "left": 30326,
+      "left": 30317,
       "total": 34000
      },
      {
       "amt": 2,
-      "left": 86230,
+      "left": 86210,
       "total": 96500
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 56,
+     "biggest_claimed": 40,
+     "claimed": 31,
+     "hours": 17.6,
+     "jackpot_change": 77,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "243-cash-spot-progressive",
    "status": "active"
   },
@@ -60540,11 +61014,6 @@
    "game": {
     "cost": 2.0,
     "history": [
-     {
-      "jackpot": 32749,
-      "left_pct": 86.7,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 32791,
       "left_pct": 86.7,
@@ -61139,6 +61608,11 @@
       "jackpot": 39080,
       "left_pct": 85.0,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 39157,
+      "left_pct": 84.9,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp244.jpg",
@@ -61147,9 +61621,14 @@
      "left": 3,
      "start": 8000,
      "total": 3,
-     "value": 39080
+     "value": 39157
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 39157
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -61744,11 +62223,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 32791
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 32749
      }
     ],
     "left_pct": 85,
@@ -61757,7 +62231,7 @@
     "odds": 3.82,
     "prizes": [
      {
-      "amt": 39080,
+      "amt": 39157,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -61789,7 +62263,7 @@
      },
      {
       "amt": 10,
-      "left": 816,
+      "left": 814,
       "total": 960
      },
      {
@@ -61799,25 +62273,25 @@
      },
      {
       "amt": 4,
-      "left": 17484,
+      "left": 17476,
       "total": 20640
      },
      {
       "amt": 2,
-      "left": 85725,
+      "left": 85685,
       "total": 100800
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 56,
+     "biggest_claimed": 10,
+     "claimed": 50,
+     "hours": 17.6,
+     "jackpot_change": 77,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "244-hit-100-progressive",
    "status": "active"
   },
@@ -61826,11 +62300,6 @@
    "game": {
     "cost": 2.0,
     "history": [
-     {
-      "jackpot": 32753,
-      "left_pct": 75.0,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 32791,
       "left_pct": 75.0,
@@ -62425,6 +62894,11 @@
       "jackpot": 39080,
       "left_pct": 72.1,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 39157,
+      "left_pct": 72.1,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp245.jpg",
@@ -62433,9 +62907,14 @@
      "left": 2,
      "start": 8000,
      "total": 3,
-     "value": 39080
+     "value": 39157
     },
     "jackpot_log": [
+     {
+      "left": 2,
+      "t": "2026-12-15 09:35",
+      "v": 39157
+     },
      {
       "left": 2,
       "t": "2026-12-14 16:00",
@@ -63030,11 +63509,6 @@
       "left": 2,
       "t": "2026-10-16 16:00",
       "v": 32791
-     },
-     {
-      "left": 2,
-      "t": "2026-10-16 09:35",
-      "v": 32753
      }
     ],
     "left_pct": 72,
@@ -63043,7 +63517,7 @@
     "odds": 3.48,
     "prizes": [
      {
-      "amt": 39080,
+      "amt": 39157,
       "jackpot": true,
       "left": 2,
       "total": 3
@@ -63060,7 +63534,7 @@
      },
      {
       "amt": 50,
-      "left": 360,
+      "left": 359,
       "total": 510
      },
      {
@@ -63075,30 +63549,30 @@
      },
      {
       "amt": 5,
-      "left": 2142,
+      "left": 2141,
       "total": 3000
      },
      {
       "amt": 4,
-      "left": 15016,
+      "left": 15009,
       "total": 21000
      },
      {
       "amt": 2,
-      "left": 43434,
+      "left": 43403,
       "total": 60000
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 56,
+     "biggest_claimed": 50,
+     "claimed": 40,
+     "hours": 17.6,
+     "jackpot_change": 77,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "245-grumpy-cat-progressive",
    "status": "active"
   },
@@ -63107,11 +63581,6 @@
    "game": {
     "cost": 1.0,
     "history": [
-     {
-      "jackpot": 29314,
-      "left_pct": 87.7,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 29354,
       "left_pct": 87.7,
@@ -63706,6 +64175,11 @@
       "jackpot": 35435,
       "left_pct": 85.7,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 35510,
+      "left_pct": 85.7,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp246.jpg",
@@ -63714,9 +64188,14 @@
      "left": 3,
      "start": 4000,
      "total": 3,
-     "value": 35435
+     "value": 35510
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 35510
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -64311,11 +64790,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 29354
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 29314
      }
     ],
     "left_pct": 86,
@@ -64324,7 +64798,7 @@
     "odds": 4.01,
     "prizes": [
      {
-      "amt": 35435,
+      "amt": 35510,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -64366,7 +64840,7 @@
      },
      {
       "amt": 5,
-      "left": 1626,
+      "left": 1625,
       "total": 1920
      },
      {
@@ -64376,25 +64850,25 @@
      },
      {
       "amt": 2,
-      "left": 10637,
+      "left": 10635,
       "total": 12480
      },
      {
       "amt": 1,
-      "left": 86518,
+      "left": 86486,
       "total": 100800
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 49,
+     "biggest_claimed": 5,
+     "claimed": 35,
+     "hours": 17.6,
+     "jackpot_change": 75,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "246-double-play-progressive",
    "status": "active"
   },
@@ -64403,11 +64877,6 @@
    "game": {
     "cost": 1.0,
     "history": [
-     {
-      "jackpot": 29314,
-      "left_pct": 80.2,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 29354,
       "left_pct": 80.2,
@@ -65002,6 +65471,11 @@
       "jackpot": 35435,
       "left_pct": 76.8,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 35510,
+      "left_pct": 76.7,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp247.jpg",
@@ -65010,9 +65484,14 @@
      "left": 3,
      "start": 4000,
      "total": 3,
-     "value": 35435
+     "value": 35510
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 35510
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -65607,11 +66086,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 29354
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 29314
      }
     ],
     "left_pct": 77,
@@ -65620,7 +66094,7 @@
     "odds": 4.1,
     "prizes": [
      {
-      "amt": 35435,
+      "amt": 35510,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -65672,7 +66146,7 @@
      },
      {
       "amt": 5,
-      "left": 682,
+      "left": 680,
       "total": 900
      },
      {
@@ -65687,25 +66161,25 @@
      },
      {
       "amt": 2,
-      "left": 5735,
+      "left": 5731,
       "total": 7500
      },
      {
       "amt": 1,
-      "left": 47062,
+      "left": 47026,
       "total": 61200
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 49,
+     "biggest_claimed": 5,
+     "claimed": 42,
+     "hours": 17.6,
+     "jackpot_change": 75,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "247-sugar-crush-progressive",
    "status": "active"
   },
@@ -65714,11 +66188,6 @@
    "game": {
     "cost": 5.0,
     "history": [
-     {
-      "jackpot": 62263,
-      "left_pct": 89.2,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 62382,
       "left_pct": 89.2,
@@ -66313,6 +66782,11 @@
       "jackpot": 52748,
       "left_pct": 87.3,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 52863,
+      "left_pct": 87.2,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp248.jpg",
@@ -66321,9 +66795,14 @@
      "left": 3,
      "start": 40000,
      "total": 3,
-     "value": 52748
+     "value": 52863
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 52863
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -66918,11 +67397,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 62382
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 62263
      }
     ],
     "left_pct": 87,
@@ -66931,7 +67405,7 @@
     "odds": 3.64,
     "prizes": [
      {
-      "amt": 52748,
+      "amt": 52863,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -66968,25 +67442,25 @@
      },
      {
       "amt": 10,
-      "left": 19597,
+      "left": 19591,
       "total": 22500
      },
      {
       "amt": 5,
-      "left": 98204,
+      "left": 98176,
       "total": 112500
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 66,
+     "biggest_claimed": 10,
+     "claimed": 34,
+     "hours": 17.6,
+     "jackpot_change": 115,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "248-500-frenzy-progressive",
    "status": "active"
   },
@@ -66995,11 +67469,6 @@
    "game": {
     "cost": 5.0,
     "history": [
-     {
-      "jackpot": 62263,
-      "left_pct": 90.7,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 62382,
       "left_pct": 90.7,
@@ -67594,6 +68063,11 @@
       "jackpot": 52748,
       "left_pct": 89.0,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 52863,
+      "left_pct": 89.0,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp250.jpg",
@@ -67602,9 +68076,14 @@
      "left": 2,
      "start": 40000,
      "total": 3,
-     "value": 52748
+     "value": 52863
     },
     "jackpot_log": [
+     {
+      "left": 2,
+      "t": "2026-12-15 09:35",
+      "v": 52863
+     },
      {
       "left": 2,
       "t": "2026-12-14 16:00",
@@ -68199,11 +68678,6 @@
       "left": 2,
       "t": "2026-10-16 16:00",
       "v": 62382
-     },
-     {
-      "left": 2,
-      "t": "2026-10-16 09:35",
-      "v": 62263
      }
     ],
     "left_pct": 89,
@@ -68212,7 +68686,7 @@
     "odds": 3.16,
     "prizes": [
      {
-      "amt": 52748,
+      "amt": 52863,
       "jackpot": true,
       "left": 2,
       "total": 3
@@ -68239,7 +68713,7 @@
      },
      {
       "amt": 50,
-      "left": 6648,
+      "left": 6644,
       "total": 7495
      },
      {
@@ -68249,7 +68723,7 @@
      },
      {
       "amt": 20,
-      "left": 891,
+      "left": 890,
       "total": 1000
      },
      {
@@ -68259,30 +68733,30 @@
      },
      {
       "amt": 10,
-      "left": 5783,
+      "left": 5780,
       "total": 6500
      },
      {
       "amt": 8,
-      "left": 33836,
+      "left": 33826,
       "total": 38000
      },
      {
       "amt": 5,
-      "left": 90854,
+      "left": 90828,
       "total": 102000
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 66,
+     "biggest_claimed": 50,
+     "claimed": 44,
+     "hours": 17.6,
+     "jackpot_change": 115,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "250-5-times-lucky-progressive",
    "status": "active"
   },
@@ -68291,11 +68765,6 @@
    "game": {
     "cost": 10.0,
     "history": [
-     {
-      "jackpot": 121689,
-      "left_pct": 90.5,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 121821,
       "left_pct": 90.5,
@@ -68890,6 +69359,11 @@
       "jackpot": 139586,
       "left_pct": 88.3,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 139773,
+      "left_pct": 88.2,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp251.jpg",
@@ -68898,9 +69372,14 @@
      "left": 2,
      "start": 90000,
      "total": 3,
-     "value": 139586
+     "value": 139773
     },
     "jackpot_log": [
+     {
+      "left": 2,
+      "t": "2026-12-15 09:35",
+      "v": 139773
+     },
      {
       "left": 2,
       "t": "2026-12-14 16:00",
@@ -69495,11 +69974,6 @@
       "left": 2,
       "t": "2026-10-16 16:00",
       "v": 121821
-     },
-     {
-      "left": 2,
-      "t": "2026-10-16 09:35",
-      "v": 121689
      }
     ],
     "left_pct": 88,
@@ -69508,7 +69982,7 @@
     "odds": 3.08,
     "prizes": [
      {
-      "amt": 139586,
+      "amt": 139773,
       "jackpot": true,
       "left": 2,
       "total": 3
@@ -69530,7 +70004,7 @@
      },
      {
       "amt": 200,
-      "left": 888,
+      "left": 887,
       "total": 1008
      },
      {
@@ -69540,7 +70014,7 @@
      },
      {
       "amt": 80,
-      "left": 562,
+      "left": 561,
       "total": 640
      },
      {
@@ -69550,30 +70024,30 @@
      },
      {
       "amt": 40,
-      "left": 5985,
+      "left": 5981,
       "total": 6800
      },
      {
       "amt": 20,
-      "left": 16930,
+      "left": 16922,
       "total": 19200
      },
      {
       "amt": 10,
-      "left": 87625,
+      "left": 87576,
       "total": 99200
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 131,
+     "biggest_claimed": 200,
+     "claimed": 63,
+     "hours": 17.6,
+     "jackpot_change": 187,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "251-money-multiplier-progressive",
    "status": "active"
   },
@@ -69582,11 +70056,6 @@
    "game": {
     "cost": 10.0,
     "history": [
-     {
-      "jackpot": 121689,
-      "left_pct": 93.0,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 121821,
       "left_pct": 93.0,
@@ -70181,6 +70650,11 @@
       "jackpot": 139586,
       "left_pct": 91.4,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 139773,
+      "left_pct": 91.4,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp252.jpg",
@@ -70189,9 +70663,14 @@
      "left": 3,
      "start": 90000,
      "total": 3,
-     "value": 139586
+     "value": 139773
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 139773
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -70786,11 +71265,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 121821
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 121689
      }
     ],
     "left_pct": 91,
@@ -70799,7 +71273,7 @@
     "odds": 3.19,
     "prizes": [
      {
-      "amt": 139586,
+      "amt": 139773,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -70831,25 +71305,25 @@
      },
      {
       "amt": 20,
-      "left": 21183,
+      "left": 21179,
       "total": 23200
      },
      {
       "amt": 10,
-      "left": 91037,
+      "left": 91005,
       "total": 99600
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 131,
+     "biggest_claimed": 20,
+     "claimed": 36,
+     "hours": 17.6,
+     "jackpot_change": 187,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "252-1000-loaded-progressive",
    "status": "active"
   },
@@ -70858,11 +71332,6 @@
    "game": {
     "cost": 10.0,
     "history": [
-     {
-      "jackpot": 121689,
-      "left_pct": 91.4,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 121821,
       "left_pct": 91.4,
@@ -71457,6 +71926,11 @@
       "jackpot": 139586,
       "left_pct": 89.6,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 139773,
+      "left_pct": 89.5,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp253.jpg",
@@ -71465,9 +71939,14 @@
      "left": 3,
      "start": 90000,
      "total": 3,
-     "value": 139586
+     "value": 139773
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 139773
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -72062,11 +72541,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 121821
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 121689
      }
     ],
     "left_pct": 90,
@@ -72075,7 +72549,7 @@
     "odds": 2.92,
     "prizes": [
      {
-      "amt": 139586,
+      "amt": 139773,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -72087,7 +72561,7 @@
      },
      {
       "amt": 200,
-      "left": 286,
+      "left": 285,
       "total": 320
      },
      {
@@ -72097,40 +72571,40 @@
      },
      {
       "amt": 50,
-      "left": 4659,
+      "left": 4656,
       "total": 5208
      },
      {
       "amt": 30,
-      "left": 4292,
+      "left": 4291,
       "total": 4800
      },
      {
       "amt": 20,
-      "left": 14327,
+      "left": 14318,
       "total": 16000
      },
      {
       "amt": 15,
-      "left": 37243,
+      "left": 37232,
       "total": 41600
      },
      {
       "amt": 10,
-      "left": 61278,
+      "left": 61258,
       "total": 68400
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 132,
+     "biggest_claimed": 200,
+     "claimed": 45,
+     "hours": 17.6,
+     "jackpot_change": 187,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "253-casino-royale-progressive",
    "status": "active"
   },
@@ -72139,11 +72613,6 @@
    "game": {
     "cost": 30.0,
     "history": [
-     {
-      "jackpot": 590895,
-      "left_pct": 97.6,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 591174,
       "left_pct": 97.6,
@@ -72738,6 +73207,11 @@
       "jackpot": 619403,
       "left_pct": 96.8,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 619646,
+      "left_pct": 96.8,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp254.jpg",
@@ -72746,9 +73220,14 @@
      "left": 3,
      "start": 500000,
      "total": 3,
-     "value": 619403
+     "value": 619646
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 619646
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -73343,11 +73822,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 591174
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 590895
      }
     ],
     "left_pct": 97,
@@ -73356,7 +73830,7 @@
     "odds": 2.77,
     "prizes": [
      {
-      "amt": 619403,
+      "amt": 619646,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -73403,7 +73877,7 @@
      },
      {
       "amt": 100,
-      "left": 1790,
+      "left": 1789,
       "total": 1850
      },
      {
@@ -73413,7 +73887,7 @@
      },
      {
       "amt": 70,
-      "left": 3917,
+      "left": 3916,
       "total": 4050
      },
      {
@@ -73423,30 +73897,30 @@
      },
      {
       "amt": 50,
-      "left": 16934,
+      "left": 16931,
       "total": 17500
      },
      {
       "amt": 40,
-      "left": 49359,
+      "left": 49353,
       "total": 51000
      },
      {
       "amt": 30,
-      "left": 95812,
+      "left": 95801,
       "total": 99000
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 203,
+     "biggest_claimed": 100,
+     "claimed": 22,
+     "hours": 17.6,
+     "jackpot_change": 243,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "254-extreme-green-progressive",
    "status": "active"
   },
@@ -73455,11 +73929,6 @@
    "game": {
     "cost": 30.0,
     "history": [
-     {
-      "jackpot": 590895,
-      "left_pct": 98.4,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 591174,
       "left_pct": 98.4,
@@ -74054,6 +74523,11 @@
       "jackpot": 619403,
       "left_pct": 98.0,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 619646,
+      "left_pct": 98.0,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp255.jpg",
@@ -74062,9 +74536,14 @@
      "left": 3,
      "start": 500000,
      "total": 3,
-     "value": 619403
+     "value": 619646
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 619646
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -74659,11 +75138,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 591174
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 590895
      }
     ],
     "left_pct": 98,
@@ -74672,7 +75146,7 @@
     "odds": 2.7,
     "prizes": [
      {
-      "amt": 619403,
+      "amt": 619646,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -74719,30 +75193,30 @@
      },
      {
       "amt": 50,
-      "left": 17154,
+      "left": 17153,
       "total": 17500
      },
      {
       "amt": 40,
-      "left": 47045,
+      "left": 47044,
       "total": 48000
      },
      {
       "amt": 30,
-      "left": 110760,
+      "left": 110752,
       "total": 113000
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 203,
+     "biggest_claimed": 50,
+     "claimed": 10,
+     "hours": 17.6,
+     "jackpot_change": 243,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "255-winning-line-progressive",
    "status": "active"
   },
@@ -74751,11 +75225,6 @@
    "game": {
     "cost": 20.0,
     "history": [
-     {
-      "jackpot": 169284,
-      "left_pct": 98.8,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 169536,
       "left_pct": 98.8,
@@ -75350,6 +75819,11 @@
       "jackpot": 190734,
       "left_pct": 97.1,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 191060,
+      "left_pct": 97.1,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp256.jpg",
@@ -75358,9 +75832,14 @@
      "left": 3,
      "start": 150000,
      "total": 3,
-     "value": 190734
+     "value": 191060
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 191060
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -75955,11 +76434,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 169536
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 169284
      }
     ],
     "left_pct": 97,
@@ -75968,7 +76442,7 @@
     "odds": 2.91,
     "prizes": [
      {
-      "amt": 190734,
+      "amt": 191060,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -76000,7 +76474,7 @@
      },
      {
       "amt": 300,
-      "left": 613,
+      "left": 612,
       "total": 630
      },
      {
@@ -76010,7 +76484,7 @@
      },
      {
       "amt": 100,
-      "left": 680,
+      "left": 679,
       "total": 700
      },
      {
@@ -76025,30 +76499,30 @@
      },
      {
       "amt": 40,
-      "left": 20051,
+      "left": 20045,
       "total": 20650
      },
      {
       "amt": 30,
-      "left": 25172,
+      "left": 25161,
       "total": 25900
      },
      {
       "amt": 20,
-      "left": 66630,
+      "left": 66599,
       "total": 68600
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 239,
+     "biggest_claimed": 300,
+     "claimed": 50,
+     "hours": 17.6,
+     "jackpot_change": 326,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "256-high-voltage-progressive",
    "status": "active"
   },
@@ -76057,11 +76531,6 @@
    "game": {
     "cost": 20.0,
     "history": [
-     {
-      "jackpot": 169284,
-      "left_pct": 98.9,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 169536,
       "left_pct": 98.9,
@@ -76656,6 +77125,11 @@
       "jackpot": 190734,
       "left_pct": 97.9,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 191060,
+      "left_pct": 97.9,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp257.jpg",
@@ -76664,9 +77138,14 @@
      "left": 3,
      "start": 150000,
      "total": 3,
-     "value": 190734
+     "value": 191060
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 191060
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -77261,11 +77740,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 169536
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 169284
      }
     ],
     "left_pct": 98,
@@ -77274,7 +77748,7 @@
     "odds": 2.97,
     "prizes": [
      {
-      "amt": 190734,
+      "amt": 191060,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -77301,7 +77775,7 @@
      },
      {
       "amt": 200,
-      "left": 578,
+      "left": 577,
       "total": 588
      },
      {
@@ -77321,30 +77795,30 @@
      },
      {
       "amt": 50,
-      "left": 14394,
+      "left": 14390,
       "total": 14700
      },
      {
       "amt": 40,
-      "left": 34946,
+      "left": 34935,
       "total": 35700
      },
      {
       "amt": 20,
-      "left": 63066,
+      "left": 63043,
       "total": 64400
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 239,
+     "biggest_claimed": 200,
+     "claimed": 39,
+     "hours": 17.6,
+     "jackpot_change": 326,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "257-cash-blast-progressive",
    "status": "active"
   },
@@ -77353,11 +77827,6 @@
    "game": {
     "cost": 3.0,
     "history": [
-     {
-      "jackpot": 23833,
-      "left_pct": 98.6,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 23895,
       "left_pct": 98.6,
@@ -77952,6 +78421,11 @@
       "jackpot": 32635,
       "left_pct": 94.7,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 32748,
+      "left_pct": 94.6,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp258.jpg",
@@ -77960,9 +78434,14 @@
      "left": 3,
      "start": 20000,
      "total": 3,
-     "value": 32635
+     "value": 32748
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 32748
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -78557,11 +79036,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 23895
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 23833
      }
     ],
     "left_pct": 95,
@@ -78570,7 +79044,7 @@
     "odds": 3.14,
     "prizes": [
      {
-      "amt": 32635,
+      "amt": 32748,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -78607,35 +79081,35 @@
      },
      {
       "amt": 12,
-      "left": 1130,
+      "left": 1129,
       "total": 1200
      },
      {
       "amt": 9,
-      "left": 2259,
+      "left": 2257,
       "total": 2400
      },
      {
       "amt": 6,
-      "left": 15865,
+      "left": 15851,
       "total": 16800
      },
      {
       "amt": 3,
-      "left": 69402,
+      "left": 69338,
       "total": 73200
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 92,
+     "biggest_claimed": 12,
+     "claimed": 81,
+     "hours": 17.6,
+     "jackpot_change": 113,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "258-bingo-progressive",
    "status": "active"
   },
@@ -78644,11 +79118,6 @@
    "game": {
     "cost": 3.0,
     "history": [
-     {
-      "jackpot": 23833,
-      "left_pct": 99.1,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 23895,
       "left_pct": 99.1,
@@ -79243,6 +79712,11 @@
       "jackpot": 32635,
       "left_pct": 97.2,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 32748,
+      "left_pct": 97.1,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp259.jpg",
@@ -79251,9 +79725,14 @@
      "left": 3,
      "start": 20000,
      "total": 3,
-     "value": 32635
+     "value": 32748
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 32748
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -79848,11 +80327,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 23895
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 23833
      }
     ],
     "left_pct": 97,
@@ -79861,7 +80335,7 @@
     "odds": 3.19,
     "prizes": [
      {
-      "amt": 32635,
+      "amt": 32748,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -79898,30 +80372,30 @@
      },
      {
       "amt": 10,
-      "left": 3498,
+      "left": 3495,
       "total": 3600
      },
      {
       "amt": 6,
-      "left": 22729,
+      "left": 22716,
       "total": 23400
      },
      {
       "amt": 3,
-      "left": 63859,
+      "left": 63836,
       "total": 65700
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 92,
+     "biggest_claimed": 10,
+     "claimed": 39,
+     "hours": 17.6,
+     "jackpot_change": 113,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "259-scrabble-progressive",
    "status": "active"
   },
@@ -79930,11 +80404,6 @@
    "game": {
     "cost": 3.0,
     "history": [
-     {
-      "jackpot": 23833,
-      "left_pct": 98.9,
-      "t": "2026-10-16 09:35"
-     },
      {
       "jackpot": 23895,
       "left_pct": 98.9,
@@ -80529,6 +80998,11 @@
       "jackpot": 32635,
       "left_pct": 96.2,
       "t": "2026-12-14 16:00"
+     },
+     {
+      "jackpot": 32748,
+      "left_pct": 96.2,
+      "t": "2026-12-15 09:35"
      }
     ],
     "img": "https://www.gamingdatasolutions.com/images/ok/fp260.jpg",
@@ -80537,9 +81011,14 @@
      "left": 3,
      "start": 20000,
      "total": 3,
-     "value": 32635
+     "value": 32748
     },
     "jackpot_log": [
+     {
+      "left": 3,
+      "t": "2026-12-15 09:35",
+      "v": 32748
+     },
      {
       "left": 3,
       "t": "2026-12-14 16:00",
@@ -81134,11 +81613,6 @@
       "left": 3,
       "t": "2026-10-16 16:00",
       "v": 23895
-     },
-     {
-      "left": 3,
-      "t": "2026-10-16 09:35",
-      "v": 23833
      }
     ],
     "left_pct": 96,
@@ -81147,7 +81621,7 @@
     "odds": 3.23,
     "prizes": [
      {
-      "amt": 32635,
+      "amt": 32748,
       "jackpot": true,
       "left": 3,
       "total": 3
@@ -81179,35 +81653,35 @@
      },
      {
       "amt": 15,
-      "left": 857,
+      "left": 853,
       "total": 900
      },
      {
       "amt": 7,
-      "left": 2888,
+      "left": 2886,
       "total": 3000
      },
      {
       "amt": 5,
-      "left": 32864,
+      "left": 32837,
       "total": 34200
      },
      {
       "amt": 3,
-      "left": 52022,
+      "left": 51986,
       "total": 54000
      }
     ],
     "since": {
-     "biggest_claimed": null,
-     "claimed": 0,
-     "hours": 6.4,
-     "jackpot_change": 92,
+     "biggest_claimed": 15,
+     "claimed": 69,
+     "hours": 17.6,
+     "jackpot_change": 113,
      "jackpots_hit_here": 0,
-     "t": "2026-12-14 09:35"
+     "t": "2026-12-14 16:00"
     }
    },
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "slug": "260-crossword-progressive",
    "status": "active"
   }
