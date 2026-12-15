@@ -40,46 +40,59 @@
    "date": "2026-11-25",
    "name": "The day before Thanksgiving",
    "ratio": 1.097,
-   "states": 19
+   "states": 24
   },
   {
    "date": "2026-11-26",
    "name": "Thanksgiving",
    "ratio": 0.694,
-   "states": 19
+   "states": 24
   },
   {
    "date": "2026-11-27",
    "name": "The day after Thanksgiving",
-   "ratio": 0.965,
-   "states": 19
+   "ratio": 0.964,
+   "states": 24
   }
  ],
  "lag_days": 1,
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "national": [
   0.97,
-  0.966,
-  0.986,
+  0.967,
+  0.985,
   1.017,
   1.133,
-  1.054,
-  0.874
+  1.053,
+  0.875
  ],
  "note": "Estimated scratch-off sales by day of the week, 1.0 = an average day, from prizes claimed each day (SmartScratcher estimate: prizes claimed times overall odds). A day is the day before the lottery posted the count. Holidays are compared with the same weekday in the weeks around them.",
  "states": {
   "ar": {
    "name": "Arkansas",
    "profile": [
-    0.979,
+    0.98,
     0.994,
     1.008,
-    1.052,
-    1.209,
-    0.984,
+    1.053,
+    1.206,
+    0.985,
     0.774
    ],
    "weeks": 8
+  },
+  "az": {
+   "name": "Arizona",
+   "profile": [
+    0.979,
+    0.98,
+    0.954,
+    0.998,
+    1.114,
+    1.054,
+    0.921
+   ],
+   "weeks": 4
   },
   "ca": {
    "name": "California",
@@ -94,14 +107,40 @@
    ],
    "weeks": 31
   },
+  "ct": {
+   "name": "Connecticut",
+   "profile": [
+    0.967,
+    0.987,
+    0.973,
+    1.018,
+    1.128,
+    1.053,
+    0.875
+   ],
+   "weeks": 4
+  },
+  "dc": {
+   "name": "Washington DC",
+   "profile": [
+    0.983,
+    0.988,
+    1.009,
+    1.075,
+    1.153,
+    1.051,
+    0.74
+   ],
+   "weeks": 4
+  },
   "fl": {
    "name": "Florida",
    "profile": [
     0.981,
     0.96,
-    0.988,
+    0.989,
     1.005,
-    1.122,
+    1.121,
     1.056,
     0.888
    ],
@@ -112,11 +151,11 @@
    "profile": [
     0.958,
     0.97,
-    0.988,
+    0.989,
     1.061,
     1.168,
     1.005,
-    0.849
+    0.85
    ],
    "weeks": 14
   },
@@ -127,33 +166,46 @@
     0.982,
     1.001,
     1.024,
-    1.111,
+    1.112,
     1.059,
     0.843
    ],
-   "weeks": 9
+   "weeks": 10
   },
   "ks": {
    "name": "Kansas",
    "profile": [
-    0.905,
-    1.034,
-    0.889,
-    1.073,
+    0.908,
+    1.031,
+    0.887,
+    1.07,
     0.921,
-    1.215,
-    0.962
+    1.218,
+    0.963
    ],
-   "weeks": 9
+   "weeks": 10
+  },
+  "la": {
+   "name": "Louisiana",
+   "profile": [
+    0.954,
+    1.07,
+    0.926,
+    1.031,
+    1.129,
+    1.018,
+    0.873
+   ],
+   "weeks": 4
   },
   "ma": {
    "name": "Massachusetts",
    "profile": [
     0.96,
-    0.96,
+    0.961,
     0.99,
-    1.036,
-    1.118,
+    1.037,
+    1.117,
     1.048,
     0.887
    ],
@@ -162,11 +214,11 @@
   "md": {
    "name": "Maryland",
    "profile": [
-    0.967,
+    0.966,
     0.936,
     0.966,
     1.004,
-    1.175,
+    1.176,
     1.097,
     0.854
    ],
@@ -179,7 +231,7 @@
     0.984,
     0.997,
     1.031,
-    1.15,
+    1.149,
     1.037,
     0.844
    ],
@@ -194,7 +246,7 @@
     1.027,
     1.158,
     1.03,
-    0.815
+    0.814
    ],
    "weeks": 15
   },
@@ -224,6 +276,19 @@
    ],
    "weeks": 16
   },
+  "nm": {
+   "name": "New Mexico",
+   "profile": [
+    1.014,
+    0.994,
+    1.178,
+    0.969,
+    0.996,
+    0.921,
+    0.927
+   ],
+   "weeks": 4
+  },
   "ny": {
    "name": "New York",
    "profile": [
@@ -240,12 +305,12 @@
   "oh": {
    "name": "Ohio",
    "profile": [
-    0.964,
-    0.98,
-    0.985,
-    1.031,
-    1.139,
-    1.044,
+    0.963,
+    0.979,
+    0.984,
+    1.03,
+    1.142,
+    1.043,
     0.857
    ],
    "weeks": 9
@@ -256,8 +321,8 @@
     0.987,
     0.981,
     0.992,
-    1.005,
-    1.133,
+    1.006,
+    1.132,
     1.038,
     0.864
    ],
@@ -270,7 +335,7 @@
     0.96,
     1.002,
     1.054,
-    1.18,
+    1.179,
     1.047,
     0.798
    ],
@@ -292,31 +357,31 @@
   "va": {
    "name": "Virginia",
    "profile": [
-    0.948,
+    0.949,
     0.98,
     0.991,
-    1.038,
-    1.164,
-    1.035,
-    0.844
+    1.039,
+    1.162,
+    1.036,
+    0.845
    ],
    "weeks": 15
   },
   "wa": {
    "name": "Washington",
    "profile": [
-    0.975,
+    0.974,
     0.981,
     0.991,
     1.0,
-    1.117,
+    1.119,
     1.037,
-    0.9
+    0.899
    ],
    "weeks": 15
   }
  },
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "weekdays": [
   "Monday",
   "Tuesday",
