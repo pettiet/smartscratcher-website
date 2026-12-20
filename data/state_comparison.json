@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "note": "One row per state lottery, scratch-off games in stores only. Prize counts, ticket prices and overall odds are the lottery's own figures. est_weekly_sales_usd is a SmartScratcher estimate (prizes claimed times printed odds times the ticket price, every game on sale, average of the last four complete weeks) and is null until a state has three weeks of history. est_sales_by_week is the same estimate for each of the last 12 complete weeks (7 days of play ending on week_ending, read from the counts through the next morning), null until a state has all 12. avg_overall_odds is 1 in N, the average chance across the games on sale. Free-tier data, CC BY 4.0.",
  "source": "https://www.smartscratcherapp.com/scratchers/compare-states/",
@@ -31,8 +31,8 @@
    "biggest_prize_unclaimed_usd": 1000000,
    "code": "ar",
    "est_sales_by_week": null,
-   "est_weekly_sales_per_resident_usd": 2.65,
-   "est_weekly_sales_usd": 7967934,
+   "est_weekly_sales_per_resident_usd": 2.67,
+   "est_weekly_sales_usd": 8040453,
    "games": 57,
    "games_with_a_top_prize_unclaimed": 55,
    "max_ticket_price_usd": 20.0,
@@ -41,9 +41,9 @@
    "name": "Arkansas",
    "page": "https://www.smartscratcherapp.com/scratchers/arkansas/",
    "population_2020_census": 3011524,
-   "prize_money_unclaimed_usd": 193232436,
-   "prizes_unclaimed": 9773541,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 192191875,
+   "prizes_unclaimed": 9724915,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 10
   },
   {
@@ -53,56 +53,56 @@
    "code": "ca",
    "est_sales_by_week": [
     {
-     "usd": 136384420,
-     "week_ending": "2026-10-02"
+     "usd": 136877540,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 134225247,
-     "week_ending": "2026-10-09"
+     "usd": 133465598,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 129950822,
-     "week_ending": "2026-10-16"
+     "usd": 129690324,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 132883511,
-     "week_ending": "2026-10-23"
+     "usd": 133442425,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 134389590,
-     "week_ending": "2026-10-30"
+     "usd": 134855573,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 139924699,
-     "week_ending": "2026-11-06"
+     "usd": 139915014,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 133906502,
-     "week_ending": "2026-11-13"
+     "usd": 133584927,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 133254898,
-     "week_ending": "2026-11-20"
+     "usd": 133630727,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 137238457,
-     "week_ending": "2026-11-27"
+     "usd": 136494138,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 135818020,
-     "week_ending": "2026-12-04"
+     "usd": 136882282,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 135686711,
-     "week_ending": "2026-12-11"
+     "usd": 134826765,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 136206875,
-     "week_ending": "2026-12-18"
+     "usd": 137484994,
+     "week_ending": "2026-12-19"
     }
    ],
    "est_weekly_sales_per_resident_usd": 3.45,
-   "est_weekly_sales_usd": 136237516,
+   "est_weekly_sales_usd": 136422045,
    "games": 64,
    "games_with_a_top_prize_unclaimed": 64,
    "max_ticket_price_usd": 40.0,
@@ -111,9 +111,9 @@
    "name": "California",
    "page": "https://www.smartscratcherapp.com/scratchers/california/",
    "population_2020_census": 39538223,
-   "prize_money_unclaimed_usd": 4802724320,
-   "prizes_unclaimed": 164969582,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 4788102577,
+   "prizes_unclaimed": 164315708,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -122,8 +122,8 @@
    "biggest_prize_unclaimed_usd": 3000000,
    "code": "ct",
    "est_sales_by_week": null,
-   "est_weekly_sales_per_resident_usd": 4.05,
-   "est_weekly_sales_usd": 14614848,
+   "est_weekly_sales_per_resident_usd": 4.07,
+   "est_weekly_sales_usd": 14685062,
    "games": 59,
    "games_with_a_top_prize_unclaimed": 59,
    "max_ticket_price_usd": 50.0,
@@ -132,9 +132,9 @@
    "name": "Connecticut",
    "page": "https://www.smartscratcherapp.com/scratchers/connecticut/",
    "population_2020_census": 3605944,
-   "prize_money_unclaimed_usd": 514954534,
-   "prizes_unclaimed": 21374255,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 513385634,
+   "prizes_unclaimed": 21303481,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 5
   },
   {
@@ -144,56 +144,56 @@
    "code": "fl",
    "est_sales_by_week": [
     {
-     "usd": 126227259,
-     "week_ending": "2026-10-02"
+     "usd": 127250910,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 123350836,
-     "week_ending": "2026-10-09"
+     "usd": 121423034,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 118731625,
-     "week_ending": "2026-10-16"
+     "usd": 119017027,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 120014172,
-     "week_ending": "2026-10-23"
+     "usd": 120302844,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 127413349,
-     "week_ending": "2026-10-30"
+     "usd": 129513800,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 130038674,
-     "week_ending": "2026-11-06"
+     "usd": 128820808,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 126092060,
-     "week_ending": "2026-11-13"
+     "usd": 125633210,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 122133266,
-     "week_ending": "2026-11-20"
+     "usd": 122186444,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 121327829,
-     "week_ending": "2026-11-27"
+     "usd": 120832470,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 129498645,
-     "week_ending": "2026-12-04"
+     "usd": 130573719,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 131134217,
-     "week_ending": "2026-12-11"
+     "usd": 131492799,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 131064867,
-     "week_ending": "2026-12-18"
+     "usd": 132027961,
+     "week_ending": "2026-12-19"
     }
    ],
-   "est_weekly_sales_per_resident_usd": 5.95,
-   "est_weekly_sales_usd": 128256389,
+   "est_weekly_sales_per_resident_usd": 5.98,
+   "est_weekly_sales_usd": 128731737,
    "games": 78,
    "games_with_a_top_prize_unclaimed": 67,
    "max_ticket_price_usd": 50.0,
@@ -202,9 +202,9 @@
    "name": "Florida",
    "page": "https://www.smartscratcherapp.com/scratchers/florida/",
    "population_2020_census": 21538187,
-   "prize_money_unclaimed_usd": 5143599377,
-   "prizes_unclaimed": 149668620,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 5129204189,
+   "prizes_unclaimed": 149157396,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -214,56 +214,56 @@
    "code": "ga",
    "est_sales_by_week": [
     {
-     "usd": 52712379,
-     "week_ending": "2026-10-02"
+     "usd": 53703101,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 52023639,
-     "week_ending": "2026-10-09"
+     "usd": 51070051,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 48680769,
-     "week_ending": "2026-10-16"
+     "usd": 48722819,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 50692485,
-     "week_ending": "2026-10-23"
+     "usd": 51161085,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 53979720,
-     "week_ending": "2026-10-30"
+     "usd": 54945997,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 56734194,
-     "week_ending": "2026-11-06"
+     "usd": 55723614,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 52477358,
-     "week_ending": "2026-11-13"
+     "usd": 52591375,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 53894111,
-     "week_ending": "2026-11-20"
+     "usd": 54233159,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 56117161,
-     "week_ending": "2026-11-27"
+     "usd": 55934767,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 58526900,
-     "week_ending": "2026-12-04"
+     "usd": 59671496,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 56812308,
-     "week_ending": "2026-12-11"
+     "usd": 56170993,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 58628937,
-     "week_ending": "2026-12-18"
+     "usd": 59239459,
+     "week_ending": "2026-12-19"
     }
    ],
-   "est_weekly_sales_per_resident_usd": 5.37,
-   "est_weekly_sales_usd": 57521326,
+   "est_weekly_sales_per_resident_usd": 5.39,
+   "est_weekly_sales_usd": 57754179,
    "games": 89,
    "games_with_a_top_prize_unclaimed": 88,
    "max_ticket_price_usd": 50.0,
@@ -272,9 +272,9 @@
    "name": "Georgia",
    "page": "https://www.smartscratcherapp.com/scratchers/georgia/",
    "population_2020_census": 10711908,
-   "prize_money_unclaimed_usd": 2348754847,
-   "prizes_unclaimed": 73667224,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 2342456368,
+   "prizes_unclaimed": 73380448,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -283,8 +283,8 @@
    "biggest_prize_unclaimed_usd": 6000000,
    "code": "il",
    "est_sales_by_week": null,
-   "est_weekly_sales_per_resident_usd": 3.14,
-   "est_weekly_sales_usd": 40273975,
+   "est_weekly_sales_per_resident_usd": 3.15,
+   "est_weekly_sales_usd": 40352600,
    "games": 54,
    "games_with_a_top_prize_unclaimed": 52,
    "max_ticket_price_usd": 50.0,
@@ -293,10 +293,10 @@
    "name": "Illinois",
    "page": "https://www.smartscratcherapp.com/scratchers/illinois/",
    "population_2020_census": 12812508,
-   "prize_money_unclaimed_usd": 1168124874,
-   "prizes_unclaimed": 36348892,
-   "updated": "2026-12-19",
-   "weeks_of_sales_history": 10
+   "prize_money_unclaimed_usd": 1163673858,
+   "prizes_unclaimed": 36176970,
+   "updated": "2026-12-20",
+   "weeks_of_sales_history": 11
   },
   {
    "avg_overall_odds": 3.65,
@@ -304,8 +304,8 @@
    "biggest_prize_unclaimed_usd": 500000,
    "code": "ks",
    "est_sales_by_week": null,
-   "est_weekly_sales_per_resident_usd": 1.13,
-   "est_weekly_sales_usd": 3319851,
+   "est_weekly_sales_per_resident_usd": 1.14,
+   "est_weekly_sales_usd": 3358539,
    "games": 46,
    "games_with_a_top_prize_unclaimed": 46,
    "max_ticket_price_usd": 50.0,
@@ -314,10 +314,10 @@
    "name": "Kansas",
    "page": "https://www.smartscratcherapp.com/scratchers/kansas/",
    "population_2020_census": 2937880,
-   "prize_money_unclaimed_usd": 124796760,
-   "prizes_unclaimed": 6934345,
-   "updated": "2026-12-19",
-   "weeks_of_sales_history": 10
+   "prize_money_unclaimed_usd": 124441552,
+   "prizes_unclaimed": 6911562,
+   "updated": "2026-12-20",
+   "weeks_of_sales_history": 11
   },
   {
    "avg_overall_odds": 4.15,
@@ -325,8 +325,8 @@
    "biggest_prize_unclaimed_usd": 500000,
    "code": "la",
    "est_sales_by_week": null,
-   "est_weekly_sales_per_resident_usd": 1.19,
-   "est_weekly_sales_usd": 5541146,
+   "est_weekly_sales_per_resident_usd": 1.2,
+   "est_weekly_sales_usd": 5570990,
    "games": 30,
    "games_with_a_top_prize_unclaimed": 30,
    "max_ticket_price_usd": 20.0,
@@ -335,9 +335,9 @@
    "name": "Louisiana",
    "page": "https://www.smartscratcherapp.com/scratchers/louisiana/",
    "population_2020_census": 4657757,
-   "prize_money_unclaimed_usd": 99506590,
-   "prizes_unclaimed": 7396494,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 98905062,
+   "prizes_unclaimed": 7336430,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 5
   },
   {
@@ -347,56 +347,56 @@
    "code": "md",
    "est_sales_by_week": [
     {
-     "usd": 18628292,
-     "week_ending": "2026-10-02"
+     "usd": 18919524,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 18337115,
-     "week_ending": "2026-10-09"
+     "usd": 18137623,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 17705707,
-     "week_ending": "2026-10-16"
+     "usd": 17928389,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 19125356,
-     "week_ending": "2026-10-23"
+     "usd": 19009117,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 19156904,
-     "week_ending": "2026-10-30"
+     "usd": 19317537,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 19931925,
-     "week_ending": "2026-11-06"
+     "usd": 19746958,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 18575186,
-     "week_ending": "2026-11-13"
+     "usd": 18520891,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 18399596,
-     "week_ending": "2026-11-20"
+     "usd": 18420227,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 17797277,
-     "week_ending": "2026-11-27"
+     "usd": 17659032,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 19376238,
-     "week_ending": "2026-12-04"
+     "usd": 19880329,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 20506531,
-     "week_ending": "2026-12-11"
+     "usd": 20370601,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 19997234,
-     "week_ending": "2026-12-18"
+     "usd": 20057094,
+     "week_ending": "2026-12-19"
     }
    ],
-   "est_weekly_sales_per_resident_usd": 3.14,
-   "est_weekly_sales_usd": 19419320,
+   "est_weekly_sales_per_resident_usd": 3.16,
+   "est_weekly_sales_usd": 19491764,
    "games": 93,
    "games_with_a_top_prize_unclaimed": 90,
    "max_ticket_price_usd": 50.0,
@@ -405,9 +405,9 @@
    "name": "Maryland",
    "page": "https://www.smartscratcherapp.com/scratchers/maryland/",
    "population_2020_census": 6177224,
-   "prize_money_unclaimed_usd": 1110331929,
-   "prizes_unclaimed": 34593583,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 1108043592,
+   "prizes_unclaimed": 34490998,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -417,56 +417,56 @@
    "code": "ma",
    "est_sales_by_week": [
     {
-     "usd": 64214715,
-     "week_ending": "2026-10-02"
+     "usd": 66608291,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 68707034,
-     "week_ending": "2026-10-09"
+     "usd": 68313534,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 65828019,
-     "week_ending": "2026-10-16"
+     "usd": 65595037,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 65236829,
-     "week_ending": "2026-10-23"
+     "usd": 65177013,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 67019857,
-     "week_ending": "2026-10-30"
+     "usd": 67545424,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 68700133,
-     "week_ending": "2026-11-06"
+     "usd": 68417385,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 66304506,
-     "week_ending": "2026-11-13"
+     "usd": 66102432,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 65315158,
-     "week_ending": "2026-11-20"
+     "usd": 65510220,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 64995742,
-     "week_ending": "2026-11-27"
+     "usd": 64941917,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 69158368,
-     "week_ending": "2026-12-04"
+     "usd": 69541260,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 68397593,
-     "week_ending": "2026-12-11"
+     "usd": 68269766,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 69048173,
-     "week_ending": "2026-12-18"
+     "usd": 69475292,
+     "week_ending": "2026-12-19"
     }
    ],
-   "est_weekly_sales_per_resident_usd": 9.66,
-   "est_weekly_sales_usd": 67899969,
+   "est_weekly_sales_per_resident_usd": 9.68,
+   "est_weekly_sales_usd": 68057059,
    "games": 128,
    "games_with_a_top_prize_unclaimed": 104,
    "max_ticket_price_usd": 50.0,
@@ -475,9 +475,9 @@
    "name": "Massachusetts",
    "page": "https://www.smartscratcherapp.com/scratchers/massachusetts/",
    "population_2020_census": 7029917,
-   "prize_money_unclaimed_usd": 4305204894,
-   "prizes_unclaimed": 115924935,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 4297707513,
+   "prizes_unclaimed": 115660713,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -487,56 +487,56 @@
    "code": "mi",
    "est_sales_by_week": [
     {
-     "usd": 42821297,
-     "week_ending": "2026-10-02"
+     "usd": 44456099,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 43992346,
-     "week_ending": "2026-10-09"
+     "usd": 43548860,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 42104191,
-     "week_ending": "2026-10-16"
+     "usd": 41792441,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 40958983,
-     "week_ending": "2026-10-23"
+     "usd": 40955582,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 42456797,
-     "week_ending": "2026-10-30"
+     "usd": 42878701,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 43423406,
-     "week_ending": "2026-11-06"
+     "usd": 43170379,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 41571968,
-     "week_ending": "2026-11-13"
+     "usd": 41375209,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 40877652,
-     "week_ending": "2026-11-20"
+     "usd": 41043984,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 40328654,
-     "week_ending": "2026-11-27"
+     "usd": 40134955,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 44755681,
-     "week_ending": "2026-12-04"
+     "usd": 45687028,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 45219970,
-     "week_ending": "2026-12-11"
+     "usd": 45001963,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 43834652,
-     "week_ending": "2026-12-18"
+     "usd": 43836652,
+     "week_ending": "2026-12-19"
     }
    ],
-   "est_weekly_sales_per_resident_usd": 4.32,
-   "est_weekly_sales_usd": 43534739,
+   "est_weekly_sales_per_resident_usd": 4.33,
+   "est_weekly_sales_usd": 43665149,
    "games": 105,
    "games_with_a_top_prize_unclaimed": 102,
    "max_ticket_price_usd": 50.0,
@@ -545,9 +545,9 @@
    "name": "Michigan",
    "page": "https://www.smartscratcherapp.com/scratchers/michigan/",
    "population_2020_census": 10077331,
-   "prize_money_unclaimed_usd": 3355563223,
-   "prizes_unclaimed": 103776362,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 3350607250,
+   "prizes_unclaimed": 103618755,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -557,7 +557,7 @@
    "code": "mn",
    "est_sales_by_week": null,
    "est_weekly_sales_per_resident_usd": 1.6,
-   "est_weekly_sales_usd": 9128728,
+   "est_weekly_sales_usd": 9134188,
    "games": 42,
    "games_with_a_top_prize_unclaimed": 42,
    "max_ticket_price_usd": 50.0,
@@ -566,9 +566,9 @@
    "name": "Minnesota",
    "page": "https://www.smartscratcherapp.com/scratchers/minnesota/",
    "population_2020_census": 5706494,
-   "prize_money_unclaimed_usd": 289871076,
-   "prizes_unclaimed": 17566390,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 288965753,
+   "prizes_unclaimed": 17512626,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 5
   },
   {
@@ -648,56 +648,56 @@
    "code": "nj",
    "est_sales_by_week": [
     {
-     "usd": 40325907,
-     "week_ending": "2026-10-02"
+     "usd": 41249455,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 42075941,
-     "week_ending": "2026-10-09"
+     "usd": 41879183,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 40622665,
-     "week_ending": "2026-10-16"
+     "usd": 40347604,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 39863788,
-     "week_ending": "2026-10-23"
+     "usd": 39611373,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 40574449,
-     "week_ending": "2026-10-30"
+     "usd": 41414009,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 42764300,
-     "week_ending": "2026-11-06"
+     "usd": 42287056,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 39890548,
-     "week_ending": "2026-11-13"
+     "usd": 39830819,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 40148743,
-     "week_ending": "2026-11-20"
+     "usd": 40202775,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 39534329,
-     "week_ending": "2026-11-27"
+     "usd": 39380931,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 42520538,
-     "week_ending": "2026-12-04"
+     "usd": 43131846,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 43400500,
-     "week_ending": "2026-12-11"
+     "usd": 42909802,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 42987734,
-     "week_ending": "2026-12-18"
+     "usd": 43600706,
+     "week_ending": "2026-12-19"
     }
    ],
-   "est_weekly_sales_per_resident_usd": 4.53,
-   "est_weekly_sales_usd": 42110775,
+   "est_weekly_sales_per_resident_usd": 4.55,
+   "est_weekly_sales_usd": 42255821,
    "games": 128,
    "games_with_a_top_prize_unclaimed": 98,
    "max_ticket_price_usd": 30.0,
@@ -706,9 +706,9 @@
    "name": "New Jersey",
    "page": "https://www.smartscratcherapp.com/scratchers/new-jersey/",
    "population_2020_census": 9288994,
-   "prize_money_unclaimed_usd": 1799549316,
-   "prizes_unclaimed": 53753938,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 1794705949,
+   "prizes_unclaimed": 53560901,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -718,7 +718,7 @@
    "code": "nm",
    "est_sales_by_week": null,
    "est_weekly_sales_per_resident_usd": 0.65,
-   "est_weekly_sales_usd": 1380649,
+   "est_weekly_sales_usd": 1383590,
    "games": 59,
    "games_with_a_top_prize_unclaimed": 53,
    "max_ticket_price_usd": 20.0,
@@ -727,9 +727,9 @@
    "name": "New Mexico",
    "page": "https://www.smartscratcherapp.com/scratchers/new-mexico/",
    "population_2020_census": 2117522,
-   "prize_money_unclaimed_usd": 37331796,
-   "prizes_unclaimed": 3615667,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 37198131,
+   "prizes_unclaimed": 3603215,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 5
   },
   {
@@ -739,56 +739,56 @@
    "code": "ny",
    "est_sales_by_week": [
     {
-     "usd": 77285806,
-     "week_ending": "2026-10-02"
+     "usd": 78963207,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 80409322,
-     "week_ending": "2026-10-09"
+     "usd": 79985304,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 76597240,
-     "week_ending": "2026-10-16"
+     "usd": 76124732,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 75721782,
-     "week_ending": "2026-10-23"
+     "usd": 75756821,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 76683343,
-     "week_ending": "2026-10-30"
+     "usd": 77362492,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 81358445,
-     "week_ending": "2026-11-06"
+     "usd": 81230260,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 76972671,
-     "week_ending": "2026-11-13"
+     "usd": 76381715,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 76816750,
-     "week_ending": "2026-11-20"
+     "usd": 77141707,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 73879120,
-     "week_ending": "2026-11-27"
+     "usd": 73528929,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 82357037,
-     "week_ending": "2026-12-04"
+     "usd": 83782899,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 82482551,
-     "week_ending": "2026-12-11"
+     "usd": 81937289,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 80787722,
-     "week_ending": "2026-12-18"
+     "usd": 81173014,
+     "week_ending": "2026-12-19"
     }
    ],
-   "est_weekly_sales_per_resident_usd": 3.95,
-   "est_weekly_sales_usd": 79876607,
+   "est_weekly_sales_per_resident_usd": 3.97,
+   "est_weekly_sales_usd": 80105533,
    "games": 108,
    "games_with_a_top_prize_unclaimed": 87,
    "max_ticket_price_usd": 30.0,
@@ -797,9 +797,9 @@
    "name": "New York",
    "page": "https://www.smartscratcherapp.com/scratchers/new-york/",
    "population_2020_census": 20201249,
-   "prize_money_unclaimed_usd": 4112712961,
-   "prizes_unclaimed": 164950973,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 4104507937,
+   "prizes_unclaimed": 164522346,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -809,56 +809,56 @@
    "code": "nc",
    "est_sales_by_week": [
     {
-     "usd": 46557780,
-     "week_ending": "2026-10-02"
+     "usd": 47221552,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 50017761,
-     "week_ending": "2026-10-09"
+     "usd": 49970969,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 47995637,
-     "week_ending": "2026-10-16"
+     "usd": 47611554,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 46410608,
-     "week_ending": "2026-10-23"
+     "usd": 46579863,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 48175848,
-     "week_ending": "2026-10-30"
+     "usd": 48732563,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 51703511,
-     "week_ending": "2026-11-06"
+     "usd": 51639722,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 49318452,
-     "week_ending": "2026-11-13"
+     "usd": 48965097,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 47962196,
-     "week_ending": "2026-11-20"
+     "usd": 48135390,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 47295245,
-     "week_ending": "2026-11-27"
+     "usd": 46577167,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 51245363,
-     "week_ending": "2026-12-04"
+     "usd": 52528670,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 51620958,
-     "week_ending": "2026-12-11"
+     "usd": 51135767,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 50136436,
-     "week_ending": "2026-12-18"
+     "usd": 50268400,
+     "week_ending": "2026-12-19"
     }
    ],
    "est_weekly_sales_per_resident_usd": 4.8,
-   "est_weekly_sales_usd": 50074501,
+   "est_weekly_sales_usd": 50127501,
    "games": 71,
    "games_with_a_top_prize_unclaimed": 69,
    "max_ticket_price_usd": 50.0,
@@ -867,9 +867,9 @@
    "name": "North Carolina",
    "page": "https://www.smartscratcherapp.com/scratchers/north-carolina/",
    "population_2020_census": 10439388,
-   "prize_money_unclaimed_usd": 2693595505,
-   "prizes_unclaimed": 58002175,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 2688183900,
+   "prizes_unclaimed": 57832661,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -878,8 +878,8 @@
    "biggest_prize_unclaimed_usd": 20000000,
    "code": "oh",
    "est_sales_by_week": null,
-   "est_weekly_sales_per_resident_usd": 3.79,
-   "est_weekly_sales_usd": 44690243,
+   "est_weekly_sales_per_resident_usd": 3.81,
+   "est_weekly_sales_usd": 44935899,
    "games": 85,
    "games_with_a_top_prize_unclaimed": 72,
    "max_ticket_price_usd": 50.0,
@@ -888,9 +888,9 @@
    "name": "Ohio",
    "page": "https://www.smartscratcherapp.com/scratchers/ohio/",
    "population_2020_census": 11799448,
-   "prize_money_unclaimed_usd": 1683670804,
-   "prizes_unclaimed": 49032629,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 1678617684,
+   "prizes_unclaimed": 48798848,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 10
   },
   {
@@ -900,56 +900,56 @@
    "code": "ok",
    "est_sales_by_week": [
     {
-     "usd": 4089520,
-     "week_ending": "2026-10-02"
+     "usd": 3604852,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 3643388,
-     "week_ending": "2026-10-09"
+     "usd": 3575343,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 3305705,
-     "week_ending": "2026-10-16"
+     "usd": 3308253,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 3370849,
-     "week_ending": "2026-10-23"
+     "usd": 3371259,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 3411949,
-     "week_ending": "2026-10-30"
+     "usd": 3429098,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 3641448,
-     "week_ending": "2026-11-06"
+     "usd": 3637972,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 3607344,
-     "week_ending": "2026-11-13"
+     "usd": 3619411,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 3519683,
-     "week_ending": "2026-11-20"
+     "usd": 3530712,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 3505294,
-     "week_ending": "2026-11-27"
+     "usd": 3499970,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 3850720,
-     "week_ending": "2026-12-04"
+     "usd": 3867186,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 3759315,
-     "week_ending": "2026-12-11"
+     "usd": 3786008,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 3853198,
-     "week_ending": "2026-12-18"
+     "usd": 3879249,
+     "week_ending": "2026-12-19"
     }
    ],
    "est_weekly_sales_per_resident_usd": 0.95,
-   "est_weekly_sales_usd": 3742132,
+   "est_weekly_sales_usd": 3758103,
    "games": 61,
    "games_with_a_top_prize_unclaimed": 52,
    "max_ticket_price_usd": 100.0,
@@ -958,9 +958,9 @@
    "name": "Oklahoma",
    "page": "https://www.smartscratcherapp.com/scratchers/oklahoma/",
    "population_2020_census": 3959353,
-   "prize_money_unclaimed_usd": 244771854,
-   "prizes_unclaimed": 9671892,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 244383162,
+   "prizes_unclaimed": 9641588,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -970,56 +970,56 @@
    "code": "sc",
    "est_sales_by_week": [
     {
-     "usd": 29128570,
-     "week_ending": "2026-10-02"
+     "usd": 29567166,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 30377290,
-     "week_ending": "2026-10-09"
+     "usd": 30013542,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 29118151,
-     "week_ending": "2026-10-16"
+     "usd": 29182063,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 28434994,
-     "week_ending": "2026-10-23"
+     "usd": 28266518,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 28667899,
-     "week_ending": "2026-10-30"
+     "usd": 29162270,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 32990943,
-     "week_ending": "2026-11-06"
+     "usd": 33236451,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 31389304,
-     "week_ending": "2026-11-13"
+     "usd": 31095135,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 30081762,
-     "week_ending": "2026-11-20"
+     "usd": 29980616,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 29009302,
-     "week_ending": "2026-11-27"
+     "usd": 28874467,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 32011165,
-     "week_ending": "2026-12-04"
+     "usd": 32668103,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 31335791,
-     "week_ending": "2026-12-11"
+     "usd": 30817826,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 30222946,
-     "week_ending": "2026-12-18"
+     "usd": 30424691,
+     "week_ending": "2026-12-19"
     }
    ],
-   "est_weekly_sales_per_resident_usd": 5.99,
-   "est_weekly_sales_usd": 30644801,
+   "est_weekly_sales_per_resident_usd": 6.0,
+   "est_weekly_sales_usd": 30696272,
    "games": 56,
    "games_with_a_top_prize_unclaimed": 45,
    "max_ticket_price_usd": 20.0,
@@ -1028,9 +1028,9 @@
    "name": "South Carolina",
    "page": "https://www.smartscratcherapp.com/scratchers/south-carolina/",
    "population_2020_census": 5118425,
-   "prize_money_unclaimed_usd": 755278524,
-   "prizes_unclaimed": 31150251,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 752073615,
+   "prizes_unclaimed": 30997639,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -1040,56 +1040,56 @@
    "code": "tx",
    "est_sales_by_week": [
     {
-     "usd": 106129059,
-     "week_ending": "2026-10-02"
+     "usd": 107490675,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 108196733,
-     "week_ending": "2026-10-09"
+     "usd": 107364109,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 104718276,
-     "week_ending": "2026-10-16"
+     "usd": 104853678,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 106447740,
-     "week_ending": "2026-10-23"
+     "usd": 106633509,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 109182811,
-     "week_ending": "2026-10-30"
+     "usd": 110166301,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 112838585,
-     "week_ending": "2026-11-06"
+     "usd": 112547386,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 110857069,
-     "week_ending": "2026-11-13"
+     "usd": 110659591,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 110251697,
-     "week_ending": "2026-11-20"
+     "usd": 110643939,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 110154338,
-     "week_ending": "2026-11-27"
+     "usd": 109492076,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 118040680,
-     "week_ending": "2026-12-04"
+     "usd": 119695914,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 116734408,
-     "week_ending": "2026-12-11"
+     "usd": 116267043,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 117471544,
-     "week_ending": "2026-12-18"
+     "usd": 118376068,
+     "week_ending": "2026-12-19"
     }
    ],
-   "est_weekly_sales_per_resident_usd": 3.97,
-   "est_weekly_sales_usd": 115600243,
+   "est_weekly_sales_per_resident_usd": 3.98,
+   "est_weekly_sales_usd": 115957775,
    "games": 77,
    "games_with_a_top_prize_unclaimed": 76,
    "max_ticket_price_usd": 100.0,
@@ -1098,9 +1098,9 @@
    "name": "Texas",
    "page": "https://www.smartscratcherapp.com/scratchers/texas/",
    "population_2020_census": 29145505,
-   "prize_money_unclaimed_usd": 4633473757,
-   "prizes_unclaimed": 119057313,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 4620241027,
+   "prizes_unclaimed": 118600236,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -1110,56 +1110,56 @@
    "code": "va",
    "est_sales_by_week": [
     {
-     "usd": 19999732,
-     "week_ending": "2026-10-02"
+     "usd": 20152758,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 21474168,
-     "week_ending": "2026-10-09"
+     "usd": 21692494,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 20737899,
-     "week_ending": "2026-10-16"
+     "usd": 20561878,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 20143497,
-     "week_ending": "2026-10-23"
+     "usd": 20122257,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 20571609,
-     "week_ending": "2026-10-30"
+     "usd": 20792366,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 21482767,
-     "week_ending": "2026-11-06"
+     "usd": 21394168,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 20445720,
-     "week_ending": "2026-11-13"
+     "usd": 20354287,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 19699759,
-     "week_ending": "2026-11-20"
+     "usd": 19658432,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 19450000,
-     "week_ending": "2026-11-27"
+     "usd": 19447086,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 21762312,
-     "week_ending": "2026-12-04"
+     "usd": 22025304,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 21224822,
-     "week_ending": "2026-12-11"
+     "usd": 21059009,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 21027713,
-     "week_ending": "2026-12-18"
+     "usd": 21131128,
+     "week_ending": "2026-12-19"
     }
    ],
    "est_weekly_sales_per_resident_usd": 2.42,
-   "est_weekly_sales_usd": 20866212,
+   "est_weekly_sales_usd": 20915632,
    "games": 89,
    "games_with_a_top_prize_unclaimed": 76,
    "max_ticket_price_usd": 50.0,
@@ -1168,9 +1168,9 @@
    "name": "Virginia",
    "page": "https://www.smartscratcherapp.com/scratchers/virginia/",
    "population_2020_census": 8631393,
-   "prize_money_unclaimed_usd": 952454469,
-   "prizes_unclaimed": 27795000,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 950242724,
+   "prizes_unclaimed": 27702061,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -1180,56 +1180,56 @@
    "code": "wa",
    "est_sales_by_week": [
     {
-     "usd": 12133209,
-     "week_ending": "2026-10-02"
+     "usd": 12340599,
+     "week_ending": "2026-10-03"
     },
     {
-     "usd": 12416475,
-     "week_ending": "2026-10-09"
+     "usd": 12252471,
+     "week_ending": "2026-10-10"
     },
     {
-     "usd": 11805802,
-     "week_ending": "2026-10-16"
+     "usd": 11781471,
+     "week_ending": "2026-10-17"
     },
     {
-     "usd": 11724421,
-     "week_ending": "2026-10-23"
+     "usd": 11685907,
+     "week_ending": "2026-10-24"
     },
     {
-     "usd": 11834669,
-     "week_ending": "2026-10-30"
+     "usd": 11982882,
+     "week_ending": "2026-10-31"
     },
     {
-     "usd": 12800972,
-     "week_ending": "2026-11-06"
+     "usd": 12776792,
+     "week_ending": "2026-11-07"
     },
     {
-     "usd": 12323353,
-     "week_ending": "2026-11-13"
+     "usd": 12308279,
+     "week_ending": "2026-11-14"
     },
     {
-     "usd": 11886034,
-     "week_ending": "2026-11-20"
+     "usd": 11813312,
+     "week_ending": "2026-11-21"
     },
     {
-     "usd": 11968773,
-     "week_ending": "2026-11-27"
+     "usd": 12012296,
+     "week_ending": "2026-11-28"
     },
     {
-     "usd": 12621540,
-     "week_ending": "2026-12-04"
+     "usd": 12709246,
+     "week_ending": "2026-12-05"
     },
     {
-     "usd": 12945883,
-     "week_ending": "2026-12-11"
+     "usd": 13124531,
+     "week_ending": "2026-12-12"
     },
     {
-     "usd": 14007391,
-     "week_ending": "2026-12-18"
+     "usd": 14062124,
+     "week_ending": "2026-12-19"
     }
    ],
-   "est_weekly_sales_per_resident_usd": 1.67,
-   "est_weekly_sales_usd": 12885897,
+   "est_weekly_sales_per_resident_usd": 1.68,
+   "est_weekly_sales_usd": 12977049,
    "games": 62,
    "games_with_a_top_prize_unclaimed": 54,
    "max_ticket_price_usd": 50.0,
@@ -1238,9 +1238,9 @@
    "name": "Washington",
    "page": "https://www.smartscratcherapp.com/scratchers/washington/",
    "population_2020_census": 7705281,
-   "prize_money_unclaimed_usd": 333262352,
-   "prizes_unclaimed": 16061841,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 331840037,
+   "prizes_unclaimed": 15988845,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 12
   },
   {
@@ -1249,8 +1249,8 @@
    "biggest_prize_unclaimed_usd": 2000000,
    "code": "dc",
    "est_sales_by_week": null,
-   "est_weekly_sales_per_resident_usd": 0.91,
-   "est_weekly_sales_usd": 630902,
+   "est_weekly_sales_per_resident_usd": 0.92,
+   "est_weekly_sales_usd": 631282,
    "games": 54,
    "games_with_a_top_prize_unclaimed": 51,
    "max_ticket_price_usd": 50.0,
@@ -1259,9 +1259,9 @@
    "name": "Washington DC",
    "page": "https://www.smartscratcherapp.com/scratchers/washington-dc/",
    "population_2020_census": 689545,
-   "prize_money_unclaimed_usd": 82584428,
-   "prizes_unclaimed": 2317094,
-   "updated": "2026-12-19",
+   "prize_money_unclaimed_usd": 82521163,
+   "prizes_unclaimed": 2313574,
+   "updated": "2026-12-20",
    "weeks_of_sales_history": 5
   }
  ]
