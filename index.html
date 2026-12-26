@@ -142,31 +142,6 @@
     position: relative;
     overflow: hidden;
   }
-  /* Holiday edition card (Nov 21, 2026): the wreath app icon and what the
-     holiday release added. In the open space right of the headline on wide
-     screens, a strip under the store buttons otherwise. Shown only while the
-     daily build has the Holiday Games link in the bar (Oct 1 to Jan 1). */
-  .holiday-card { display: none; }
-  body:has(nav.top a.holiday-link) .holiday-card { display: flex; }
-  .holiday-card {
-    align-items: center; gap: 16px; margin-top: 28px; max-width: 520px;
-    background: var(--ink); color: #fff9e6; border-radius: 20px; padding: 16px 18px;
-    border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--yellow);
-  }
-  .holiday-card img { width: 84px; height: 84px; border-radius: 19px; flex: none; display: block; }
-  .holiday-card .hc-kicker { font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--yellow); }
-  .holiday-card .hc-title { font-family: var(--display); font-size: 22px; font-weight: 800; line-height: 1.1; margin: 4px 0 6px; }
-  .holiday-card .hc-text { font-size: 14px; line-height: 1.45; color: rgba(255,249,230,0.85); }
-  .holiday-card .hc-note { font-family: var(--mono); font-size: 11px; margin-top: 8px; color: rgba(255,249,230,0.6); }
-  @media (min-width: 1200px) {
-    .holiday-card {
-      position: absolute; top: 84px; right: 30px; width: 272px; margin: 0;
-      flex-direction: column; align-items: flex-start; padding: 22px 22px 20px;
-      transform: rotate(1.5deg);
-    }
-    .holiday-card img { width: 132px; height: 132px; border-radius: 30px; margin-bottom: 4px; }
-    .holiday-card .hc-title { font-size: 26px; }
-  }
   .hero .eyebrow {
     display: inline-flex;
     align-items: center;
@@ -1572,13 +1547,6 @@
 </head>
 <body>
 
-<!-- LAUNCH BANNER -->
-<a href="#states" class="launch-banner">
-  <span class="lb-pill">New</span>
-  <span class="lb-msg"><strong>Six new states, and the holiday app update is out</strong> — Arizona, Connecticut, Louisiana, Minnesota, New Mexico &amp; Washington DC are in the app. 25 states now</span>
-  <span class="lb-arrow">See the states →</span>
-</a>
-
 <!-- NAV -->
 <nav class="top">
   <svg class="nav-lights" height="24" aria-hidden="true" focusable="false"><defs><g id="nl-seg"><path d="M0 3 Q22 13 44 3 Q67 16 90 3 Q113 12 136 3 Q159 17 182 3 Q204 14 226 3" fill="none" stroke="#1f5c30" stroke-width="1.3" stroke-linecap="round"/><g class="lb0"><rect x="12.5" y="6.9" width="3" height="2.6" rx=".6" fill="#3a3a3a"/><ellipse cx="14" cy="12.5" rx="2.7" ry="3.7" fill="#ff3b30"/></g><g class="lb1"><rect x="32.5" y="6.1" width="3" height="2.6" rx=".6" fill="#3a3a3a"/><ellipse cx="34" cy="11.7" rx="2.7" ry="3.7" fill="#ffc71a"/></g><g class="lb2"><rect x="52.5" y="7.0" width="3" height="2.6" rx=".6" fill="#3a3a3a"/><ellipse cx="54" cy="12.6" rx="2.7" ry="3.7" fill="#33b859"/></g><g class="lb3"><rect x="72.5" y="8.5" width="3" height="2.6" rx=".6" fill="#3a3a3a"/><ellipse cx="74" cy="14.1" rx="2.7" ry="3.7" fill="#2e8fff"/></g><g class="lb0"><rect x="92.5" y="4.0" width="3" height="2.6" rx=".6" fill="#3a3a3a"/><ellipse cx="94" cy="9.6" rx="2.7" ry="3.7" fill="#ff851a"/></g><g class="lb1"><rect x="112.5" y="7.1" width="3" height="2.6" rx=".6" fill="#3a3a3a"/><ellipse cx="114" cy="12.7" rx="2.7" ry="3.7" fill="#ff54ad"/></g><g class="lb2"><rect x="132.5" y="3.3" width="3" height="2.6" rx=".6" fill="#3a3a3a"/><ellipse cx="134" cy="8.9" rx="2.7" ry="3.7" fill="#ff3b30"/></g><g class="lb3"><rect x="152.5" y="9.3" width="3" height="2.6" rx=".6" fill="#3a3a3a"/><ellipse cx="154" cy="14.9" rx="2.7" ry="3.7" fill="#ffc71a"/></g><g class="lb0"><rect x="172.5" y="6.6" width="3" height="2.6" rx=".6" fill="#3a3a3a"/><ellipse cx="174" cy="12.2" rx="2.7" ry="3.7" fill="#33b859"/></g><g class="lb1"><rect x="192.5" y="7.0" width="3" height="2.6" rx=".6" fill="#3a3a3a"/><ellipse cx="194" cy="12.6" rx="2.7" ry="3.7" fill="#2e8fff"/></g><g class="lb2"><rect x="210.5" y="7.4" width="3" height="2.6" rx=".6" fill="#3a3a3a"/><ellipse cx="212" cy="13.0" rx="2.7" ry="3.7" fill="#ff851a"/></g></g></defs><use href="#nl-seg" x="0"/><use href="#nl-seg" x="226"/><use href="#nl-seg" x="452"/><use href="#nl-seg" x="678"/><use href="#nl-seg" x="904"/><use href="#nl-seg" x="1130"/><use href="#nl-seg" x="1356"/><use href="#nl-seg" x="1582"/><use href="#nl-seg" x="1808"/><use href="#nl-seg" x="2034"/><use href="#nl-seg" x="2260"/><use href="#nl-seg" x="2486"/><use href="#nl-seg" x="2712"/><use href="#nl-seg" x="2938"/></svg>
@@ -1626,15 +1594,6 @@
     <a class="store-badge gp" href="https://play.google.com/store/apps/details?id=com.gamingdatasolutions.smartscratcher&amp;referrer=utm_source%3Dsmartscratcherapp.com%26utm_campaign%3Dweb-home-hero"><img src="/scratchers/badges/google-play-badge.png" alt="Get it on Google Play" width="208" height="80" /></a>
   </div>
   <div class="mini-proof">Free to try · <strong>$2.99/mo</strong> premium · 3-day free trial · cancel anytime</div>
-  <div class="holiday-card">
-    <img src="holiday-icon.png" alt="SmartScratcher's holiday app icon: the yellow S inside a wreath with lights" width="132" height="132">
-    <div>
-      <div class="hc-kicker">Holiday edition · out now</div>
-      <div class="hc-title">The app is dressed for the holidays</div>
-      <div class="hc-text">Tap the new tree button to see every holiday scratcher in your state. Six new states, too.</div>
-      <div class="hc-note">Free update · iPhone and Android</div>
-    </div>
-  </div>
 </section>
 
 <!-- BY THE NUMBERS — live totals from our database, rewritten daily by the
@@ -1716,7 +1675,7 @@
     </p>
     <ul class="features-list">
       <li><strong>SmartScratcher Score</strong> — instant ranking for every game</li>
-      <li><strong>Game Temperature</strong> — where the score stands, at a glance</li>
+      <li><strong>Best picks by price</strong> — the top-rated game at each price, flagged on the list</li>
       <li><strong>Estimated Tickets Remaining</strong> — the number lotteries <em>don't</em> publish</li>
       <li><strong>Estimated Value</strong> — your current return per dollar spent</li>
       <li><strong>Daily Summaries</strong> — what changed overnight, waiting in your in-app message center</li>
@@ -1754,7 +1713,7 @@
       <div class="step">
         <div class="step-num">03</div>
         <h3>You play smarter.</h3>
-        <p>Open the app before you head to the store. See which games are worth your money today. Leave the cold ones on the shelf.</p>
+        <p>Open the app before you head to the store. See which games are worth your money today. Leave the losers on the shelf.</p>
       </div>
     </div>
   </div>
@@ -1836,6 +1795,8 @@
           <li>View all prize tiers for every game</li>
           <li>Switch between all 25 states, coast to coast</li>
           <li>Games sorted alphabetically</li>
+          <li>A daily update on what changed in your state</li>
+          <li>One free Deep Dive write-up a day</li>
         </ul>
         <details class="get-app"><summary class="cta-btn">Get the free app</summary><div class="get-app-menu"><a class="store-badge" href="https://apps.apple.com/app/apple-store/id6737247458?pt=127399951&amp;ct=web-home-pricing-free&amp;mt=8"><img src="/scratchers/badges/app-store-badge.svg" alt="Download on the App Store" width="132" height="44" /></a><a class="store-badge gp" href="https://play.google.com/store/apps/details?id=com.gamingdatasolutions.smartscratcher&amp;referrer=utm_source%3Dsmartscratcherapp.com%26utm_campaign%3Dweb-home-pricing-free"><img src="/scratchers/badges/google-play-badge.png" alt="Get it on Google Play" width="168" height="65" /></a></div></details>
       </div>
@@ -1850,14 +1811,14 @@
         <ul>
           <li><strong>SmartScratcher Score</strong> — proprietary ranking for every game</li>
           <li><strong>Smart Sorting</strong> — best games at the top</li>
-          <li><strong>Game Temperature</strong> — where the score stands, at a glance</li>
+          <li><strong>Best-pick badges</strong> — the top game at each price, flagged</li>
           <li><strong>Pros & Cons</strong> — clear analysis per game</li>
           <li><strong>Odds Trends</strong> — getting better or worse?</li>
           <li><strong>Estimated Value</strong> — return per dollar, live</li>
           <li><strong>Score Comparison</strong> — rank games at same price</li>
           <li><strong>Estimated Tickets Remaining</strong> — the missing number</li>
           <li><strong>Detailed odds table</strong> — initial vs current</li>
-          <li><strong>Daily Summaries</strong> — what changed overnight</li>
+          <li><strong>Daily Summaries</strong> — what changed, with our ratings</li>
         </ul>
         <details class="get-app"><summary class="cta-btn">Start free trial</summary><div class="get-app-menu"><a class="store-badge" href="https://apps.apple.com/app/apple-store/id6737247458?pt=127399951&amp;ct=web-home-pricing-trial&amp;mt=8"><img src="/scratchers/badges/app-store-badge.svg" alt="Download on the App Store" width="132" height="44" /></a><a class="store-badge gp" href="https://play.google.com/store/apps/details?id=com.gamingdatasolutions.smartscratcher&amp;referrer=utm_source%3Dsmartscratcherapp.com%26utm_campaign%3Dweb-home-pricing-trial"><img src="/scratchers/badges/google-play-badge.png" alt="Get it on Google Play" width="168" height="65" /></a></div></details>
       </div>
@@ -2128,7 +2089,7 @@
       </button>
       <div class="faq-a">
         <p>Free shows you all the raw data — every game, every tier, every remaining prize. It's like having the lottery website, but organized and in one place.</p>
-        <p>Premium layers our analysis on top: scores, rankings, hot/cold indicators, estimated odds, estimated tickets remaining, and a daily summary of what changed. It's the difference between <em>looking at numbers</em> and <em>knowing what they mean.</em></p>
+        <p>Premium layers our analysis on top: scores, rankings, best-pick badges, estimated odds, estimated tickets remaining, and a daily summary of what changed. It's the difference between <em>looking at numbers</em> and <em>knowing what they mean.</em></p>
       </div>
     </div>
 
